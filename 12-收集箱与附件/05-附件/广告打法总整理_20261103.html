@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="JZAC / QZYD 美国站罗马伞广告打法完整汇总，含变体、关键词、竞价、预算、广告位、促销和复盘。">
+<link rel="icon" href="data:,"><title>广告打法总整理 · JZAC / QZYD</title><style>
+:root {
+  --paper:#f6f5f1; --surface:#fff; --ink:#23312c; --muted:#5f6b64;
+  --line:#d9dfd9; --green:#245b45; --green-wash:#e9f0eb; --amber:#805a1b;
+  --amber-wash:#f5eddc; --grey-wash:#eeefec; --blue:#3d607e; --blue-wash:#eaf0f5;
+  --mark:#f7df8a; --body:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --display:"Songti SC","Noto Serif CJK SC",Georgia,serif; --mono:ui-monospace,SFMono-Regular,Consolas,monospace;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:28px;overflow-x:clip}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.85 var(--body);overflow-x:clip}
+button,input{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:transparent}
+button{cursor:pointer;white-space:nowrap}a{color:var(--green);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,.table-wrap:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+button:disabled{opacity:.45;cursor:default}[hidden]{display:none!important}
+.skip{position:fixed;top:12px;left:12px;z-index:20;transform:translateY(-200%);padding:8px 18px;background:var(--surface)}.skip:focus{transform:none}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);max-width:1490px;margin:0 auto}
+.sidebar{padding:42px 25px 24px 26px;border-right:1px solid var(--line);height:100vh;position:sticky;top:0;overflow:auto;scrollbar-width:thin}
+.brand{font-size:13px;letter-spacing:.06em;font-weight:700;color:var(--green);margin-bottom:7px}
+.sidebar-title{font-size:18px;font-weight:650;margin:0 0 25px}.side-note{font-size:12px;line-height:1.7;color:var(--muted);margin-top:24px;border-top:1px solid var(--line);padding-top:15px}
+nav{display:grid;gap:3px}nav a{display:block;font-size:13px;line-height:1.5;padding:9px 10px;color:var(--muted);text-decoration:none;border-left:2px solid transparent;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav a:hover,nav a.active{color:var(--green);background:var(--green-wash);border-left-color:var(--green)}
+main{min-width:0;padding:54px 50px 80px;max-width:1150px;width:100%}
+.report-header{border-top:5px solid var(--green);padding-top:25px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:7px 20px}
+h1{font:600 clamp(30px,4.2vw,46px)/1.35 var(--display);margin:15px 0 18px;letter-spacing:.025em;overflow-wrap:anywhere}
+.dek{max-width:730px;margin:0;color:var(--muted);font-size:16px}
+.toolbar{display:flex;align-items:center;gap:12px;margin:26px 0 12px;flex-wrap:wrap}
+.search{display:flex;align-items:center;background:var(--surface);border:1px solid var(--line);min-width:0;flex:1;border-radius:5px;padding-left:13px}
+.search input{width:100%;min-width:0;border:0;background:none;color:var(--ink);height:43px;padding:8px 10px;font-size:14px;outline-offset:1px}
+.search-label{color:var(--muted);font-size:13px;white-space:nowrap}.clear{background:none;border:0;color:var(--muted);padding:7px 10px;font-size:13px}
+.button{border:1px solid var(--line);padding:9px 15px;color:var(--green);background:var(--surface);border-radius:5px;font-size:13px;line-height:24px}
+.button:hover{background:var(--green-wash);border-color:var(--green)}.button:active{transform:translateY(1px)}
+.search-status{font-size:12px;color:var(--muted);min-height:23px;margin:0 0 17px}
+.mobile-toc{display:none}.intro{font-size:15px;padding:12px 0 24px}.intro p{margin:0 0 13px}.intro p:first-child{color:var(--muted);font-size:13px}
+.doc-section{padding:30px 0 15px;border-top:1px solid var(--line)}
+h2{font-size:25px;font-weight:650;line-height:1.5;margin:0 0 22px;letter-spacing:.015em;overflow-wrap:anywhere}
+h3{font-size:18px;line-height:1.6;margin:27px 0 13px;color:var(--green);font-weight:650;overflow-wrap:anywhere}
+p{margin:12px 0 17px}li{margin-bottom:9px}ul,ol{padding-left:1.55em;margin:15px 0 22px}
+strong{font-weight:650}code{font:0.86em/1.6 var(--mono);padding:2px 5px;background:var(--grey-wash);border-radius:3px;overflow-wrap:anywhere;word-break:break-word}
+pre{background:var(--grey-wash);padding:20px 23px;overflow:auto;border-left:3px solid var(--green);font-size:13px;line-height:1.9}pre code{padding:0;background:none;word-break:normal;overflow-wrap:normal}
+.table-wrap{overflow:auto;margin:19px 0 24px;border:1px solid var(--line);border-radius:4px;scrollbar-width:thin;max-width:100%;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.85;min-width:570px;text-align:left}
+th{background:var(--green-wash);font-weight:650;color:var(--ink);padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+td{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:var(--paper)}
+th:first-child,td:first-child{min-width:110px}td code{font-size:12px}.source-link{font-size:.91em;text-decoration-style:dotted;overflow-wrap:anywhere}
+.doc-section>p:has(>.source-link){font-size:13px;color:var(--muted)}
+.status{display:inline-block;white-space:nowrap;font-size:12px;font-weight:550;padding:2px 8px;border-radius:3px}.verified{color:var(--green);background:var(--green-wash)}.pending{color:var(--amber);background:var(--amber-wash)}.empty{color:var(--muted);background:var(--grey-wash)}.historic,.method{color:var(--blue);background:var(--blue-wash)}
+mark{background:var(--mark);color:var(--ink);border-radius:2px;padding:0 1px}
+.empty-result{padding:35px 20px;border:1px dashed var(--line);background:var(--surface);text-align:center}.empty-result p{color:var(--muted)}
+.footer{margin-top:35px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+dialog{border:1px solid var(--line);border-radius:8px;padding:0;width:min(900px,calc(100vw - 32px));max-height:85vh;color:var(--ink);background:var(--surface)}
+dialog::backdrop{background:rgb(20 35 29 / .5)}.dialog-head{position:sticky;top:0;background:var(--surface);padding:20px 24px 14px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;gap:20px;z-index:1}
+.dialog-head>div{flex:1;min-width:0}.dialog-head h2{font-size:21px;margin:0 0 5px}.source-path{color:var(--muted);font-size:12px;overflow-wrap:anywhere;line-height:1.6}
+.source-note{margin:15px 24px 0;font-size:12px;color:var(--muted)}.source-text{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;background:var(--surface);border:0;font:14px/1.9 var(--body);margin:0;padding:22px 24px 30px}
+@media(min-width:1440px){main{padding-left:65px;padding-right:65px}}
+@media(max-width:1000px){.layout{grid-template-columns:215px minmax(0,1fr)}.sidebar{padding:30px 14px}main{padding:35px 28px 65px}}
+@media(max-width:760px){.layout{display:block}.sidebar{display:none}main{padding:22px 18px 50px}.report-header{padding-top:18px}h1{margin:13px 0}h2{font-size:22px}h3{font-size:17px}.meta{font-size:12px;gap:4px 12px}.dek{font-size:14px}.toolbar{gap:8px;margin-top:20px}.search{flex-basis:100%}.button{padding:6px 12px}.search-status{margin-bottom:8px}.mobile-toc{display:block;margin:14px 0 20px;border-block:1px solid var(--line);font-size:14px}.mobile-toc summary{padding:12px 0;cursor:pointer;color:var(--green)}.mobile-toc nav{padding:0 0 14px;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px}.mobile-toc nav a{font-size:12px;padding:8px}.intro{font-size:14px;padding-bottom:18px}.doc-section{padding-top:24px;font-size:14px}.table-wrap{margin:15px 0 20px}table{font-size:12px;min-width:590px}th,td{padding:11px 12px}.dialog-head{padding:17px 17px 12px}.dialog-head h2{font-size:17px}.source-note{margin-inline:17px}.source-text{padding:17px;font-size:13px}.footer{display:block}.footer span{display:block}}
+@media(max-width:360px){main{padding-inline:14px}.search-label{font-size:12px}.search input{font-size:13px}.mobile-toc nav{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{@page{size:A4;margin:15mm 13mm}html,body{overflow:visible!important;background:white;color:black;font-size:10pt}.layout{display:block;max-width:none}.sidebar,.toolbar,.search-status,.mobile-toc,.skip,.empty-result,dialog,.footer a{display:none!important}main{max-width:none;padding:0}.report-header{border-top:3px solid black;padding-top:12px}.report-header h1{font-size:26pt}.dek,.meta,.intro{font-size:9pt}.doc-section,.doc-section[hidden]{display:block!important;padding-top:18px}.table-wrap{overflow:visible;border-radius:0}table{min-width:0;width:100%;font-size:8pt;table-layout:fixed;line-height:1.6}td,th{min-width:0!important;padding:6px 7px;word-break:break-word}thead{display:table-header-group}tr{break-inside:avoid}h2{font-size:16pt;break-after:avoid}h3{font-size:12pt;break-after:avoid}p,li{orphans:3;widows:3}a{color:inherit;text-decoration:none}mark{background:none}.status{padding:0;white-space:normal;background:none;color:inherit}pre{white-space:pre-wrap;overflow:visible}.footer{font-size:8pt}}
+</style></head>
+<body id="top"><a class="skip" href="#main">跳到正文</a>
+<div class="layout"><aside class="sidebar" aria-label="桌面章节导航">
+<div class="brand">JZAC / QZYD</div><p class="sidebar-title">罗马伞广告运营</p><nav aria-label="章节目录"><a href="#chapter-1" data-chapter="chapter-1">内容状态与阅读入口</a>
+<a href="#chapter-2" data-chapter="chapter-2">广告目标与结构分工</a>
+<a href="#chapter-3" data-chapter="chapter-3">新品和主卖变体打法</a>
+<a href="#chapter-4" data-chapter="chapter-4">搜索词与投放词打法</a>
+<a href="#chapter-5" data-chapter="chapter-5">竞价与广告位打法</a>
+<a href="#chapter-6" data-chapter="chapter-6">日内预算打法</a>
+<a href="#chapter-7" data-chapter="chapter-7">按出单时间段调整预算</a>
+<a href="#chapter-8" data-chapter="chapter-8">秒杀和促销配合打法</a>
+<a href="#chapter-9" data-chapter="chapter-9">AMC 的已有观察和应用</a>
+<a href="#chapter-10" data-chapter="chapter-10">Listing 素材价格与配送承接</a>
+<a href="#chapter-11" data-chapter="chapter-11">尚未验证的广告思路</a>
+<a href="#chapter-12" data-chapter="chapter-12">每次复盘的执行顺序和输出</a>
+<a href="#chapter-13" data-chapter="chapter-13">口径差异和待补阈值</a>
+<a href="#chapter-14" data-chapter="chapter-14">全量来源目录</a></nav>
+<p class="side-note">更新于 2026-11-03<br>29 个广告页面 · 6 篇已验证经验<br>支持离线阅读与来源查看</p></aside>
+<main id="main"><header class="report-header"><div class="meta"><span>美国站罗马伞运营知识库</span><span>2026-11-03</span><span>完整汇总 · 离线版</span></div>
+<h1>广告打法总整理</h1><p class="dek">从变体测试到精准拓词，从日内预算到周期复盘。按操作场景整理现有打法，并保留每条经验的适用条件与验证状态。</p></header>
+<div class="toolbar"><label class="search"><span class="search-label">搜索</span><input id="query" type="search" autocomplete="off" aria-label="搜索广告打法正文" placeholder="关键词、预算、AMC、否词…"><button id="clear-search" class="clear" hidden aria-label="清除搜索">清除</button></label><button class="button" id="print">打印 / 另存 PDF</button></div>
+<p class="search-status" id="search-status" role="status" aria-live="polite"></p>
+<details class="mobile-toc"><summary>章节目录</summary><nav aria-label="移动端章节目录"><a href="#chapter-1" data-chapter="chapter-1">内容状态与阅读入口</a>
+<a href="#chapter-2" data-chapter="chapter-2">广告目标与结构分工</a>
+<a href="#chapter-3" data-chapter="chapter-3">新品和主卖变体打法</a>
+<a href="#chapter-4" data-chapter="chapter-4">搜索词与投放词打法</a>
+<a href="#chapter-5" data-chapter="chapter-5">竞价与广告位打法</a>
+<a href="#chapter-6" data-chapter="chapter-6">日内预算打法</a>
+<a href="#chapter-7" data-chapter="chapter-7">按出单时间段调整预算</a>
+<a href="#chapter-8" data-chapter="chapter-8">秒杀和促销配合打法</a>
+<a href="#chapter-9" data-chapter="chapter-9">AMC 的已有观察和应用</a>
+<a href="#chapter-10" data-chapter="chapter-10">Listing 素材价格与配送承接</a>
+<a href="#chapter-11" data-chapter="chapter-11">尚未验证的广告思路</a>
+<a href="#chapter-12" data-chapter="chapter-12">每次复盘的执行顺序和输出</a>
+<a href="#chapter-13" data-chapter="chapter-13">口径差异和待补阈值</a>
+<a href="#chapter-14" data-chapter="chapter-14">全量来源目录</a></nav></details>
+<div class="intro"><p>整理日期：2026-11-03。适用范围：本知识库已收录的 JZAC / QZYD 美国站罗马伞广告内容，包括广告运营、已验证经验、AMC 历史观察、Listing 承接、价格促销、库存配送和待验证思路。</p>
+<p>现有打法的主线是：多个主卖候选变体先测试，再集中推表现最好的变体；用高相关搜索词拓展精准流量；按不同数据周期调整竞价、广告位和投放；结合出单时段补预算，并检查利润、库存和落地页承接。</p>
+</div>
+<div class="empty-result" id="empty-result" hidden><strong>未找到匹配内容</strong><p>试试“预算”“变体”“竞价”或“AMC”。</p><button id="reset-search" class="button">恢复完整正文</button></div>
+<article id="document-body"><section class="doc-section" data-chapter="chapter-1"><h2 id="chapter-1" tabindex="-1">内容状态与阅读入口</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>状态</th>
+<th>含义</th>
+<th>使用方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="status verified">用户已验证经验</span></td>
+<td>原知识页明确标记已验证，主要来自用户运营经验</td>
+<td>保留原条件和金额；扩展到新广告对象前核对样本、价格、季节与库存</td>
+</tr>
+<tr>
+<td>已收录执行规则</td>
+<td>广告模块已有具体操作条目</td>
+<td>与原始已验证结论一并使用，不等于有独立量化实验支持</td>
+</tr>
+<tr>
+<td><span class="status historic">历史数据观察</span></td>
+<td>特定日期和样本中的报表结果</td>
+<td>可用于候选筛选，当前效果需同周期广告报表复核</td>
+</tr>
+<tr>
+<td><span class="status method">方法论</span></td>
+<td>买家心理、内容承接等分析框架</td>
+<td>用于提出和解释动作，不宣称确定效果</td>
+</tr>
+<tr>
+<td><span class="status pending">待验证</span></td>
+<td>用户想法、外部文章观点或尚未量化的阈值</td>
+<td>小范围验证并记录结果，不能升级为全店固定打法</td>
+</tr>
+<tr>
+<td><span class="status empty">空模板</span></td>
+<td>有页面结构，但没有具体规则或结果</td>
+<td>仅作待补入口</td>
+</tr>
+</tbody>
+</table></div>
+<p>本页保留截至整理日已经入库的内容。历史聊天中未展开的附件、未入库的其他店铺分析及当前广告后台设置不属于已核验范围。原规则中的“已在领星设置”是历史记录，当前启用状态待确认。</p>
+<h3>六篇广告已验证经验</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>原记录日期</th>
+<th>经验</th>
+<th>原始入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-06-11</td>
+<td>日内低预算探测、竞价拿量判断、归因延迟保护和凌晨自动补预算</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-1" title="查看来源：09-规则案例与实验/06-已验证结论/广告-日内预算消耗判断市场流量与竞价有效性">广告-日内预算消耗判断市场流量与竞价有效性</a></td>
+</tr>
+<tr>
+<td>2026-06-11，后续补充</td>
+<td>每周优化 SOP，含新品复盘、搜索词、广告位、变体、人群和时段</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-2" title="查看来源：09-规则案例与实验/06-已验证结论/广告-每周优化检查SOP">广告-每周优化检查SOP</a></td>
+</tr>
+<tr>
+<td>2026-06-15</td>
+<td>秒杀最后一小时加广告</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-3" title="查看来源：09-规则案例与实验/06-已验证结论/广告-秒杀最后一小时加广告">广告-秒杀最后一小时加广告</a></td>
+</tr>
+<tr>
+<td>2026-06-16</td>
+<td>广告复盘步骤与数据周期选择</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-4" title="查看来源：09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择">广告-复盘步骤与数据周期选择</a></td>
+</tr>
+<tr>
+<td>2026-06-17</td>
+<td>每周复盘出单时间段，用递增预算覆盖高出单时段</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-5" title="查看来源：09-规则案例与实验/06-已验证结论/广告-每周出单时间段复盘与递增预算">广告-每周出单时间段复盘与递增预算</a></td>
+</tr>
+<tr>
+<td>2026-07-06</td>
+<td>前期多变体测试后集中推最佳主卖变体</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-6" title="查看来源：09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体">广告-前期多主卖变体测试后集中推最佳变体</a></td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section class="doc-section" data-chapter="chapter-2"><h2 id="chapter-2" tabindex="-1">广告目标与结构分工</h2>
+<p>以下为已收录的总体策略。具体广告结构、初始竞价和预算比例尚未形成完整规则。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>目标</th>
+<th>主要方向</th>
+<th>复盘关注点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>拉排名</td>
+<td>核心词、高相关功能词</td>
+<td>对应词自然排名、广告订单、自然订单变化</td>
+</tr>
+<tr>
+<td>保利润</td>
+<td>已验证转化词、低 ACOS 商品投放</td>
+<td>订单、ACOS、CVR、实际利润</td>
+</tr>
+<tr>
+<td>挖词</td>
+<td>自动广告、广泛匹配、词组匹配</td>
+<td>是否带出可承接的有效搜索词</td>
+</tr>
+<tr>
+<td>防守</td>
+<td>品牌词、己方 ASIN、相关变体</td>
+<td>自有流量和商品承接</td>
+</tr>
+<tr>
+<td>清库存</td>
+<td>滞销变体、季节尾期、促销组合投放</td>
+<td>库存压力、销量、促销及广告后的利润</td>
+</tr>
+</tbody>
+</table></div>
+<p>SP 关键词广告已有明确拓词和承接规则；自动广告已有“将出单好的搜索词迁移到手动组”的规则，但独立结构页仍为空。SP 商品投放已有广告位和复盘周期要求，尚缺完整选品与竞价 SOP。SB 视频已有素材制作规则，尚缺独立投放规则。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-7" title="查看来源：04-广告运营/00-广告总体策略">00-广告总体策略</a>、<a class="source-link" href="#source-viewer" data-source="source-8" title="查看来源：04-广告运营/01-广告结构/SP关键词广告">SP关键词广告</a>、<a class="source-link" href="#source-viewer" data-source="source-9" title="查看来源：04-广告运营/02-搜索词规则/搜索词迁移规则">搜索词迁移规则</a>、<a class="source-link" href="#source-viewer" data-source="source-10" title="查看来源：03-Listing与内容/04-图片与视频/广告视频规则">广告视频规则</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-3"><h2 id="chapter-3" tabindex="-1">新品和主卖变体打法</h2>
+<h3>先测试再集中</h3>
+<ol>
+<li>前期有多个主卖候选变体时，给各变体约 <strong>7 天</strong>基本测试机会，确保曝光、点击、花费和订单样本可比较或差异可解释。</li>
+<li>综合 Spend、Clicks、Orders、Sales、ACOS、CVR、CPC、CTR、自然订单和库存承接，选出表现最好的主卖变体。</li>
+<li>将核心词、精准长尾词、主要预算和优质广告位尽量集中到该变体。</li>
+<li>非主推变体保留必要的低成本测试、防守、清库存及特定长尾词预算。</li>
+<li>集中后继续观察 <strong>7–14 天</strong>：主推变体自然订单、广告效率、核心词自然排名、父体总订单，以及其他变体订单损失。</li>
+</ol>
+<p>样本不足时延长测试。主推变体库存不足，或价格、Review、Listing 承接弱时，先解决承接问题。明确指向尺寸、颜色、底座、灯光的词始终投给匹配变体。</p>
+<p>“测试约 7 天后集中资源”用于前期主卖选择；稳定期增加或关闭商品投放，仍遵守至少 14 天并参考 30 天的周期规则。</p>
+<h3>新品和稳定期的复盘频率</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>频率</th>
+<th>检查重点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新品期</td>
+<td>每 2 天至少一次</td>
+<td>曝光、有效点击、预算、低相关搜索词、初始转化、核心词与长尾词覆盖</td>
+</tr>
+<tr>
+<td>稳定期</td>
+<td>每周二固定复盘</td>
+<td>搜索词、投放词、广告位、变体、人群、出单时间段和低效广告组</td>
+</tr>
+</tbody>
+</table></div>
+<p>新品每 2 天检查不等于每次都大幅调竞价；采用小步动作，记录下一轮观察对象。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-6" title="查看来源：09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体">广告-前期多主卖变体测试后集中推最佳变体</a>、<a class="source-link" href="#source-viewer" data-source="source-11" title="查看来源：04-广告运营/05-按产品策略/颜色变体广告策略">颜色变体广告策略</a>、<a class="source-link" href="#source-viewer" data-source="source-2" title="查看来源：09-规则案例与实验/06-已验证结论/广告-每周优化检查SOP">广告-每周优化检查SOP</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-4"><h2 id="chapter-4" tabindex="-1">搜索词与投放词打法</h2>
+<p>搜索词是买家实际输入的词；投放词是广告设置中的目标关键词。ASIN 投放对象和广告位另行判断，不能混成一张否词清单。</p>
+<h3>否词与高点击无单处理</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>情况</th>
+<th>已收录动作</th>
+<th>条件与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>明显低相关搜索词</td>
+<td>优先否定</td>
+<td>先复核历史是否有真实订单贡献；可比高相关词更快处理</td>
+</tr>
+<tr>
+<td>低相关且点击多无单</td>
+<td>否定</td>
+<td>核对实际搜索词和投放范围</td>
+</tr>
+<tr>
+<td>高相关但点击多无单</td>
+<td>先查价格、Coupon、Listing、变体、广告位、竞价</td>
+<td>优先降竞价，不凭短期无单机械否定</td>
+</tr>
+<tr>
+<td>高相关且长期差</td>
+<td>可考虑否定</td>
+<td>原经验包含 7–14 天点击多订单差，或约 30 天仍差；最低样本阈值待补</td>
+</tr>
+<tr>
+<td>投放词表现差</td>
+<td>尽量先降竞价</td>
+<td>不轻易直接否定</td>
+</tr>
+<tr>
+<td>尺寸、灯光、底座或颜色不匹配</td>
+<td>否定、拆分或更换承接变体</td>
+<td>不以集中权重为由继续错配</td>
+</tr>
+<tr>
+<td>否词后广告组表现变差</td>
+<td>可重新放出观察</td>
+<td>具体触发和回退阈值待验证</td>
+</tr>
+</tbody>
+</table></div>
+<p>每周检查不代表只凭最近 7 天即可否词。常规加词、否词按至少 14 天、参考 30 天执行；明显不相关词可更快清理。原经验中 7–14 天高点击低订单是有条件的处理情形，不是统一点击阈值。</p>
+<h3>迁词与精准长尾拓词</h3>
+<ul>
+<li>每周主动拓展高相关长尾词，不能只做否词。</li>
+<li>高相关且有订单的搜索词优先迁移到精准匹配；流量很小可用词组测试。</li>
+<li>自动广告中出单表现好的搜索词，可迁移到手动组；有独立测试价值的用户搜索词，可单独建精准组。</li>
+<li>高相关、有点击但暂未出单的词，可列候选并低预算测试；点击已多但转化差时先诊断承接。</li>
+<li>新词来源包括搜索词报告、自动广告、AMC、竞品标题五点评论，以及 Listing 中真实的尺寸、功能、底座和场景组合。</li>
+<li>同一手动组中的词，流量体量尽量相当，避免大词耗尽预算后小词没有测试机会。</li>
+<li>迁移时核对现有手动组，避免无计划重复投放；具体迁移阈值和否定方式尚未形成统一 SOP。</li>
+</ul>
+<h3>关键词方向</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>已收录词或组合</th>
+<th>承接条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心品类</td>
+<td><code>cantilever patio umbrella</code>、<code>outdoor cantilever patio umbrella</code>、<code>offset umbrella</code></td>
+<td>结构与实际产品一致</td>
+</tr>
+<tr>
+<td>尺寸形状</td>
+<td><code>9x12 cantilever patio umbrella</code>、<code>10x13 cantilever umbrella</code>、<code>rectangular cantilever umbrella</code>、<code>square cantilever umbrella</code></td>
+<td>矩形对应 9x12/10x13；方形对应 9x9</td>
+</tr>
+<tr>
+<td>底座需求</td>
+<td><code>patio umbrella with base</code>、<code>weighted base included</code></td>
+<td>只由带配重底座版本承接</td>
+</tr>
+<tr>
+<td>灯光功能</td>
+<td><code>solar LED patio umbrella</code>、<code>patio umbrella with LED lights</code></td>
+<td>Solar、供电方式和灯光版本逐变体核对，不能因有 LED 就投太阳能词</td>
+</tr>
+<tr>
+<td>旋转结构</td>
+<td><code>360 degree rotation patio umbrella</code>、<code>2-tier patio umbrella</code></td>
+<td>以具体变体已确认结构为准</td>
+</tr>
+<tr>
+<td>场景长尾</td>
+<td><code>pool deck</code>、<code>backyard</code>、<code>deck</code>、<code>outdoor dining</code> 与品类组合</td>
+<td>页面及图片能承接该场景</td>
+</tr>
+</tbody>
+</table></div>
+<p>总体策略和关键词库还保留了以下历史高信号词，使用前需结合当前数据验证：</p>
+<pre><code class="language-text">offset patio umbrella
+patio umbrella with base
+patio umbrella with solar lights
+cantilever offset patio umbrellas
+outdoor umbrella with base
+cantilever umbrella with lights
+large patio umbrella with lights
+offset patio umbrella with solar lights
+cantilever umbrella with solar lights
+</code></pre>
+<h3>已收录否词候选及风险表达</h3>
+<p>2026-09-21 用户确认的 JZAC 灯光伞广告候选词为：<code>beach umbrella</code>、<code>heavy umbrella stand outdoor base</code>、<code>cantilever umbrella base</code>、<code>in pool umbrella</code>、<code>pedestal umbrella</code>。它们仅为对应广告范围的候选，不能扩展为全账户永久否词；底座词在底座商品广告中可能相关。</p>
+<p>其他候选方向包括：无 offset 意图的 <code>market umbrella</code>、<code>replacement canopy</code>、<code>umbrella cover</code>、<code>table umbrella</code>、<code>camping umbrella</code>、<code>waterproof gazebo</code>、<code>pergola</code>、<code>electric umbrella</code>、<code>automatic motorized umbrella</code>、<code>hurricane umbrella</code>。均须核对实际商品范围、搜索词表现和历史订单。</p>
+<p><code>roman umbrella / roman style umbrella</code> 不作为美国站核心词；<code>market umbrella</code> 不主动加入，除非报表证明有效。形状不符的 <code>round patio umbrella</code>、与 10x13 冲突的 <code>small patio umbrella</code>，以及未确认商用适配的词，按风险词页处理。</p>
+<p>对外广告文案不得使用未确认认证、质保、遥控器、随附充电宝或绝对性能承诺，例如 <code>UL certified</code>、<code>lifetime warranty</code>、<code>power bank included</code>、<code>commercial grade</code>、<code>windproof</code>、<code>hurricane proof</code>、<code>all-weather</code>、<code>unbreakable</code>。风险表达禁用和账户否词是不同动作。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-12" title="查看来源：04-广告运营/02-搜索词规则/否定关键词规则">否定关键词规则</a>、<a class="source-link" href="#source-viewer" data-source="source-13" title="查看来源：04-广告运营/02-搜索词规则/高点击无转化处理">高点击无转化处理</a>、<a class="source-link" href="#source-viewer" data-source="source-9" title="查看来源：04-广告运营/02-搜索词规则/搜索词迁移规则">搜索词迁移规则</a>、<a class="source-link" href="#source-viewer" data-source="source-8" title="查看来源：04-广告运营/01-广告结构/SP关键词广告">SP关键词广告</a>、<a class="source-link" href="#source-viewer" data-source="source-14" title="查看来源：03-Listing与内容/03-关键词/核心关键词库">核心关键词库</a>、<a class="source-link" href="#source-viewer" data-source="source-15" title="查看来源：03-Listing与内容/03-关键词/不相关与风险词">不相关与风险词</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-5"><h2 id="chapter-5" tabindex="-1">竞价与广告位打法</h2>
+<h3>数据周期</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>判断或动作</th>
+<th>主要周期</th>
+<th>使用方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最近动作反馈</td>
+<td>最近 3 天</td>
+<td>对照近期操作，先判断变化方向</td>
+</tr>
+<tr>
+<td>加减竞价</td>
+<td>最近 7 天</td>
+<td>3 天辅助观察短期变化</td>
+</tr>
+<tr>
+<td>广告位置百分比</td>
+<td>最近 3 天和 7 天</td>
+<td>样本不足参考 14 天</td>
+</tr>
+<tr>
+<td>AMC 人群百分比</td>
+<td>最近 7 天和 14 天</td>
+<td>好则考虑增加，差则考虑减少；样本不足继续观察</td>
+</tr>
+<tr>
+<td>同投放下变体比较</td>
+<td>7–14 天</td>
+<td>重大增减投放至少看 14 天并参考 30 天</td>
+</tr>
+<tr>
+<td>加词、否词、增加或关闭商品投放</td>
+<td>至少 14 天</td>
+<td>参考 30 天；明显低相关词可更快处理</td>
+</tr>
+<tr>
+<td>独立拆精准广告组</td>
+<td>7–14 天</td>
+<td>参考 30 天，核对独立测试价值</td>
+</tr>
+<tr>
+<td>出单时间段和补预算时间</td>
+<td>最近 7 天</td>
+<td>计算时间段订单占比，结合广告质量调整</td>
+</tr>
+</tbody>
+</table></div>
+<p>罗马伞季节性强，30 天以上数据只作历史参考。大促、秒杀、断货、价格、Listing 或广告结构大改，要在复盘中单独标注。</p>
+<h3>三类广告位分开看</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>广告位</th>
+<th>表现好时</th>
+<th>表现差时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top of Search 搜索顶部</td>
+<td>有订单且 ACOS 可接受，可保留或增加位置加价</td>
+<td>花费高无单则降位置加价或竞价；重要词曝光不足时，先确认页面和价格再考虑提价</td>
+</tr>
+<tr>
+<td>Rest of Search 其他搜索位置</td>
+<td>判断中低位流量性价比</td>
+<td>与其他位置分开复盘；具体独立阈值尚未补齐</td>
+</tr>
+<tr>
+<td>Product Pages 商品页面</td>
+<td>有订单且 ACOS 可接受，可保留或测试相关竞品对象</td>
+<td>高花费无单则降位置加价、降竞价或优化 ASIN 对象；检查竞品价格、评价、尺寸和底座差异</td>
+</tr>
+</tbody>
+</table></div>
+<p>每个位置同时看 Spend、Clicks、Orders、ACOS、CPC、CVR。商品页面是展示位置，ASIN 投放是投放对象；不能将商品页面流量当搜索词流量处理。</p>
+<p>当前没有统一的初始竞价、每次加减百分比、首页 ACOS 上限或 AMC 人群调整幅度。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-4" title="查看来源：09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择">广告-复盘步骤与数据周期选择</a>、<a class="source-link" href="#source-viewer" data-source="source-16" title="查看来源：04-广告运营/04-数据判断/数据周期选择">数据周期选择</a>、<a class="source-link" href="#source-viewer" data-source="source-17" title="查看来源：04-广告运营/03-竞价预算与广告位/搜索顶部规则">搜索顶部规则</a>、<a class="source-link" href="#source-viewer" data-source="source-18" title="查看来源：04-广告运营/03-竞价预算与广告位/商品页面广告位规则">商品页面广告位规则</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-6"><h2 id="chapter-6" tabindex="-1">日内预算打法</h2>
+<p>以下时间均为北京时间，金额均为美元。原知识页以“广告组”描述预算对象，实际执行层级、对象 ID、正常预算金额和适用列表待后台确认。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>北京时间</th>
+<th>触发条件</th>
+<th>原有动作</th>
+<th>判断边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15:00</td>
+<td>纳入当天观察的目标对象</td>
+<td>预算更新为 $6，观察消耗速度</td>
+<td>用于低预算探测，不是全天固定预算</td>
+</tr>
+<tr>
+<td>19:00</td>
+<td>店铺整体出单 ≥2，目标对象已有花费</td>
+<td>增加 $10–$15 预算</td>
+<td>保护可能尚未归因的有效流量；不代表订单已归因到该组</td>
+</tr>
+<tr>
+<td>20:55</td>
+<td>预算耗尽、点击 ≥2、曝光 ≥300，任一满足</td>
+<td>暂定竞价有基本拿量能力</td>
+<td>不代表 ACOS 或利润合格</td>
+</tr>
+<tr>
+<td>20:55</td>
+<td>上述三项全部不满足</td>
+<td>检查后增加竞价</td>
+<td>当天不该投放或流量低相关时先查结构</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>结束低预算观察阶段</td>
+<td>恢复当前策略的正常预算</td>
+<td>正常预算没有统一固定金额</td>
+</tr>
+<tr>
+<td>22:00</td>
+<td>花费低于 $18</td>
+<td>复查曝光、点击和广告位，必要时加竞价</td>
+<td>当天整体流量弱时谨慎加价</td>
+</tr>
+<tr>
+<td>22:00</td>
+<td>花费超过 $35</td>
+<td>复查 ACOS、点击质量和广告位，必要时降竞价或控预算</td>
+<td>高效率出单对象可继续观察</td>
+</tr>
+<tr>
+<td>01:00–04:00</td>
+<td>预算耗尽且广告订单 ≥1</td>
+<td>历史领星规则：加 $30，每 15 分钟检测</td>
+<td>复核当前状态和重复触发限制；ACOS 失控不持续追加</td>
+</tr>
+<tr>
+<td>05:00–07:00</td>
+<td>预算耗尽且广告订单 ≥2</td>
+<td>历史领星规则：加 $40，每 15 分钟检测</td>
+<td>同上</td>
+</tr>
+</tbody>
+</table></div>
+<p>时区换算：北京时间 15:00 对应美西夏令时 00:00、冬令时前一天 23:00；21:00 对应夏令时 06:00、冬令时 05:00。按实际日期区分夏令时和冬令时。</p>
+<p>单日消耗速度只能辅助判断流量，还要结合天气、周末或工作日、促销、排名、竞品价格和库存。原页未明确 22:00 的花费是全天累计还是某段新增消耗，也未明确自动规则每日最多触发次数和预算上限，不能自行补成设置值。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-1" title="查看来源：09-规则案例与实验/06-已验证结论/广告-日内预算消耗判断市场流量与竞价有效性">广告-日内预算消耗判断市场流量与竞价有效性</a>、<a class="source-link" href="#source-viewer" data-source="source-19" title="查看来源：04-广告运营/03-竞价预算与广告位/预算调整规则">预算调整规则</a>、<a class="source-link" href="#source-viewer" data-source="source-20" title="查看来源：04-广告运营/06-广告检查清单/每日检查">每日检查</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-7"><h2 id="chapter-7" tabindex="-1">按出单时间段调整预算</h2>
+<ol>
+<li>每周统计过去 7 天各小时或运营时间段的订单数，计算“时间段订单数 ÷ 同口径 7 天总订单数”。</li>
+<li>明确使用北京时间还是美西时间，并核对夏令时或冬令时。店铺订单与广告归因订单口径要分别标注。</li>
+<li>高出单时段早于当前补预算时间，可考虑提前；晚于当前时间，可保留预算或延后；分布分散时，不集中到单一时间段。</li>
+<li>广告组仍有承接价值、在高出单时段有点击或订单信号，但预算错过该时段时，可测试递增预算工具。</li>
+<li>后续 7 天复盘订单、ACOS、CVR、CPC 和利润，判断是否保留。</li>
+</ol>
+<p>低相关、版本承接错误、ACOS 失控、库存或利润不足的对象，不用递增预算工具补救。历史 19:00、21:00、22:00 节奏保留，但晚间补预算时间需要用每周数据复核。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-5" title="查看来源：09-规则案例与实验/06-已验证结论/广告-每周出单时间段复盘与递增预算">广告-每周出单时间段复盘与递增预算</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-8"><h2 id="chapter-8" tabindex="-1">秒杀和促销配合打法</h2>
+<h3>最后一小时加强有效广告</h3>
+<p>用户已验证经验是：秒杀最后一小时可加强广告。原记录以真实倒计时增强下单紧迫感解释该经验，不把这一机制当作所有 ASIN 的确定增量效果。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>优先级</th>
+<th>对象</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>优先保护</td>
+<td>活动 ASIN 对应已出单广告组、核心成交词、精准长尾词、AMC 有购买归因的候选词</td>
+<td>补预算或适度加竞价，避免断流</td>
+</tr>
+<tr>
+<td>小额测试</td>
+<td>高相关、有点击或加购迹象、尚未归因订单的对象</td>
+<td>结合预算和利润小额测试</td>
+</tr>
+<tr>
+<td>不因活动结束而盲目加码</td>
+<td>非活动变体、低相关大词、错误承接、ACOS 失控对象</td>
+<td>先处理相关性和效率问题</td>
+</tr>
+</tbody>
+</table></div>
+<h3>先核价再加广告</h3>
+<ul>
+<li>核对活动 ASIN、结束时间、可售库存、活动价、Coupon 和其他优惠。</li>
+<li>以商品页、购物车、结算页最终价核验，不能仅凭后台“不叠加”开关判断。</li>
+<li>按最坏叠加情况核算单件利润，包含 Coupon 成本、适用费用和广告成本。</li>
+<li>若活动价已接近利润底线，考虑暂停或降低 Coupon；原规则保留 $10–$20 小额券示例，是否适用仍取决于售价和利润。</li>
+<li>CPC 快速升高、无订单、ACOS 恶化、库存或利润不足时停止继续加码。</li>
+</ul>
+<p>复盘最后一小时花费、订单、订单占整场比例、ACOS、CPC、CVR、活动总订单及单件毛利。对照前几小时或未加广告场次，并在归因延迟后复查；活动后 24 小时指标只是阶段观察。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-3" title="查看来源：09-规则案例与实验/06-已验证结论/广告-秒杀最后一小时加广告">广告-秒杀最后一小时加广告</a>、<a class="source-link" href="#source-viewer" data-source="source-21" title="查看来源：04-广告运营/04-数据判断/促销期数据判断">促销期数据判断</a>、<a class="source-link" href="#source-viewer" data-source="source-22" title="查看来源：05-价格促销与利润/优惠券与折扣规则">优惠券与折扣规则</a>、<a class="source-link" href="#source-viewer" data-source="source-23" title="查看来源：05-价格促销与利润/秒杀-Z划算-会员日规则">秒杀-Z划算-会员日规则</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-9"><h2 id="chapter-9" tabindex="-1">AMC 的已有观察和应用</h2>
+<p>以下为 2026-06-13 归档页面中的历史购买归因数据，不代表当前表现。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>可见搜索词</th>
+<th style="text-align: right;">归档购买数</th>
+<th>已收录处理方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cantilever umbrella with base included</code></td>
+<td style="text-align: right;">10</td>
+<td>独立精准或词组候选，不能只依赖广泛扩词</td>
+</tr>
+<tr>
+<td><code>cantilever umbrella</code></td>
+<td style="text-align: right;">7</td>
+<td>核心大词，结合成本和广告位控制，不因 CTR 低机械否定</td>
+</tr>
+<tr>
+<td><code>deck umbrella with base</code></td>
+<td style="text-align: right;">7</td>
+<td>重点场景词候选，同时核对带底座承接</td>
+</tr>
+<tr>
+<td><code>cantilever patio umbrellas</code></td>
+<td style="text-align: right;">3</td>
+<td>保留并观察</td>
+</tr>
+<tr>
+<td><code>large patio umbrella with lights</code></td>
+<td style="text-align: right;">2</td>
+<td>灯款机会词，继续验证</td>
+</tr>
+</tbody>
+</table></div>
+<p>可见路径主要为同词成交，未观察到明显“先搜 A、后搜 B 成交”路径；样本和隐私阈值限制了这个观察。隐藏或空白维度不能用于具体加词或否词；<code>total_dpv</code> 全为 0 时不能分析详情页浏览漏斗。</p>
+<p>归档分析缺少 spend、sales、ACOS、CPC，不能直接形成最终预算或否词动作。先与同期广告搜索词报告交叉验证，再观察测试后约 7 天的点击、花费、订单、ACOS；重要增减动作仍遵守周期规则。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-24" title="查看来源：04-广告运营/04-数据判断/AMC营销云搜索词分析">AMC营销云搜索词分析</a>、<a class="source-link" href="#source-viewer" data-source="source-25" title="查看来源：13-LLM-Wiki工作台/raw/广告/2026-06-13-AMC搜索词与转化分析归档">2026-06-13-AMC搜索词与转化分析归档</a>。原始 CSV 和工作簿路径保留在来源页，本页不将其视为本次重新计算的数据。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-10"><h2 id="chapter-10" tabindex="-1">Listing 素材价格与配送承接</h2>
+<h3>按买家需求组织广告承接</h3>
+<p>本部分是已收录方法论，具体提升幅度待验证。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>需求</th>
+<th>关键词例子</th>
+<th>页面和素材承接</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尺寸明确</td>
+<td><code>10x13 cantilever umbrella</code>、<code>9x12 patio umbrella</code></td>
+<td>对应尺寸变体，真实尺寸图与场景参照</td>
+</tr>
+<tr>
+<td>省心购买</td>
+<td><code>with base</code>、<code>base included</code></td>
+<td>带底座版本，明确底座配置与分箱</td>
+</tr>
+<tr>
+<td>风险规避</td>
+<td><code>heavy duty</code>、<code>sturdy</code></td>
+<td>结构、底座、维护说明，不夸张抗风</td>
+</tr>
+<tr>
+<td>场景代入</td>
+<td><code>poolside</code>、<code>backyard</code>、<code>deck</code>、<code>outdoor dining</code></td>
+<td>对应真实场景图</td>
+</tr>
+<tr>
+<td>灯光氛围</td>
+<td><code>solar LED</code>、<code>lighted patio umbrella</code></td>
+<td>对应已确认灯光和供电版本，夜间素材一致</td>
+</tr>
+</tbody>
+</table></div>
+<p>新链接参数、尺寸图、标题、五点、A+、后台属性和广告落地页必须一致。移动端按 360、400、420 px 检查，390、402 px 可补充抽检。关键词优先从往年真实出单词反查，再按版本和相关性清洗。</p>
+<h3>广告视频素材</h3>
+<ul>
+<li>建议总时长 30–40 秒，5–7 个分镜，单镜头约 5–7 秒；属于素材建议，不是平台强制规格。</li>
+<li>前 3 秒展示完整产品和尺寸，明确是否带底座；再展示旋转、倾角、灯光、伞布及结构，结尾回到 patio、pool deck 或 backyard。</li>
+<li>使用真实美式庭院、高端生活场景、自然光影、人物活动和相机运动；字幕简洁，产品比例和结构一致。</li>
+<li>旋转镜头要表现踩脚踏、伞体绕立柱旋转、遮荫方向改变、底座稳定；不能用整把伞在地面滑动代替。</li>
+<li>不做静态商品图轮播，不夸大抗风或未验证安装时间；不带底座版本不能默认展示为含配重底座的完整套装。</li>
+</ul>
+<h3>广告效果差时联查价格和配送</h3>
+<p>有点击无转化时，同时检查价格、Coupon、Review、图片、版本和前台配送。FBA 总库存不代表即时可售：预留、转运或处理中库存可能使预计送达时间变长。用主要销售 ZIP 检查前台送达时间、Prime、Buy Box，再对照最近 3–7 天的 Sessions、CVR、Orders 和 ACOS。</p>
+<p>非主卖颜色加价约 $10、结合约 10 把的真实可售展示，是另一个用户已验证的价格经验，不能直接套到主推颜色或所有广告组。调整前后观察 7–14 天流量、转化、订单和 ACOS；转化或广告效率恶化时回退。库存展示必须符合真实可售计划和平台规则。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-26" title="查看来源：13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用">销售心理学在罗马伞运营中的应用</a>、<a class="source-link" href="#source-viewer" data-source="source-27" title="查看来源：13-LLM-Wiki工作台/wiki/运营概念/亚马逊消费者心理通用框架">亚马逊消费者心理通用框架</a>、<a class="source-link" href="#source-viewer" data-source="source-10" title="查看来源：03-Listing与内容/04-图片与视频/广告视频规则">广告视频规则</a>、<a class="source-link" href="#source-viewer" data-source="source-28" title="查看来源：03-Listing与内容/06-上新资料与验收/上新资料收集与验收清单">上新资料收集与验收清单</a>、<a class="source-link" href="#source-viewer" data-source="source-29" title="查看来源：09-规则案例与实验/06-已验证结论/销量-FBA转运预留导致配送时效变长">销量-FBA转运预留导致配送时效变长</a>、<a class="source-link" href="#source-viewer" data-source="source-30" title="查看来源：09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示">价格-非主卖颜色加价与低库存展示</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-11"><h2 id="chapter-11" tabindex="-1">尚未验证的广告思路</h2>
+<h3>外部文章提出的四个假设</h3>
+<p>来源为 2026-06-16 收录的知无不言文章，均保留待验证状态。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>假设</th>
+<th>最小验证动作</th>
+<th>观察指标和边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先按出单、拓词、拿流量、控排名定义目标，再分析广告</td>
+<td>在复盘记录中先标目标，对照后续表现</td>
+<td>订单、ACOS、CVR、花费及动作清晰度；正式强制流程的增益待验证</td>
+</tr>
+<tr>
+<td>控排名精准词活动应纳入自然排名</td>
+<td>同步记录自然排名、广告订单和广告位</td>
+<td>不将库存、价格、评价或季节变化归因于广告</td>
+</tr>
+<tr>
+<td>预算有限时降低整体 bid 并提高搜索顶部溢价，可能提高效率</td>
+<td>仅选择搜索顶部转化明显更好的对象小范围测试</td>
+<td>前后 3 天和 7 天位置花费、订单、CPC、ACOS、CVR；成本恶化则回退</td>
+</tr>
+<tr>
+<td>目标冲突词应拆活动</td>
+<td>先优化原活动，再让新活动逐步承接</td>
+<td>订单、自然排名、ACOS；避免直接切断原投放</td>
+</tr>
+</tbody>
+</table></div>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-31" title="查看来源：13-LLM-Wiki工作台/raw/广告/2026-06-16-知无不言广告目的分析待验证">2026-06-16-知无不言广告目的分析待验证</a>、<a class="source-link" href="#source-viewer" data-source="source-32" title="查看来源：09-规则案例与实验/01-待验证假设/README">README</a>。</p>
+<h3>品牌分析辅助广告优化</h3>
+<p>2026-06-17 用户提出：用 Brand Analytics 与同周期广告数据交叉验证。以下报告方向、名称、字段和权限，以当前后台实际导出为准。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>报告方向</th>
+<th>待验证用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search Query Performance</td>
+<td>找搜索需求、广告覆盖缺口、品牌点击份额与购买份额差异</td>
+</tr>
+<tr>
+<td>Search Catalog Performance</td>
+<td>比较 ASIN 的搜索点击和购买承接</td>
+</tr>
+<tr>
+<td>Top Search Terms</td>
+<td>拓高相关词，找 Top ASIN 商品投放候选</td>
+</tr>
+<tr>
+<td>Market Basket Analysis</td>
+<td>找互补品、商品投放和场景机会</td>
+</tr>
+<tr>
+<td>Repeat Purchase Behavior</td>
+<td>评估复购信息价值；大件低频产品谨慎使用</td>
+</tr>
+<tr>
+<td>Brand Metrics</td>
+<td>观察认知、考虑、购买漏斗变化</td>
+</tr>
+</tbody>
+</table></div>
+<p>可测试方向包括：高相关但购买份额低的词加入候选；点击份额高而购买弱时先诊断承接；承接好的 ASIN 增加相关覆盖；同词份额高且高度相似的竞品纳入商品投放候选。不能用品牌分析替代广告花费、订单和 ACOS。</p>
+<p>首次验证可选 5–10 个核心词或长尾词，对齐品牌分析及 search term、targeting、placement、advertised product 报告，记录后续 7–14 天结果。低相关、利润或转化恶化时不继续扩量。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-33" title="查看来源：04-广告运营/04-数据判断/品牌分析报告广告优化待验证">品牌分析报告广告优化待验证</a>。</p>
+<h3>颜色差异化和其他待验证方向</h3>
+<ul>
+<li>为颜色变体分配不同但真实相关的场景词，例如 Beige 测试 <code>outdoor</code>、Grey 测试 <code>backyard</code>。这不是固定的词与颜色对应关系。观察 7–14 天或足够样本的 Impressions、CTR、CVR、Orders、CPC、ACOS 和自然订单；结果矛盾时标记无结论。</li>
+<li>非主卖颜色是否更适合竞品 ASIN，而非核心大词；不同颜色是否需要不同 Coupon；主卖颜色低价是否压制其他颜色转化；颜色排序、图片和价差是否影响父体整体转化。</li>
+<li>不同尺寸的标题与五点优先级，是否应按广告转化数据继续分化。</li>
+<li>自动抓取每次广告动作，匹配 7–14 天数据变化，让 AI 辅助识别有效动作。现有知识库记录的是方向，不能据此认定系统已经实现。</li>
+</ul>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-11" title="查看来源：04-广告运营/05-按产品策略/颜色变体广告策略">颜色变体广告策略</a>、<a class="source-link" href="#source-viewer" data-source="source-28" title="查看来源：03-Listing与内容/06-上新资料与验收/上新资料收集与验收清单">上新资料收集与验收清单</a>、<a class="source-link" href="#source-viewer" data-source="source-34" title="查看来源：13-LLM-Wiki工作台/wiki/运营概念/颜色变体运营">颜色变体运营</a>、<a class="source-link" href="#source-viewer" data-source="source-35" title="查看来源：03-Listing与内容/00-Listing总体原则">00-Listing总体原则</a>、<a class="source-link" href="#source-viewer" data-source="source-7" title="查看来源：04-广告运营/00-广告总体策略">00-广告总体策略</a>。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-12"><h2 id="chapter-12" tabindex="-1">每次复盘的执行顺序和输出</h2>
+<h3>每周或新品复盘</h3>
+<ol>
+<li>看最近 3 天整体变化，对照近期竞价、否词、加词、广告位和变体动作。</li>
+<li>比较同一投放下各变体；新品测试足够时评估主推集中，重大增减看 14–30 天。</li>
+<li>拆看搜索顶部、其他搜索位置、商品页面，主要用 3 天和 7 天数据。</li>
+<li>看 AMC 人群百分比，使用 7 天和 14 天数据。</li>
+<li>看投放词 7 天表现，决定竞价；搜索词按相关性、承接和 14–30 天表现决定迁词、否词或继续观察。</li>
+<li>拓展精准长尾，筛选自动广告到手动广告的迁移词，保持同组流量体量相近。</li>
+<li>统计 7 天出单时段占比，检查补预算时间及递增预算候选。</li>
+<li>诊断低效广告组，同时检查价格、Coupon、页面、库存及配送；记录下一轮动作与观察周期。</li>
+</ol>
+<h3>低效广告组对应动作</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>原因线索</th>
+<th>已收录可选动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>词少、曝光和点击低、预算消耗慢</td>
+<td>补高相关词；检查竞价、结构和可售状态</td>
+</tr>
+<tr>
+<td>有点击但变体承接弱</td>
+<td>更换或增加匹配变体；核对尺寸、底座、灯光和颜色</td>
+</tr>
+<tr>
+<td>CPC 高、广告位差、消耗异常</td>
+<td>调竞价、预算和位置加价</td>
+</tr>
+<tr>
+<td>预算错过高出单时间段</td>
+<td>调补预算时间，符合条件时测试递增预算</td>
+</tr>
+<tr>
+<td>价格竞争力或页面承接弱</td>
+<td>评估 Coupon、降价、促销、图片或 Listing；先算利润</td>
+</tr>
+<tr>
+<td>FBA 配送时间延长</td>
+<td>检查可售、预留、转运及前台体验，谨慎继续扩量</td>
+</tr>
+</tbody>
+</table></div>
+<h3>应保留的复盘记录</h3>
+<p>记录对象、日期、目标、依据、调整前后设置、观察周期、指标变化，以及继续、回退或待验证结论。区分搜索词、投放词、ASIN 对象、广告位、变体和人群。</p>
+<p>主要输出包括：近期动作对照；加减竞价对象；否词和观察词；精准长尾与迁词候选；广告位、人群、变体调整；主推选择；出单时段占比和补预算安排；价格、素材及配送待办；下一轮观察清单。</p>
+<p>每月汇总花费、广告销售额、ACOS、TACOS、CTR、CPC、CVR，与上月比较并记录有效动作、无效或待验证结论、下月策略。当前月复盘页是模板，没有已填月度结果。</p>
+<p>来源：<a class="source-link" href="#source-viewer" data-source="source-20" title="查看来源：04-广告运营/06-广告检查清单/每日检查">每日检查</a>、<a class="source-link" href="#source-viewer" data-source="source-36" title="查看来源：04-广告运营/06-广告检查清单/每周优化">每周优化</a>、<a class="source-link" href="#source-viewer" data-source="source-37" title="查看来源：04-广告运营/06-广告检查清单/每月复盘">每月复盘</a>、<a class="source-link" href="#source-viewer" data-source="source-38" title="查看来源：11-AI与模板/04-笔记模板/广告案例模板">广告案例模板</a>。<a class="source-link" href="#source-viewer" data-source="source-39" title="查看来源：11-AI与模板/03-常用提示词/广告分析">广告分析</a> 仍为通用提示词框架，尚无完整广告分析示例。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-13"><h2 id="chapter-13" tabindex="-1">口径差异和待补阈值</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>当前整理口径</th>
+<th>待补内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>with base</code> 承接</td>
+<td>关键词库旧注意项允许不带底座谨慎投；SP 关键词规则、总体策略及已验证 SOP 要求匹配带底座版本。本汇总采用只由带底座版本承接</td>
+<td>旧入口存在不同表述，原文保留；不扩大旧例外</td>
+</tr>
+<tr>
+<td>检查周期与动作周期</td>
+<td>周度检查常看 7 天；高相关词加否和重大投放增减至少看 14 天、参考 30 天</td>
+<td>明显低相关的快速清理例外、7–14 天高点击低单的样本阈值</td>
+</tr>
+<tr>
+<td>7 天主卖测试与 14 天增减投放</td>
+<td>前者是新品候选筛选，后者是稳定期重大动作依据</td>
+<td>测试最低点击与订单量、比较公平性</td>
+</tr>
+<tr>
+<td>日内预算金额</td>
+<td>保留原经验金额与时间，不据此推定当前账户已启用</td>
+<td>适用对象、预算层级、正常预算、统计日界、22:00 花费口径</td>
+</tr>
+<tr>
+<td>凌晨自动规则</td>
+<td>保留历史条件及每 15 分钟检测频率</td>
+<td>当前开关、触发次数、预算上限、重复触发限制及 ACOS 保护条件</td>
+</tr>
+<tr>
+<td>竞价与利润判断</td>
+<td>有方向性规则，没有统一量化标准</td>
+<td>初始竞价、加减幅度、分位置和分产品 ACOS/CVR 上限、TACOS 与利润目标</td>
+</tr>
+<tr>
+<td>高点击无单</td>
+<td>不能自行补成固定点击数</td>
+<td>分尺寸、广告类型的最低点击、花费、订单样本</td>
+</tr>
+<tr>
+<td>AMC 与品牌分析</td>
+<td>AMC 是历史观察；品牌分析辅助决策仍待验证</td>
+<td>当前同周期报告、隐私隐藏范围和广告结果</td>
+</tr>
+<tr>
+<td>各尺寸打法</td>
+<td>已有尺寸匹配原则，没有完整的三套尺寸广告方案</td>
+<td>9x9、9x12、10x13 独立结构、预算、竞价与阶段目标</td>
+</tr>
+</tbody>
+</table></div>
+<p>待确认和待验证入口：<a class="source-link" href="#source-viewer" data-source="source-40" title="查看来源：12-收集箱与附件/04-待验证观点">04-待验证观点</a>、<a class="source-link" href="#source-viewer" data-source="source-41" title="查看来源：13-LLM-Wiki工作台/wiki/问题队列/待补证据清单">待补证据清单</a>。当前 <a class="source-link" href="#source-viewer" data-source="source-42" title="查看来源：00-知识库入口/02-当前经营目标">02-当前经营目标</a> 的 TACOS、毛利等目标仍待填写。</p>
+</section>
+<section class="doc-section" data-chapter="chapter-14"><h2 id="chapter-14" tabindex="-1">全量来源目录</h2>
+<h3>广告模块全部 29 页</h3>
+<p>其中 13 页仍为空规则模板；月度复盘等记录模板另行注明。空模板不代表该主题在其他页面完全没有内容。</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="可横向滚动的数据表"><table>
+<thead>
+<tr>
+<th>分类</th>
+<th>页面</th>
+<th>内容状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总体</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-7" title="查看来源：04-广告运营/00-广告总体策略">00-广告总体策略</a></td>
+<td>已有策略和经验入口</td>
+</tr>
+<tr>
+<td>结构</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-8" title="查看来源：04-广告运营/01-广告结构/SP关键词广告">SP关键词广告</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>结构</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-43" title="查看来源：04-广告运营/01-广告结构/SP自动广告">SP自动广告</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>结构</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-44" title="查看来源：04-广告运营/01-广告结构/SP商品投放">SP商品投放</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>结构</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-45" title="查看来源：04-广告运营/01-广告结构/SB视频广告">SB视频广告</a></td>
+<td>空规则模板，素材见 Listing 视频页</td>
+</tr>
+<tr>
+<td>结构</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-46" title="查看来源：04-广告运营/01-广告结构/按产品广告结构">按产品广告结构</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>搜索词</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-12" title="查看来源：04-广告运营/02-搜索词规则/否定关键词规则">否定关键词规则</a></td>
+<td>已有规则和候选</td>
+</tr>
+<tr>
+<td>搜索词</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-9" title="查看来源：04-广告运营/02-搜索词规则/搜索词迁移规则">搜索词迁移规则</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>搜索词</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-13" title="查看来源：04-广告运营/02-搜索词规则/高点击无转化处理">高点击无转化处理</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>搜索词</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-47" title="查看来源：04-广告运营/02-搜索词规则/搜索词相关性分类">搜索词相关性分类</a></td>
+<td>空规则模板，相关性原则散见其他页</td>
+</tr>
+<tr>
+<td>竞价预算</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-48" title="查看来源：04-广告运营/03-竞价预算与广告位/初始竞价规则">初始竞价规则</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>竞价预算</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-49" title="查看来源：04-广告运营/03-竞价预算与广告位/加价与降价规则">加价与降价规则</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>竞价预算</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-19" title="查看来源：04-广告运营/03-竞价预算与广告位/预算调整规则">预算调整规则</a></td>
+<td>已有日内和时段规则</td>
+</tr>
+<tr>
+<td>广告位</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-17" title="查看来源：04-广告运营/03-竞价预算与广告位/搜索顶部规则">搜索顶部规则</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>广告位</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-18" title="查看来源：04-广告运营/03-竞价预算与广告位/商品页面广告位规则">商品页面广告位规则</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-16" title="查看来源：04-广告运营/04-数据判断/数据周期选择">数据周期选择</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-24" title="查看来源：04-广告运营/04-数据判断/AMC营销云搜索词分析">AMC营销云搜索词分析</a></td>
+<td>历史数据观察及候选动作</td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-21" title="查看来源：04-广告运营/04-数据判断/促销期数据判断">促销期数据判断</a></td>
+<td>已有规则</td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-33" title="查看来源：04-广告运营/04-数据判断/品牌分析报告广告优化待验证">品牌分析报告广告优化待验证</a></td>
+<td><span class="status pending">待验证</span></td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-50" title="查看来源：04-广告运营/04-数据判断/CTR-CPC-CVR-ACOS判断">CTR-CPC-CVR-ACOS判断</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-51" title="查看来源：04-广告运营/04-数据判断/TACOS与利润判断">TACOS与利润判断</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>数据</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-52" title="查看来源：04-广告运营/04-数据判断/最低数据量规则">最低数据量规则</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>产品</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-53" title="查看来源：04-广告运营/05-按产品策略/9x9广告策略">9x9广告策略</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>产品</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-54" title="查看来源：04-广告运营/05-按产品策略/9x12广告策略">9x12广告策略</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>产品</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-55" title="查看来源：04-广告运营/05-按产品策略/10x13广告策略">10x13广告策略</a></td>
+<td><span class="status empty">空规则模板</span></td>
+</tr>
+<tr>
+<td>产品</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-11" title="查看来源：04-广告运营/05-按产品策略/颜色变体广告策略">颜色变体广告策略</a></td>
+<td>已有规则，含待验证场景词测试</td>
+</tr>
+<tr>
+<td>检查</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-20" title="查看来源：04-广告运营/06-广告检查清单/每日检查">每日检查</a></td>
+<td>已有日内检查清单</td>
+</tr>
+<tr>
+<td>检查</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-36" title="查看来源：04-广告运营/06-广告检查清单/每周优化">每周优化</a></td>
+<td>已有周度及新品检查清单</td>
+</tr>
+<tr>
+<td>检查</td>
+<td><a class="source-link" href="#source-viewer" data-source="source-37" title="查看来源：04-广告运营/06-广告检查清单/每月复盘">每月复盘</a></td>
+<td>月度记录模板，无已填结果</td>
+</tr>
+</tbody>
+</table></div>
+<h3>原始资料和实验入口</h3>
+<ul>
+<li><a class="source-link" href="#source-viewer" data-source="source-25" title="查看来源：13-LLM-Wiki工作台/raw/广告/2026-06-13-AMC搜索词与转化分析归档">2026-06-13-AMC搜索词与转化分析归档</a></li>
+<li><a class="source-link" href="#source-viewer" data-source="source-31" title="查看来源：13-LLM-Wiki工作台/raw/广告/2026-06-16-知无不言广告目的分析待验证">2026-06-16-知无不言广告目的分析待验证</a></li>
+<li><a class="source-link" href="#source-viewer" data-source="source-56" title="查看来源：13-LLM-Wiki工作台/raw/聊天归档/2026-09-21-ChatGPT网页版对话批量整理">2026-09-21-ChatGPT网页版对话批量整理</a>：含候选否词来源；“广泛匹配数据”“广告组词策略”等依赖未展开附件，不能补写具体方案。</li>
+<li><a class="source-link" href="#source-viewer" data-source="source-57" title="查看来源：13-LLM-Wiki工作台/raw/Listing/2026-08-13-上新-移动端与参数原始要求">2026-08-13-上新-移动端与参数原始要求</a>：颜色场景词差异化来源。</li>
+<li><a class="source-link" href="#source-viewer" data-source="source-58" title="查看来源：13-LLM-Wiki工作台/raw/Listing/2026-07-09-销售心理学在罗马伞运营中的应用">2026-07-09-销售心理学在罗马伞运营中的应用</a>、<a class="source-link" href="#source-viewer" data-source="source-59" title="查看来源：13-LLM-Wiki工作台/raw/Listing/2026-07-09-亚马逊销售心理学通用启发">2026-07-09-亚马逊销售心理学通用启发</a>：内容与广告承接的方法论来源。</li>
+<li><a class="source-link" href="#source-viewer" data-source="source-32" title="查看来源：09-规则案例与实验/01-待验证假设/README">README</a>：四项目标分析假设和品牌分析假设。</li>
+<li><a class="source-link" href="#source-viewer" data-source="source-60" title="查看来源：99-归档/历史广告策略/README">README</a>：当前只有归档框架，没有已填历史策略；归档内容默认不能作为现行执行依据。</li>
+</ul>
+<h3>跨模块来源和辅助模板</h3>
+<ul>
+<li>关键词与内容：<a class="source-link" href="#source-viewer" data-source="source-14" title="查看来源：03-Listing与内容/03-关键词/核心关键词库">核心关键词库</a>、<a class="source-link" href="#source-viewer" data-source="source-15" title="查看来源：03-Listing与内容/03-关键词/不相关与风险词">不相关与风险词</a>、<a class="source-link" href="#source-viewer" data-source="source-10" title="查看来源：03-Listing与内容/04-图片与视频/广告视频规则">广告视频规则</a>、<a class="source-link" href="#source-viewer" data-source="source-61" title="查看来源：03-Listing与内容/Listing优化SOP">Listing优化SOP</a>、<a class="source-link" href="#source-viewer" data-source="source-28" title="查看来源：03-Listing与内容/06-上新资料与验收/上新资料收集与验收清单">上新资料收集与验收清单</a>。</li>
+<li>价格促销：<a class="source-link" href="#source-viewer" data-source="source-62" title="查看来源：05-价格促销与利润/价格体系总览">价格体系总览</a>、<a class="source-link" href="#source-viewer" data-source="source-22" title="查看来源：05-价格促销与利润/优惠券与折扣规则">优惠券与折扣规则</a>、<a class="source-link" href="#source-viewer" data-source="source-23" title="查看来源：05-价格促销与利润/秒杀-Z划算-会员日规则">秒杀-Z划算-会员日规则</a>、<a class="source-link" href="#source-viewer" data-source="source-63" title="查看来源：13-LLM-Wiki工作台/wiki/跨模块结论/价格-库存-转化联动">价格-库存-转化联动</a>、<a class="source-link" href="#source-viewer" data-source="source-34" title="查看来源：13-LLM-Wiki工作台/wiki/运营概念/颜色变体运营">颜色变体运营</a>。</li>
+<li>库存配送：<a class="source-link" href="#source-viewer" data-source="source-64" title="查看来源：06-库存与物流/断货与滞销处理">断货与滞销处理</a>、<a class="source-link" href="#source-viewer" data-source="source-65" title="查看来源：06-库存与物流/销量预测与安全库存">销量预测与安全库存</a>、<a class="source-link" href="#source-viewer" data-source="source-29" title="查看来源：09-规则案例与实验/06-已验证结论/销量-FBA转运预留导致配送时效变长">销量-FBA转运预留导致配送时效变长</a>。</li>
+<li>跨模块策略：<a class="source-link" href="#source-viewer" data-source="source-26" title="查看来源：13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用">销售心理学在罗马伞运营中的应用</a>、<a class="source-link" href="#source-viewer" data-source="source-27" title="查看来源：13-LLM-Wiki工作台/wiki/运营概念/亚马逊消费者心理通用框架">亚马逊消费者心理通用框架</a>、<a class="source-link" href="#source-viewer" data-source="source-66" title="查看来源：13-LLM-Wiki工作台/wiki/策略地图/2027亚马逊运营注意事项">2027亚马逊运营注意事项</a>、<a class="source-link" href="#source-viewer" data-source="source-67" title="查看来源：13-LLM-Wiki工作台/wiki/策略地图/店铺运营策略地图">店铺运营策略地图</a>、<a class="source-link" href="#source-viewer" data-source="source-68" title="查看来源：13-LLM-Wiki工作台/wiki/策略地图/AI接入与运营助手使用方式">AI接入与运营助手使用方式</a>。</li>
+<li>竞品和 AI 模板：<a class="source-link" href="#source-viewer" data-source="source-69" title="查看来源：08-市场竞品与VOC/竞品广告分析">竞品广告分析</a> 为未填观察表；<a class="source-link" href="#source-viewer" data-source="source-39" title="查看来源：11-AI与模板/03-常用提示词/广告分析">广告分析</a>、<a class="source-link" href="#source-viewer" data-source="source-38" title="查看来源：11-AI与模板/04-笔记模板/广告案例模板">广告案例模板</a> 为框架模板。</li>
+<li>事实和边界：<a class="source-link" href="#source-viewer" data-source="source-70" title="查看来源：00-知识库入口/01-AI使用总规则">01-AI使用总规则</a>、<a class="source-link" href="#source-viewer" data-source="source-71" title="查看来源：02-产品事实库/00-产品矩阵总表">00-产品矩阵总表</a>、<a class="source-link" href="#source-viewer" data-source="source-72" title="查看来源：02-产品事实库/05-参数与表述禁区/带底座与不带底座区分">带底座与不带底座区分</a>、<a class="source-link" href="#source-viewer" data-source="source-73" title="查看来源：02-产品事实库/05-参数与表述禁区/不得新增的参数与功能">不得新增的参数与功能</a>。</li>
+</ul></section></article>
+<footer class="footer"><span>JZAC / QZYD · 广告打法总整理 · 2026-11-03<br>14 个章节，73 份来源原文已内嵌。</span><a href="#top">返回顶部 ↑</a></footer></main></div>
+<dialog id="source-viewer" aria-labelledby="source-title"><div class="dialog-head"><div><h2 id="source-title">来源原文</h2><div class="source-path" id="source-path"></div></div><button class="button" id="source-close" autofocus>关闭</button></div>
+<p class="source-note">知识库原文快照。历史记录和待验证内容保留原样，执行条件与状态请结合汇总正文判断。</p><pre class="source-text" id="source-text"></pre></dialog>
+<script id="source-data" type="application/json">[{"id": "source-1", "title": "广告-日内预算消耗判断市场流量与竞价有效性", "path": "09-规则案例与实验/06-已验证结论/广告-日内预算消耗判断市场流量与竞价有效性.md", "content": "# 广告-日内预算消耗判断市场流量与竞价有效性\n\n## 状态\n\n- 结论状态：已验证\n- 记录日期：2026-06-11\n- 来源：用户运营经验\n- 适用模块：广告运营、预算调整、竞价判断、市场流量观察\n\n## 原始结论\n\n每天中国时间下午 `15:00` 将广告预算统一更新为 `$6`，主要用于观察预算消耗速度，从而推测当天罗马伞亚马逊市场整体流量情况。到中国时间晚上 `21:00` 再将预算加回正常预算。\n\n如果中国时间晚上 `19:00` 店铺整体出单量大于等于 `2`，考虑到广告归因存在延迟，这些订单有可能来自当前正在消耗预算的广告组。因此，需要对已经有预算消耗的广告组增加 `$10-$15` 预算，避免潜在有效广告组过早断流。\n\n到中国时间晚上 `20:55` 时，如果每个广告组满足以下任意一点，代表该广告组当前竞价基本合格：\n\n1. 预算耗尽。\n2. 点击次数大于等于 `2`。\n3. 曝光量大于等于 `300`。\n\n如果三点一个都没有满足，则需要增加该广告组竞价。\n\n到中国时间晚上 `22:00` 再次检测预算消耗。如果预算消耗低于 `$18` 或超过 `$35`，代表该广告组竞价可能过低或过高，需要按消耗方向判断并调整。\n\n针对凌晨睡觉期间无法手动增加预算的情况，已经在领星设置自动规则：\n\n- 中国时间 `01:00-04:00`：如果广告组预算耗尽，且广告出单数大于等于 `1`，给该广告组预算增加 `$30`；每 `15` 分钟检测一次。\n- 中国时间 `05:00-07:00`：如果广告组预算耗尽，且广告出单数大于等于 `2`，给该广告组预算增加 `$40`；每 `15` 分钟检测一次。\n\n## 时区说明\n\n| 北京时间 | 用途 | 美西夏令时 PDT | 美西冬令时 PST | 备注 |\n|---|---|---|---|---|\n| 15:00 | 将预算更新为 `$6`，观察消耗速度 | 00:00 | 23:00 前一日 | 用于日内早段流量探测 |\n| 19:00 | 店铺整体出单 `\u003e= 2` 时，给已有预算消耗广告组补 `$10-$15` | 04:00 | 03:00 | 用于覆盖广告归因延迟 |\n| 20:55 | 判断广告组竞价是否合格 | 05:55 | 04:55 | 21:00 恢复正常预算前的最后检查 |\n| 21:00 | 恢复正常预算 | 06:00 | 05:00 | 用户特别提醒：要注意冬令时/夏令时 |\n| 22:00 | 二次检测预算消耗区间 | 07:00 | 06:00 | 判断竞价过高或过低 |\n| 01:00-04:00 | 领星自动补预算规则 1 | 10:00-13:00 前一日 | 09:00-12:00 前一日 | 中国时间凌晨 |\n| 05:00-07:00 | 领星自动补预算规则 2 | 14:00-16:00 前一日 | 13:00-15:00 前一日 | 中国时间清晨 |\n\n## 执行 SOP\n\n### 15:00 低预算探测\n\n1. 将目标广告组预算调整为 `$6`。\n2. 记录各广告组初始预算、当前竞价、昨日表现和当天市场背景。\n3. 观察预算消耗速度，用于判断当天罗马伞市场整体流量强弱。\n\n### 19:00 归因延迟保护补预算\n\n| 判断项 | 阈值 | 动作 |\n|---|---:|---|\n| 店铺整体出单量 | `\u003e= 2` | 检查已有预算消耗的广告组 |\n| 广告组预算消耗 | `\u003e $0` | 对该广告组增加 `$10-$15` 预算 |\n\n执行逻辑：\n\n- 因广告归因存在延迟，`19:00` 时店铺整体出单不一定已经归因到具体广告组。\n- 如果店铺整体出单量已经大于等于 `2`，说明当天有较明确成交信号。\n- 对已经发生预算消耗的广告组补 `$10-$15`，用于保护可能正在产生订单、但尚未完成广告归因的广告组。\n- 没有预算消耗的广告组不按此规则补预算。\n\n### 20:55 竞价合格判断\n\n| 判断项 | 合格阈值 | 解释 |\n|---|---:|---|\n| 预算耗尽 | 是 | 说明该竞价至少能拿到足够流量 |\n| 点击次数 | `\u003e= 2` | 说明广告有实际点击承接 |\n| 曝光量 | `\u003e= 300` | 说明广告能进入足够展示池 |\n\n执行规则：\n\n- 满足任意 `1` 项：该广告组竞价暂定合格。\n- `3` 项全部不满足：增加该广告组竞价。\n\n### 21:00 恢复正常预算\n\n1. 将广告组预算恢复到正常预算。\n2. 正常预算金额以当前广告组策略、后台设置或当日运营计划为准；本规则只定义恢复动作，不定义固定正常预算金额。\n\n### 22:00 二次消耗检查\n\n| 预算消耗 | 判断 | 动作 |\n|---:|---|---|\n| `\u003c $18` | 通常代表竞价或拿量能力偏低 | 检查曝光、点击、广告位，必要时增加竞价 |\n| `$18-$35` | 消耗区间相对正常 | 继续观察 |\n| `\u003e $35` | 通常代表竞价或消耗速度偏高 | 检查 ACOS、点击质量、广告位，必要时降低竞价或控预算 |\n\n## 领星自动规则\n\n| 北京时间 | 检测频率 | 条件 | 动作 | 目的 |\n|---|---:|---|---|---|\n| 01:00-04:00 | 每 `15` 分钟 | 广告组预算耗尽，且广告出单数 `\u003e= 1` | 预算增加 `$30` | 睡觉期间保护已出单广告组不断流 |\n| 05:00-07:00 | 每 `15` 分钟 | 广告组预算耗尽，且广告出单数 `\u003e= 2` | 预算增加 `$40` | 对清晨表现更强的广告组追加预算 |\n\n## 可复用判断\n\n- `$6` 低预算不是为了全天投放，而是为了用消耗速度判断当天市场流量强弱。\n- `19:00` 店铺整体出单 `\u003e= 2` 时，对已有预算消耗广告组补 `$10-$15`，本质是广告归因延迟下的保护动作。\n- 晚上加预算时间不是永远固定不变；每周需要用过去 `7` 天出单时间段和每个时间段出单百分比复盘，必要时调整加预算时间。\n- 对部分表现差但仍有承接价值的广告组，如果问题是预算没有覆盖高出单时间段，可用递增预算工具在订单最多的时间段增加预算。\n- `20:55` 的判断重点是竞价是否有拿量能力，不是判断最终 ACOS。\n- `22:00` 的判断重点是预算消耗是否进入合理区间，低于 `$18` 和超过 `$35` 都需要复查。\n- 凌晨自动规则只对已经满足出单条件的预算耗尽广告组加预算，避免给无转化消耗继续加钱。\n\n## 风险与边界\n\n- 不要把单日预算消耗速度直接等同于市场真实需求，仍需结合天气、周末/工作日、促销、排名、竞品价格和库存状态判断。\n- 如果广告组结构、关键词、广告位发生大改，历史阈值需要重新验证。\n- `19:00` 补预算不能用于完全没有预算消耗的广告组，也不能替代后续 ACOS 和归因复盘。\n- 如果预算耗尽但 ACOS 明显恶化，不能只因为有订单就持续加预算。\n- 递增预算工具不能用于低相关词、承接错误或 ACOS 已明显失控的广告组。\n- 美西时间换算必须区分夏令时和冬令时，尤其是 `21:00` 北京时间恢复正常预算的对应美西时间。\n\n## 复盘指标\n\n| 指标 | 观察时间 | 判断方式 |\n|---|---|---|\n| 15:00-20:55 预算消耗速度 | 每日 | 判断市场早段流量强弱 |\n| 19:00 店铺整体出单量 | 每日 | `\u003e= 2` 触发归因延迟保护补预算 |\n| 19:00 已有预算消耗广告组 | 每日 | 消耗 `\u003e $0` 才纳入补预算 |\n| 20:55 点击次数 | 每日 | `\u003e= 2` 视为竞价合格信号之一 |\n| 20:55 曝光量 | 每日 | `\u003e= 300` 视为竞价合格信号之一 |\n| 20:55 预算是否耗尽 | 每日 | 耗尽视为竞价合格信号之一 |\n| 22:00 预算消耗 | 每日 | `\u003c $18` 或 `\u003e $35` 触发复查 |\n| 广告订单数 | 每日/凌晨自动规则 | 判断是否允许领星自动加预算 |\n| ACOS / CVR / CPC | 每日复盘 | 判断加预算和调竞价是否有效 |\n| 出单时间段占比 | 每周 / 最近 7 天 | 判断晚上加预算时间是否需要调整 |\n| 递增预算工具触发后订单、ACOS、CVR | 后续 7 天 | 判断高出单时间段加预算是否有效 |\n\n## 待补数据\n\n- 适用广告组列表。\n- 各广告组正常预算金额。\n- 每个广告组当前基础竞价和竞价调整幅度。\n- 15:00-20:55 消耗速度与当天整体订单量之间的历史对应关系。\n- 19:00 补预算广告组在归因完成后的实际广告订单、ACOS 和 CVR。\n- 22:00 低于 `$18` 或超过 `$35` 后的具体调价幅度。\n- 过去 `7` 天出单时间段统计样例。\n- 递增预算工具触发记录和效果复盘。\n"}, {"id": "source-2", "title": "广告-每周优化检查SOP", "path": "09-规则案例与实验/06-已验证结论/广告-每周优化检查SOP.md", "content": "# 广告-每周优化检查SOP\n\n## 状态\n\n- 结论状态：已验证\n- 记录日期：2026-06-11\n- 来源：用户运营经验\n- 适用模块：广告运营、每周优化、否定关键词、投放词分析、广告位分析、广告组诊断\n\n## 原始结论\n\n每周广告需要做以下事情：\n\n1. 否定相关度低的关键词，或者有大量点击但不出单的关键词。\n2. 查看各个投放词最近 `7` 天的表现。\n3. 查看各个广告组不同位置的表现，包括首页、其他搜索位置、商品页面。\n4. 拓展新词，特别是精准长尾词组。\n5. 对于最近 `7` 天表现差的广告组，需要考虑是否增加广告关键词、增加广告变体、调整广告，或降价。\n6. 周二作为广告稳定时期的固定广告复盘优化日；推新品期间节奏需要加快，每 `2` 天至少复盘一次。\n7. 每周分析过去 `7` 天出单时间段和每个时间段出单百分比，用于调整晚上加预算时间；表现差但仍有承接价值的广告组，可用递增预算工具在高出单时间段增加预算。\n\n## 复盘频率规则\n\n| 场景 | 复盘频率 | 复盘重点 |\n|---|---:|---|\n| 稳定投放期 | 每周二固定复盘 | 否词、投放词最近 `7` 天表现、广告位表现、精准长尾拓词、表现差广告组处理 |\n| 推新品期 | 每 `2` 天至少复盘一次 | 快速判断曝光是否起来、点击是否有效、预算是否卡住、核心词/长尾词是否需要补充、低相关流量是否需要及时否定 |\n\n执行边界：\n\n- 稳定期不要每天因为短期波动频繁大改，周二集中复盘可以保持广告结构稳定。\n- 推新品期不能等到完整 `7` 天后才处理，因为新品早期需要更快发现流量不足、词不准、预算消耗异常和转化承接问题。\n- 新品每 `2` 天复盘不等于每次都必须大幅改价或改竞价；优先做小步调整，并记录动作与后续指标。\n\n## 执行 SOP\n\n### 0. 先看最近 3 天广告动作反馈\n\n复盘开始时先看最近 `3` 天广告数据，并对照自己近期做过的广告动作。\n\n| 检查对象 | 判断重点 | 动作 |\n|---|---|---|\n| 最近 `3` 天整体数据 | Spend、Orders、Sales、ACOS、CPC、CVR 是否有明显变化 | 判断近期广告动作是否可能产生正面影响 |\n| 最近 `3` 天操作记忆 | 是否做过加/减竞价、加词、否词、广告位调整、变体投放调整 | 把动作与数据变化对应起来 |\n| 后续 AI 分析 | 抓取 `7-14` 天广告动作记录和数据变化 | 让 AI 自动分析哪些动作带来正面影响 |\n\n最近 `3` 天数据只用于建立近期判断，不直接作为否定高相关词、关闭商品投放或大幅重构广告组的唯一依据。\n\n### 1. 否定低相关和高点击无单关键词\n\n| 检查对象 | 判断重点 | 动作 |\n|---|---|---|\n| 搜索词 | 是否与罗马伞、尺寸、底座、灯光、使用场景相关 | 低相关则否定 |\n| 高点击无转化词 | `7-14` 天点击次数多但订单数据差，或约 `30` 天数据仍较差 | 先判断相关性；高相关优先降竞价，长期差再否定 |\n| 误导性词 | 可能引来错误预期，如底座、尺寸、功能不匹配 | 优先否定或拆分投放 |\n\n### 2. 查看投放词最近 7 天表现\n\n每个投放词至少看：\n\n| 指标 | 用途 |\n|---|---|\n| Spend | 判断消耗压力 |\n| Clicks | 判断是否有足够点击 |\n| Orders | 判断是否出单 |\n| Sales | 判断销售贡献 |\n| ACOS | 判断广告效率 |\n| CPC | 判断竞价成本 |\n| CTR | 判断点击吸引力 |\n| CVR | 判断转化承接 |\n\n加/减竞价主要看最近 `7` 天数据；涉及否词、加词、增加或关闭商品广告投放时，至少看 `14` 天数据，并把 `30` 天数据纳入考虑。\n\n### 3. 查看广告组不同位置表现\n\n每个广告组需要拆看：\n\n| 位置 | 判断用途 |\n|---|---|\n| 首页 / Top of Search | 判断核心词抢位是否有效 |\n| 其他搜索位置 / Rest of Search | 判断中低位流量是否有性价比 |\n| 商品页面 / Product Pages | 判断竞品页面或关联流量是否有效 |\n\n广告位置百分比调整主要看最近 `3` 天和 `7` 天数据。\n\n### 3.1 查看同一广告投放下不同变体表现\n\n同一个广告投放下，需要拆看不同变体各自的广告表现。\n\n| 检查对象 | 判断重点 | 动作 |\n|---|---|---|\n| 不同尺寸变体 | Spend、Orders、Sales、ACOS、CVR 是否明显不同 | 决定是否增加或减少某个尺寸的广告投放 |\n| 带底座 / 不带底座变体 | 搜索词和变体承接是否匹配 | 避免需求错配导致广告浪费 |\n| 不同颜色变体 | 点击后是否能转化 | 判断是否继续投放、降竞价或调整承接 |\n\n增加或关闭商品广告投放这类较重动作，至少看 `14` 天数据，并结合 `30` 天数据辅助判断。\n\n前期推新品或推主卖候选变体时，可以先给多个主卖候选变体约 `7` 天测试机会。测试后如果某个主卖变体在 Orders、ACOS、CVR、CPC、CTR 和自然订单承接上明显更好，后续核心词、精准长尾词、主要预算和优质广告位应尽量集中到该变体，用集中广告信号提升权重并带动自然流量。详细规则见 [[09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体]]。\n\n### 3.2 查看 AMC 人群百分比表现\n\nAMC 人群百分比表现主要看 `7` 天和 `14` 天数据。\n\n| 判断结果 | 动作 |\n|---|---|\n| 人群表现好 | 考虑增加百分比 |\n| 人群表现差 | 考虑减少百分比 |\n| 样本不足 | 继续观察，不急于调整 |\n\n### 4. 拓展新词和精准长尾词组\n\n每周优化不只做否词，也要主动拓展新词，尤其是更容易精准承接的长尾词组。\n\n| 新词来源 | 判断重点 | 动作 |\n|---|---|---|\n| 搜索词报告中有点击或出单的长尾词 | 是否包含尺寸、功能、底座、灯光、形状或场景 | 提取为精准或词组投放 |\n| 竞品标题/五点/评论中的高相关表达 | 是否和产品事实一致 | 加入候选词库，测试精准长尾 |\n| Listing 核心词组合 | 尺寸 + 品类 + 功能 + 场景 | 组合成长尾词组 |\n| 高相关但流量不足的投放词 | 是否可扩展同义词、场景词、尺寸词 | 拓展相近长尾词 |\n| 自动广告组出单好的用户搜索词 | 是否具备独立承接价值 | 迁移到手动组或单独精准广告组 |\n\n优先拓展方向：\n\n- 尺寸 + 品类：如 `9x12 cantilever patio umbrella`。\n- 功能 + 品类：如 `cantilever umbrella with lights`。\n- 底座 + 品类：只用于能承接的带底座变体。\n- 场景 + 品类：如 pool deck、backyard、outdoor dining 等高相关场景。\n\n同一个手动广告组里的词，流量体量尽量相当，避免大词吃掉预算后小词没有测试机会。\n\n### 5. 处理最近 7 天表现差的广告组\n\n表现差的广告组不要只做一个动作，需要按原因拆解：\n\n| 可能问题 | 判断方式 | 可选动作 |\n|---|---|---|\n| 词太少或流量不足 | 曝光低、点击少、预算消耗慢 | 增加广告关键词 |\n| 变体承接弱 | 有点击但转化弱，可能颜色/尺寸/带底座版本不匹配 | 增加或更换广告变体 |\n| 广告设置不合适 | CPC 高、广告位差、预算消耗异常 | 调整竞价、预算、广告位加价 |\n| 预算错过高出单时间段 | 过去 `7` 天出单时间段集中，但广告组预算没有覆盖主出单时段 | 调整晚上加预算时间，或用递增预算工具在高出单时间段加预算 |\n| 价格承接弱 | 点击正常但 CVR 低，竞品价格更有优势 | 考虑降价、Coupon 或促销 |\n\n## 风险与边界\n\n- 不要只因为关键词 7 天无单就机械否定，必须先看相关性、点击量和产品承接问题。\n- 对低相关词可以更果断否定；对高相关但无单词，应先判断是否是价格、Listing、变体或广告位问题，优先降竞价而不是直接否定。\n- 能出单的词很多，约 `30` 天数据仍表现较差，或 `7-14` 天点击次数多但订单数据差的词，可以否掉；后续如果广告组数据不好，可以再考虑把这个词重新放出来。\n- 查看广告位表现时，要区分首页、其他搜索位置、商品页面，不要只看广告组总 ACOS。\n- 调整广告位置百分比时，主要看最近 `3` 天和 `7` 天数据。\n- 调整晚上加预算时间时，必须看过去 `7` 天出单时间段和各时间段出单百分比。\n- AMC 人群百分比调整主要看 `7` 天和 `14` 天数据。\n- 拓展新词时优先拓展精准长尾词组，不要把低相关大词直接扩进广告组。\n- 同一个手动组里的词尽量保持流量体量相当。\n- 带底座、尺寸、灯光相关长尾词必须由对应变体承接，避免版本不匹配。\n- 表现差的广告组如果缺流量，优先考虑增加关键词或变体；如果有流量无转化，再考虑调价、调 Listing 或否词。\n- 前期多主卖变体测试后，不要长期平均分散核心预算；但搜索词明确指向尺寸、底座、灯光或颜色需求时，仍必须由匹配变体承接。\n- 罗马伞是季节性产品，`30` 天以上数据不作为当前广告动作的主要依据。\n\n## 输出结果\n\n每周优化后应输出：\n\n- 最近 `3` 天广告动作与数据变化对照。\n- 否定关键词清单。\n- 最近 7 天表现好的投放词清单。\n- 最近 7 天表现差的投放词清单。\n- 最近 `14` 天和 `30` 天否词、加词、增加/关闭商品广告投放判断。\n- 新增精准长尾词组清单。\n- 自动广告组出单好、值得迁移到手动组的搜索词清单。\n- 值得单独拆精准广告组的用户搜索词清单。\n- 各广告组广告位表现结论。\n- AMC 人群百分比调整建议。\n- 过去 `7` 天出单时间段和各时间段出单百分比。\n- 需要调整晚上加预算时间的广告组或店铺级策略。\n- 适合用递增预算工具在高出单时间段补预算的广告组清单。\n- 需要增加关键词的广告组。\n- 需要增加或更换广告变体的广告组。\n- 需要调价、Coupon 或促销承接的广告组。\n\n推新品期间每 `2` 天复盘后应额外输出：\n\n- 新品广告组曝光、点击、花费和订单是否达到预期。\n- 核心词、精准长尾词是否需要新增或拆分。\n- 是否存在低相关搜索词需要及时否定。\n- 是否存在预算消耗过慢、预算过早耗尽或竞价明显不合格。\n- 下一轮 `2` 天观察动作。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 搜索词相关性 | 每周 | 是否和产品、尺寸、底座、灯光、场景匹配 |\n| 点击无单词 | 最近 7 天 | 点击多但无广告订单 |\n| 新增长尾词组 | 每周 | 是否高相关、可承接、可测试 |\n| 最近广告动作反馈 | 最近 3 天 | 判断动作是否可能产生正面影响 |\n| 投放词 ACOS | 最近 7 天 | 判断效率 |\n| 广告位 ACOS | 最近 7 天 | 首页/其他/商品页面分别判断 |\n| 广告位置百分比 | 最近 3 天 / 最近 7 天 | 判断是否需要调整位置百分比 |\n| 出单时间段占比 | 最近 7 天 | 判断晚上加预算时间是否需要调整 |\n| 递增预算工具效果 | 后续 7 天 | 判断高出单时间段加预算是否有效 |\n| AMC 人群百分比 | 最近 7 天 / 最近 14 天 | 判断是否增加或减少百分比 |\n| 广告组 CVR | 最近 7 天 | 判断承接能力 |\n| 广告组 Spend | 最近 7 天 | 判断消耗压力 |\n| 否词 / 加词 / 增减商品投放 | 最近 14 天 / 最近 30 天 | 判断较重动作是否有足够数据支持 |\n| 新品广告曝光/点击/花费/订单 | 每 2 天 | 判断推新品广告是否及时拿到有效流量 |\n| 新品低相关搜索词 | 每 2 天 | 及时否定，避免新品期预算浪费 |\n\n## 待补数据\n\n- “大量点击但不出单”的具体点击阈值。\n- “最近 7 天表现差”的 ACOS、CVR、Spend 或订单阈值。\n- 精准长尾词组进入精准匹配或词组匹配的优先级规则。\n- 不同尺寸、带底座/不带底座广告组是否使用不同判断阈值。\n- 推新品期间每 `2` 天复盘时，曝光、点击、花费、订单、ACOS、CVR 的最小动作阈值。\n- 广告动作记录如何自动抓取，并与 `7-14` 天数据变化对齐。\n- AMC 人群百分比增加或减少的具体阈值。\n- 出单时间段统计应按小时还是按运营时间段聚合。\n- 递增预算工具在不同广告组上的触发阈值和预算增幅。\n"}, {"id": "source-3", "title": "广告-秒杀最后一小时加广告", "path": "09-规则案例与实验/06-已验证结论/广告-秒杀最后一小时加广告.md", "content": "# 广告-秒杀最后一小时加广告\n\n## 结论状态\n\n- 状态：已验证结论\n- 来源：用户 2026-06-15 口述\n- 适用模块：广告运营、促销期数据判断、秒杀/Deal 配合投放\n\n## 用户原始结论\n\n\u003e 广告 已验证 在秒杀最后一小时加广告\n\n补充机制：\n\n\u003e 秒杀最后一小时，因为有倒计时的存在，往往会让买家为了抓住优惠下单。\n\n## 适用场景\n\n- 产品正在参加秒杀、Lightning Deal、Best Deal、7-Day Deal 或类似限时促销。\n- 秒杀已进入最后 `1` 小时。\n- 活动前台价格、Coupon 叠加和利润底线已经检查过。\n- 广告组本身与参加秒杀的 ASIN / 变体匹配，不能用不相关广告组抢流量。\n\n## 操作规则\n\n秒杀最后一小时可以主动加强广告，以利用限时结束前的购买紧迫感和促销流量。\n\n该动作的核心依据是：秒杀倒计时会强化买家的时间压力和错过优惠的心理成本。最后一小时如果广告仍能把高相关买家引入详情页，买家更容易在“优惠即将结束”的提示下完成下单。\n\n可执行动作包括：\n\n1. 给表现较好的相关广告组补预算，避免最后一小时断流。\n2. 对核心成交词、高相关长尾词或已出单广告组适度提高竞价。\n3. 优先给与秒杀 ASIN 完全匹配的广告活动加广告，不把预算加到非活动变体或承接不匹配变体。\n4. 如果已有广告组 ACOS 明显失控，不因“最后一小时”无条件继续加广告。\n\n## 判断优先级\n\n| 优先级 | 广告对象 | 动作 |\n|---|---|---|\n| P1 | 秒杀 ASIN 对应的已出单广告组 | 优先补预算或小幅加竞价 |\n| P1 | 核心成交词、精准长尾词、AMC 已验证购买词 | 优先保护曝光和点击 |\n| P1 | 已经看过或点击过促销商品、仍可能受倒计时影响的高相关流量 | 优先避免广告断流 |\n| P2 | 有点击、有加购迹象但暂未归因出单的高相关词 | 可小额测试 |\n| P3 | 广泛大词、低相关词、非秒杀变体广告组 | 不因秒杀最后一小时盲目加广告 |\n\n## 风险边界\n\n- 加广告前必须确认秒杀价、Coupon、其他折扣叠加后仍不低于利润底线。\n- 秒杀最后一小时加广告是促销期冲刺动作，不等于全天放开预算。\n- 不能把预算加到承接不匹配的尺寸、颜色、灯光或带底座/不带底座变体。\n- 如果最后一小时 CPC 快速升高、ACOS 恶化或无订单，不应持续加码。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 最后一小时广告花费 | 秒杀最后 1 小时 | 判断加广告成本 |\n| 最后一小时广告订单 | 秒杀最后 1 小时及归因延迟后 | 判断是否带来直接转化 |\n| ACOS / CPC / CVR | 秒杀最后 1 小时及活动后 24 小时 | 判断加广告质量 |\n| 秒杀总订单变化 | 活动结束后 | 对比未加广告场次或前几小时表现 |\n| 最后一小时订单占比 | 活动结束后 | 判断倒计时是否带来冲刺转化 |\n| 单件毛利 | 活动结束后 | 检查促销价和广告叠加后是否仍可接受 |\n\n## 待补数据\n\n- 适用秒杀 ASIN / SKU。\n- 最后一小时加广告的具体预算或竞价幅度。\n- 加广告前后最后一小时订单、花费、ACOS、CPC、CVR。\n- 最后一小时订单占整场秒杀订单的比例，以及是否明显高于前几个小时。\n- 是否存在不同尺寸、带底座/不带底座、灯款之间的效果差异。\n"}, {"id": "source-4", "title": "广告-复盘步骤与数据周期选择", "path": "09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择.md", "content": "# 广告-复盘步骤与数据周期选择\n\n## 状态\n\n- 结论状态：已验证\n- 记录日期：2026-06-16\n- 来源：用户运营经验\n- 适用模块：广告运营、广告复盘、数据周期选择、否定关键词、搜索词迁移、广告位、人群百分比、变体投放\n\n## 原始结论\n\n广告复盘时先看最近 `3` 天广告数据，因为 `3` 天内的广告表现以及自己做过的广告操作仍有大概印象，可以判断哪些广告动作可能产生正面影响。\n\n后续如果能记录并抓取每次广告动作，就可以让 AI 将 `7-14` 天的广告操作记录与这期间的数据变化做自动分析。\n\n当涉及否词、加词、增加或关闭商品广告投放时，至少要看 `14` 天数据，`30` 天数据也需要纳入考虑范围。罗马伞属于季节性产品，`30` 天以上的数据不用作为主要判断依据，因为季节流量大小会影响结论。\n\n加/减竞价主要看最近 `7` 天数据。\n\n## 核心复盘顺序\n\n| 步骤 | 复盘对象 | 推荐周期 | 主要用途 |\n|---:|---|---|---|\n| 1 | 最近广告动作与整体数据变化 | 最近 `3` 天 | 结合记忆中的操作，判断近期动作是否有正面影响 |\n| 2 | 同一广告投放下不同变体表现 | `7-14` 天，重大增减投放看 `14-30` 天 | 判断是否需要增加、减少或关闭某个商品/变体的广告投放 |\n| 3 | 不同广告位置表现 | 最近 `3` 天和 `7` 天 | 判断 Top of Search、Rest of Search、Product Pages 位置百分比是否需要调整 |\n| 4 | AMC 人群百分比表现 | `7` 天和 `14` 天 | 根据人群表现增加或减少百分比 |\n| 5 | 投放词表现 | 竞价看 `7` 天；否词/加词看 `14-30` 天 | 判断降竞价、迁移到手动组、否词或继续观察 |\n| 6 | 用户搜索词表现 | `7-14` 天，重要动作看 `14-30` 天 | 主要用于否词，以及判断是否单独拿出来打精准广告组 |\n\n## 动作与数据周期规则\n\n| 动作 | 主要数据周期 | 辅助周期 | 判断规则 |\n|---|---:|---:|---|\n| 判断最近广告动作是否有效 | `3` 天 | `7` 天 | 先用近期数据结合操作记忆判断方向，不直接做重度否词或关闭动作 |\n| 加/减竞价 | `7` 天 | `3` 天 | `3` 天看近期变化，`7` 天作为主要判断依据 |\n| 调整广告位置百分比 | `3` 天和 `7` 天 | `14` 天 | 位置百分比变化主要看 `3` 天和 `7` 天数据，避免单日噪音 |\n| 调整 AMC 人群百分比 | `7` 天和 `14` 天 | `30` 天 | 根据人群表现增加或减少百分比 |\n| 加词 | 至少 `14` 天 | `30` 天 | 自动广告组出单数据好的词，可以迁移到手动组 |\n| 否词 | 至少 `14` 天 | `30` 天 | 尽量不轻易否词；高相关表现不好优先降竞价，长期差或点击多订单差再否 |\n| 增加/关闭商品广告投放 | 至少 `14` 天 | `30` 天 | 必须比较同一广告投放下不同变体的各自广告表现 |\n| 单独拆精准广告组 | `7-14` 天 | `30` 天 | 用户搜索词表现好或具备独立测试价值时，可单独拿出来打精准广告组 |\n\n## 投放词与搜索词处理规则\n\n### 投放词\n\n- 尽量不直接否词。\n- 如果投放词表现不好，优先考虑降低竞价。\n- 自动广告组中出单数据较好的词，可以拿到手动组来打。\n- 同一个手动广告组里的词，流量体量尽量相当，避免大词吃掉预算后小词没有测试机会。\n\n### 否词\n\n- 能出单的词很多，约 `1` 个月数据表现仍较差的词可以否掉。\n- 或者 `7-14` 天点击次数多、订单数据差的词也可以否掉。\n- 不用过度担心否掉主流词；如果后续广告组数据变差，可以再考虑把这个词重新放出来。\n- 高相关但短期表现不好时，优先先降竞价，不要只因为短期无单就机械否定。\n\n### 用户搜索词\n\n- 用户搜索词数据主要用于否词。\n- 用户搜索词数据也用于判断某个词是否值得单独拿出来打精准广告组。\n- 搜索词进入精准广告组前，需要确认对应尺寸、底座、灯光、颜色或场景能被投放变体承接。\n\n## 季节性边界\n\n- 罗马伞是季节性产品，`30` 天以上的数据不作为主要判断依据。\n- `30` 天以上的数据可以作为历史参考，但不能直接覆盖当前季节流量、当前价格、当前广告结构和当前库存状态。\n- 大促、秒杀、断货、价格大改、Listing 大改、广告结构大改期间，需要单独标注，否则会污染周期判断。\n\n## AI 自动分析方向\n\n后续如果能抓取每次广告动作，可以让 AI 做以下分析：\n\n- 将 `7-14` 天广告操作记录与广告数据变化对齐。\n- 判断某次加价、降价、否词、加词、位置百分比调整、变体增减投放是否带来正面变化。\n- 区分动作影响与季节流量变化、大促、断货、价格变化、Listing 变化的影响。\n- 输出下一轮广告动作建议和需要观察的指标。\n\n## 复盘输出\n\n每次广告复盘应输出：\n\n- 最近 `3` 天数据变化和近期广告动作回顾。\n- 最近 `7` 天需要加/减竞价的投放词、广告组或广告位。\n- 最近 `14` 天和 `30` 天需要加词、否词、增加/关闭变体投放的对象。\n- 自动广告组中值得迁移到手动组的搜索词。\n- 需要单独拆精准广告组的用户搜索词。\n- 需要调整广告位置百分比的广告组。\n- 需要调整 AMC 人群百分比的对象。\n\n## 待补数据\n\n- “点击次数多、订单数据差”的点击阈值和订单阈值。\n- 不同广告组类型下，`7` 天加/减竞价的 ACOS、CPC、CVR 阈值。\n- AMC 人群百分比增加或减少的具体阈值。\n- 变体投放增加/关闭时，不同尺寸、带底座/不带底座、颜色之间的最小数据量要求。\n"}, {"id": "source-5", "title": "广告-每周出单时间段复盘与递增预算", "path": "09-规则案例与实验/06-已验证结论/广告-每周出单时间段复盘与递增预算.md", "content": "# 广告-每周出单时间段复盘与递增预算\n\n## 状态\n\n- 结论状态：已验证\n- 记录日期：2026-06-17\n- 来源：用户运营经验\n- 适用模块：广告运营、每周广告分析、预算调整、出单时间段、递增预算工具\n\n## 原始结论\n\n每周广告分析也要分析过去 `7` 天的出单时间段，以及每个时间段的出单百分比，然后用这个结果调整晚上加预算的时间。\n\n针对有些表现差的广告组，可以通过递增预算工具，在出单最多的时间段给它增加预算。\n\n## 核心规则\n\n每周复盘时，不能只看广告组总 spend、orders、ACOS 和广告位，还要看过去 `7` 天订单集中在哪些时间段。\n\n| 分析对象 | 统计方式 | 用途 |\n|---|---|---|\n| 过去 `7` 天出单时间段 | 按小时或运营定义时间段统计订单数 | 找出订单集中时间 |\n| 每个时间段出单百分比 | 时间段订单数 / 7 天总订单数 | 判断主出单时段权重 |\n| 广告组对应时间段表现 | 对比订单、预算消耗、ACOS、CVR | 判断是否需要定时加预算 |\n| 表现差广告组 | 找是否因为预算错过高转化时间段 | 用递增预算工具在高订单时段补预算 |\n\n## 操作 SOP\n\n### 1. 统计过去 7 天出单时间段\n\n每周广告复盘时，先把过去 `7` 天订单按时间段汇总。\n\n推荐输出：\n\n| 时间段 | 订单数 | 出单占比 | 备注 |\n|---|---:|---:|---|\n| 00:00-03:00 | 待统计 | 待统计 | 是否凌晨仍有转化 |\n| 03:00-06:00 | 待统计 | 待统计 | 是否接近美西早晨 |\n| 06:00-09:00 | 待统计 | 待统计 | 是否需要提前加预算 |\n| 09:00-12:00 | 待统计 | 待统计 | 是否进入主转化窗口 |\n| 12:00-15:00 | 待统计 | 待统计 | 是否午后集中 |\n| 15:00-18:00 | 待统计 | 待统计 | 是否傍晚集中 |\n| 18:00-21:00 | 待统计 | 待统计 | 是否晚上集中 |\n| 21:00-24:00 | 待统计 | 待统计 | 是否夜间仍有订单 |\n\n时间段可以按北京时间或美西时间统计，但必须在报表里写清楚时区，并注意夏令时/冬令时。\n\n### 2. 用出单占比调整晚上加预算时间\n\n如果过去 `7` 天订单集中在某些时间段，晚上加预算时间应围绕这些高订单时段调整，而不是固定只按历史习惯加预算。\n\n| 情况 | 动作 |\n|---|---|\n| 高出单时段早于当前加预算时间 | 考虑提前加预算，避免高转化时段前预算不足 |\n| 高出单时段晚于当前加预算时间 | 可保留部分预算或延后补预算，避免过早消耗完 |\n| 出单时段分散 | 不宜把预算集中到单一时间段，继续按日内节奏观察 |\n| 出单集中但 ACOS 差 | 不能只因订单集中就加预算，需先判断利润和转化质量 |\n\n### 3. 对表现差广告组使用递增预算工具\n\n对于部分表现差的广告组，如果复盘发现问题不是词不准或 Listing 承接差，而是预算没有覆盖到高出单时间段，可以通过递增预算工具在订单最多的时间段增加预算。\n\n适用条件：\n\n- 过去 `7` 天存在明确高出单时间段。\n- 广告组在该时间段有点击或订单信号。\n- 广告组不是低相关流量、不是版本承接错误、不是 ACOS 明显失控。\n- 加预算动作可被记录并在后续 `7` 天复盘。\n\n不适用条件：\n\n- 广告组搜索词低相关。\n- 商品/变体承接错误。\n- 高出单时间段虽然有订单，但 ACOS 已明显失控。\n- 库存不足、价格承接弱或利润不足。\n\n## 与现有规则的关系\n\n- 与 [[09-规则案例与实验/06-已验证结论/广告-日内预算消耗判断市场流量与竞价有效性]] 兼容：原有 `19:00`、`21:00`、`22:00` 预算节奏仍然保留，但每周应根据过去 `7` 天出单时间段复盘是否需要调整晚上加预算时间。\n- 与 [[09-规则案例与实验/06-已验证结论/广告-每周优化检查SOP]] 兼容：每周复盘新增“出单时间段占比”作为检查项。\n- 与 [[09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择]] 兼容：该规则使用最近 `7` 天数据，适合预算时间段和递增预算工具复盘。\n\n## 风险与边界\n\n- 出单时间段占比不能单独决定加预算，必须结合广告组 ACOS、CPC、CVR、库存、利润和搜索词相关性。\n- 递增预算工具只适用于有明确高转化时间段、且广告组仍有承接价值的情况。\n- 不要为了补救低相关或承接错误的广告组而在高出单时间段继续加预算。\n- 需要注意北京时间与美西时间换算，尤其是夏令时和冬令时。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 各时间段订单数 | 最近 `7` 天 | 找高出单时间段 |\n| 各时间段出单占比 | 最近 `7` 天 | 判断订单集中度 |\n| 高出单时间段广告组预算消耗 | 最近 `7` 天 | 判断是否错过高转化窗口 |\n| 递增预算触发后订单 | 后续 `7` 天 | 判断补预算是否有效 |\n| 递增预算触发后 ACOS / CVR / CPC | 后续 `7` 天 | 判断是否值得保留 |\n\n## 待补数据\n\n- 过去 `7` 天订单按小时或时间段统计样例。\n- 当前“晚上加预算时间”和各广告组递增预算工具设置。\n- 递增预算工具触发记录。\n- 递增预算前后 `7` 天订单、ACOS、CVR、CPC 和利润变化。\n"}, {"id": "source-6", "title": "广告-前期多主卖变体测试后集中推最佳变体", "path": "09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体.md", "content": "# 广告-前期多主卖变体测试后集中推最佳变体\n\n## 状态\n\n- 结论状态：已验证\n- 记录日期：2026-07-06\n- 来源：用户运营经验\n- 适用模块：广告运营、变体广告策略、推新品、主卖变体选择、自然流量获取\n\n## 原始结论\n\n前期推广告时，如果有多个主卖变体，在前期约一星期测试后，应分析广告数据，选出数据最好的那个主卖变体。后续所有广告尽量集中去推这个变体，集中广告权重，使该变体更快获得更多自然流量。\n\n## 适用条件\n\n| 条件 | 说明 |\n|---|---|\n| 多个主卖候选变体 | 例如不同颜色、尺寸或带底座版本都可能承担主流量 |\n| 已完成前期测试 | 通常至少完成约 `7` 天广告测试 |\n| 数据可比较 | 各变体有相近或可解释的曝光、点击、花费和订单样本 |\n| 产品承接一致 | 搜索词、尺寸、灯光、底座和颜色需求能被候选变体正确承接 |\n\n## 核心判断指标\n\n选择主推变体时，不只看订单数，应综合：\n\n| 指标 | 判断用途 |\n|---|---|\n| Spend | 判断广告消耗和拿量能力 |\n| Clicks | 判断是否有足够测试样本 |\n| Orders | 判断直接成交能力 |\n| Sales | 判断销售贡献 |\n| ACOS | 判断广告效率 |\n| CVR | 判断点击后的转化承接 |\n| CPC | 判断拿量成本 |\n| CTR | 判断前台吸引力 |\n| 自然订单变化 | 判断广告集中后是否带动自然流量 |\n\n## 操作规则\n\n1. 前期 `7` 天内，让多个主卖候选变体都有基本测试机会。\n2. 测试结束后，按广告订单、ACOS、CVR、CPC、CTR 和自然订单变化选出表现最好的主卖变体。\n3. 将核心词、精准长尾词、主要预算和优质广告位尽量集中到该主卖变体。\n4. 对非主推变体保留少量必要测试、防守或清库存预算，不再平均分散主预算。\n5. 集中投放后继续观察 `7-14` 天，判断该变体自然流量、自然订单和整体广告效率是否改善。\n\n## 预期效果\n\n- 减少广告预算在多个变体之间平均分散。\n- 集中订单和点击信号，提高主卖变体权重。\n- 更快带动该变体的自然流量和自然订单。\n- 让广告结构更清晰，便于后续判断词、广告位和预算动作是否有效。\n\n## 风险边界\n\n- “所有广告尽量集中”不等于完全关闭所有其他变体广告；防守、清库存、低成本测试和特定长尾词承接仍可保留。\n- 如果搜索词明确指向某个尺寸、底座、灯光或颜色需求，必须由能正确承接的变体投放，不能为了集中权重而投给不匹配变体。\n- 如果最佳变体库存不足、价格无优势、Review 明显弱或 Listing 承接差，不应盲目集中全部预算。\n- `7` 天测试期样本不足时，不应强行定主卖，应延长测试或降低结论强度。\n- 该规则适用于前期主卖变体选择和推新品，不等同于稳定期所有变体长期只推一个。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 主推变体广告订单 | 集中后 `7-14` 天 | 是否上升 |\n| 主推变体自然订单 | 集中后 `7-14` 天 | 是否随广告集中同步上升 |\n| 主推变体 ACOS / CVR | 集中后 `7-14` 天 | 是否保持或改善 |\n| 其他变体订单损失 | 集中后 `7-14` 天 | 判断是否牺牲过大 |\n| 父体总订单 | 集中后 `7-14` 天 | 判断集中推是否带动整体增长 |\n| 核心词自然排名 | 集中后 `7-14` 天 | 判断权重是否改善 |\n\n## 待补数据\n\n- 多主卖候选变体测试期的最小点击和订单样本阈值。\n- “数据最好”的优先级公式：订单、ACOS、CVR、CPC、CTR、自然订单各自权重。\n- 集中投放后自然流量提升的量化判断方式。\n- 需要保留给非主推变体的最低测试预算比例。\n"}, {"id": "source-7", "title": "00-广告总体策略", "path": "04-广告运营/00-广告总体策略.md", "content": "# 广告总体策略\n\n## 全量汇总入口\n\n- [[13-LLM-Wiki工作台/wiki/策略地图/广告打法总整理]]：汇总广告模块全部 29 页、6 篇广告已验证经验，以及关键词、AMC、素材、促销、配送和待验证思路；列出空模板、口径差异和待补阈值。\n\n## 目标分层\n\n- 拉排名：核心词和高相关功能词。\n- 保利润：已验证转化词和低 ACOS 商品投放。\n- 挖词：自动广告、广泛匹配、词组匹配。\n- 防守：品牌词、己方 ASIN、相关变体。\n- 清库存：滞销变体、季节尾期、促销期组合投放。\n\n## 历史高相关方向\n\n以下是历史工作中出现过的高信号方向，使用前仍需结合当前报表确认：\n\n- offset patio umbrella\n- patio umbrella with base\n- patio umbrella with solar lights\n- cantilever offset patio umbrellas\n- outdoor umbrella with base\n- cantilever umbrella with lights\n- large patio umbrella with lights\n- offset patio umbrella with solar lights\n- cantilever umbrella with solar lights\n\n## 动作记录要求\n\n每一次预算、竞价、否词、迁移、新建活动，都要进入对应广告案例或检查清单，方便复盘动作是否有效。\n\n后续如果能够抓取每次广告动作记录，应把 `7-14` 天广告操作记录和同期数据变化交给 AI 自动分析，用于判断哪些动作带来正面影响。\n\n## 待验证数据源：品牌分析\n\n- Seller Central Brand Analytics / 品牌分析报告可作为广告复盘的辅助数据源，用于判断搜索需求、点击份额、购买份额、竞品承接和变体承接。\n- 该方向仍为待验证，不能直接替代广告后台 spend、clicks、orders、sales、ACOS、CPC、CTR、CVR。\n- 详细假设见 [[04-广告运营/04-数据判断/品牌分析报告广告优化待验证]]。\n\n## 已验证促销期广告动作\n\n- 秒杀最后 `1` 小时可以加广告，用于抓住促销结束前的购买紧迫感和活动流量。\n- 优先给秒杀 ASIN 对应的已出单广告组、核心成交词和高相关精准长尾词补预算或适度加竞价。\n- 不能给非秒杀变体、低相关大词或 ACOS 已失控的广告组无条件加广告。\n- 详细规则见 [[09-规则案例与实验/06-已验证结论/广告-秒杀最后一小时加广告]] 和 [[04-广告运营/04-数据判断/促销期数据判断]]。\n\n## 已验证日内预算节奏\n\n- 中国时间 `15:00` 将目标广告组预算更新为 `$6`，用预算消耗速度观察当天罗马伞亚马逊市场整体流量。\n- 中国时间 `19:00` 如果店铺整体出单量 `\u003e= 2`，考虑广告归因延迟，对已经有预算消耗的广告组增加 `$10-$15` 预算。\n- 中国时间 `20:55` 检查广告组竞价是否合格：预算耗尽、点击次数 `\u003e= 2`、曝光量 `\u003e= 300`，三项满足任意一项即可；三项均未满足则需要增加竞价。\n- 中国时间 `21:00` 将预算恢复到正常预算。对应美西时间需区分夏令时/冬令时。\n- 中国时间 `22:00` 再查预算消耗，低于 `$18` 或超过 `$35` 都需要复查竞价和消耗节奏。\n- 详细规则见 [[09-规则案例与实验/06-已验证结论/广告-日内预算消耗判断市场流量与竞价有效性]] 和 [[04-广告运营/03-竞价预算与广告位/预算调整规则]]。\n\n## 已验证每周优化节奏\n\n- 稳定投放期把周二作为固定广告复盘优化日，集中处理结构性优化，避免因日内噪音频繁大改。\n- 推新品期间每 `2` 天至少复盘一次，用更快节奏判断曝光、点击、预算、搜索词相关性和转化承接。\n- 广告复盘先看最近 `3` 天数据，用于结合近期操作记忆判断广告动作是否有正面影响。\n- 加/减竞价主要看最近 `7` 天数据。\n- 否词、加词、增加或关闭商品广告投放至少看 `14` 天，并纳入 `30` 天数据作为辅助判断。\n- 罗马伞属于季节性产品，`30` 天以上数据不作为当前广告动作的主要依据。\n- 每周否定相关度低的搜索词，或处理大量点击但不出单的关键词。\n- 每周查看各个投放词最近 `7` 天表现。\n- 每周查看各个广告组不同广告位置表现：首页、其他搜索位置、商品页面。\n- 每周拓展新词，特别是精准长尾词组。\n- 对最近 `7` 天表现差的广告组，考虑增加广告关键词、增加广告变体、调整广告或降价。\n- 详细规则见 [[09-规则案例与实验/06-已验证结论/广告-每周优化检查SOP]] 和 [[04-广告运营/06-广告检查清单/每周优化]]。\n\n## 已验证前期变体集中策略\n\n- 前期推广告时，如果有多个主卖候选变体，应先给各变体约 `7` 天测试机会。\n- 测试后根据 Orders、ACOS、CVR、CPC、CTR 和自然订单变化，选出表现最好的主卖变体。\n- 后续核心词、精准长尾词、主要预算和优质广告位尽量集中到该主卖变体，用集中广告信号提升权重，并尽快带动自然流量。\n- 不要为集中权重而把明确指向尺寸、底座、灯光或颜色需求的词投给不匹配变体。\n- 详细规则见 [[09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体]] 和 [[04-广告运营/05-按产品策略/颜色变体广告策略]]。\n\n## 跨模块方法论：按买家心理分组承接\n\n- 广告关键词不仅按词根和匹配方式分组，也要按买家心理分组：尺寸明确型、省心购买型、风险规避型、场景代入型、氛围功能型。\n- `with base` 相关词必须优先承接带底座版本；`heavy duty` 相关词需要有结构、底座和使用维护内容承接，但不得夸张抗风；`poolside/backyard/deck` 相关词需要有对应场景图承接。\n- 详细方法见 [[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]。\n"}, {"id": "source-8", "title": "SP关键词广告", "path": "04-广告运营/01-广告结构/SP关键词广告.md", "content": "# SP关键词广告\n\n## 适用场景\n\n用于规范 `SP关键词广告` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 关键词清单 | 搜索词报告 / 关键词库 / 竞品观察 | 是 | 用于建立 SP 关键词广告 |\n| 匹配方式 | 广告后台 | 是 | 精准、词组、广泛 |\n| 承接变体 | 广告结构 / 产品事实库 | 是 | 确认尺寸、底座、灯光、颜色是否匹配 |\n\n## 已确认规则\n\n- SP 关键词广告每周需要补充新词，尤其是精准长尾词组。\n- 精准长尾词组应优先用精准匹配或词组匹配测试。\n- 关键词必须由能承接的尺寸、底座、灯光和场景变体投放。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 关键词为高相关精准长尾词 | 优先加入精准匹配 | 流量过小可同时用词组匹配测试 |\n| 关键词为场景长尾词 | 加入对应场景广告组或词组匹配 | 如果场景不明确，先低预算测试 |\n| 关键词包含带底座需求 | 只投放带底座变体 | 不带底座变体不得承接误导流量 |\n| 关键词包含尺寸或形状 | 投放对应尺寸/形状广告组 | 不匹配尺寸不得混投 |\n\n## 禁止事项\n\n- 不要把精准长尾词混进无法承接的变体广告组。\n- 不要为拓词而加入低相关大词。\n- 不要忽略带底座和不带底座的承接边界。\n\n## 输出结果\n\n- 新增 SP 精准长尾词组。\n- 新增 SP 词组匹配词组。\n- 暂不投放或待确认的关键词。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| Impressions | 最近 7 天 | 判断是否有展示 |\n| Clicks | 最近 7 天 | 判断是否有点击 |\n| Orders | 最近 7 天 | 判断是否出单 |\n| ACOS / CVR | 最近 7 天 | 判断效率和承接 |\n\n## 待验证认知\n\n- 精准长尾词组的起始竞价和测试预算。\n"}, {"id": "source-9", "title": "搜索词迁移规则", "path": "04-广告运营/02-搜索词规则/搜索词迁移规则.md", "content": "# 搜索词迁移规则\n\n## 适用场景\n\n用于规范 `搜索词迁移规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 搜索词报告 | Amazon 广告后台 / 领星 | 是 | 用于发现可迁移的新词 |\n| 最近 7 天表现 | 广告报表 | 是 | 判断是否值得迁移 |\n| 关键词相关性 | 人工判断 / 关键词库 | 是 | 判断是否和产品、尺寸、底座、灯光、场景匹配 |\n\n## 已确认规则\n\n- 每周需要从搜索词报告中拓展新词，特别是精准长尾词组。\n- 有点击、有出单或高度相关的长尾搜索词，可以迁移到更清晰的精准或词组投放结构。\n- 长尾词迁移时必须确认对应广告变体可以承接该词的尺寸、底座、灯光和场景需求。\n- 自动广告组中出单数据比较好的词，可以拿到手动组来打。\n- 用户搜索词数据除了用于否词，也用于判断是否需要单独拿出来打精准广告组。\n- 同一个手动广告组里的词，流量体量尽量相当。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 搜索词高相关且有订单 | 优先迁移为精准匹配 | 如果流量极小，可先放入词组匹配观察 |\n| 搜索词高相关、有点击但无单 | 可加入候选长尾词，低预算测试 | 如果点击已很多且转化差，先诊断价格/Listing/变体 |\n| 自动广告组搜索词出单表现好 | 迁移到手动组继续测试 | 需避免和现有手动组重复、内耗 |\n| 用户搜索词具备独立测试价值 | 可单独拆精准广告组 | 需要确认预算足够，且词的流量体量适合独立测试 |\n| 搜索词包含明确尺寸、底座、灯光或场景 | 迁移到能承接的对应广告组或变体 | 如果无法确认承接变体，先放入待确认 |\n| 搜索词相关性弱 | 不迁移，必要时否定 | 无 |\n\n## 禁止事项\n\n- 不要把低相关大词当作拓词方向。\n- 不要把带底座词迁移到不能承接带底座需求的变体。\n- 不要只因为搜索量大就迁移，必须先判断相关性和承接能力。\n- 不要把流量体量差异过大的词随意放在同一个手动组，避免大词吃预算、小词测不出来。\n\n## 输出结果\n\n- 每周新增精准长尾词组清单。\n- 迁移到精准匹配的搜索词清单。\n- 迁移到词组匹配的搜索词清单。\n- 自动广告组出单好、迁移到手动组的搜索词清单。\n- 需要单独拆精准广告组的用户搜索词清单。\n- 因承接不明确而暂缓迁移的搜索词清单。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 新词 Clicks | 最近 7 天 / 测试期 | 判断是否有流量 |\n| 新词 Orders | 最近 7 天 / 测试期 | 判断是否能转化 |\n| 新词 ACOS | 最近 7 天 / 测试期 | 判断投放效率 |\n| 新词相关性 | 每周 | 判断是否继续保留 |\n\n## 待验证认知\n\n- 精准长尾词组进入精准匹配和词组匹配的优先级。\n"}, {"id": "source-10", "title": "广告视频规则", "path": "03-Listing与内容/04-图片与视频/广告视频规则.md", "content": "# 广告视频规则\n\n## 当前可用素材方向\n\n页面出现 Assembly Instruction Video 和 customer review video。后续广告视频可以围绕“安装、旋转、灯光、遮阳面积、底座区别”来拆。\n\n## 视频脚本结构\n\n1. 3 秒内展示完整产品和尺寸。\n2. 标出是否带底座，避免误导。\n3. 展示脚踏 360 度旋转。\n4. 展示倾角调节。\n5. 展示 LED 夜间氛围。\n6. 展示伞布、2-Tier、铝合金结构。\n7. 结尾回到 patio / pool deck / backyard 场景。\n\n## 禁区\n\n- 不带底座 ASIN 不得默认展示带底座完整套装。\n- 不写未经确认的防风等级。\n- 不夸大安装时间，除非对应型号页面已确认。\n\n## 已确认规则：视频总体风格\n\nAmazon 广告视频应：\n\n- 真实美式庭院。\n- 高端生活场景。\n- 自然光影。\n- 真实人物活动。\n- 真实相机运动。\n- 产品结构保持一致。\n- 不做 PPT 轮播。\n- 不只展示静态商品图。\n- 不让伞显得过矮。\n- 不夸大防风能力。\n- 字幕简洁醒目。\n\n建议总时长：30-40 秒，5-7 个分镜，单镜头约 5-7 秒。\n\n## 已确认规则：旋转功能镜头\n\n镜头需要明确表现：\n\n- 人踩脚踏。\n- 伞体围绕立柱旋转。\n- 遮荫方向发生变化。\n- 底座保持稳定。\n- 旋转前后结构一致。\n\n不要用整把伞或底座在地面上滑动来代替真实旋转。\n"}, {"id": "source-11", "title": "颜色变体广告策略", "path": "04-广告运营/05-按产品策略/颜色变体广告策略.md", "content": "# 颜色变体广告策略\n\n## 适用场景\n\n用于规范 `颜色变体广告策略` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 各颜色/变体广告表现 | Amazon 广告后台 / 领星 | 是 | Spend、Clicks、Orders、Sales、ACOS、CPC、CTR、CVR |\n| 自然订单变化 | Seller Central / 领星 | 是 | 判断广告集中后是否带动自然流量 |\n| 库存和价格 | Seller Central / 领星 | 是 | 判断主推变体是否可承接 |\n| 搜索词需求 | 搜索词报告 | 是 | 确认尺寸、颜色、底座、灯光需求是否与变体匹配 |\n\n## 已确认规则\n\n- 如果前期有多个主卖候选变体，先用约 `7` 天广告测试比较各变体表现。\n- 测试后选出数据最好的主卖变体，后续核心预算和主要广告尽量集中推该变体，用广告订单和点击信号集中权重，带动自然流量。\n- 非主推变体可保留少量测试、防守、清库存或特定长尾词承接预算，但不应继续平均分散主预算。\n- 判断主推变体时要综合 Orders、ACOS、CVR、CPC、CTR、Spend、自然订单和库存承接，不只看单一订单数。\n- 详细结论见 [[09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体]]。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 多个主卖候选变体，且已完成约 `7` 天测试 | 将核心词、精准长尾词、主要预算集中到数据最好的主卖变体 | 样本不足时继续测试 |\n| 搜索词明确指向某个颜色、尺寸、底座或灯光版本 | 投给能正确承接的变体 | 不为集中权重投给不匹配变体 |\n| 主推变体库存不足或价格/Review 承接弱 | 暂缓集中预算，先解决承接问题 | 如果只是短期波动，可继续小额观察 |\n| 非主推变体承担清库存或防守任务 | 保留少量预算 | 不与主推变体抢核心预算 |\n\n## 禁止事项\n\n- 不要在多个主卖变体之间长期平均分散核心预算，导致没有一个变体积累足够权重。\n- 不要只看 `7` 天订单数就决定主推变体，必须结合 ACOS、CVR、CPC、CTR、库存和自然订单。\n- 不要把带底座、尺寸、灯光或颜色需求明确的搜索词投给无法承接的变体。\n- 不要因为集中推一个主卖变体，就完全停止所有其他变体的必要测试、防守或清库存动作。\n\n## 输出结果\n\n- 前期 `7` 天各主卖候选变体表现对比。\n- 选定主推变体及依据。\n- 需要集中预算的广告活动、广告组、投放词和广告位。\n- 非主推变体保留/降预算/暂停清单。\n- 集中投放后 `7-14` 天自然流量和广告效率复盘。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 各变体 Orders / Sales | 前期 `7` 天 | 判断直接成交能力 |\n| 各变体 ACOS / CVR | 前期 `7` 天 | 判断效率和承接能力 |\n| 主推变体自然订单 | 集中后 `7-14` 天 | 判断是否带动自然流量 |\n| 父体总订单 | 集中后 `7-14` 天 | 判断集中策略是否带动整体增长 |\n| 其他变体订单损失 | 集中后 `7-14` 天 | 判断预算集中是否副作用过大 |\n| 核心词自然排名 | 集中后 `7-14` 天 | 判断权重是否改善 |\n\n## 待验证认知\n\n- 前期测试至少需要多少点击和订单样本，才能稳定判断主推变体。\n- 非主推变体最低保留预算比例。\n- 集中推一个主卖变体后，自然流量提升的标准观察窗口。\n- 是否为不同颜色变体保留不同、但真实相关的场景词，能提高流量入口覆盖并维持转化。例如 Beige 测试 `outdoor`、Grey 测试 `backyard`；需按颜色变体分别记录 Impressions、CTR、CVR、Orders、CPC、ACOS 和自然订单，在 `7-14` 天或达到足够样本后判断。禁止将不匹配颜色或版本的词投向该变体。\n"}, {"id": "source-12", "title": "否定关键词规则", "path": "04-广告运营/02-搜索词规则/否定关键词规则.md", "content": "# 否定关键词规则\n\n## 适用场景\n\n用于规范 `否定关键词规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 搜索词报告 | Amazon 广告后台 / 领星 | 是 | 用于判断真实搜索词 |\n| 搜索词相关性 | 人工判断 / 知识库关键词规则 | 是 | 判断是否与产品、尺寸、底座、灯光、场景匹配 |\n| 点击次数 | 广告报表 | 是 | 判断是否属于高点击无单 |\n| 广告订单数 | 广告报表 | 是 | 判断是否出单 |\n\n## 已确认规则\n\n- 每周必须否定相关度低的搜索词。\n- 每周必须检查有大量点击但不出单的关键词。\n- 低相关词可以优先否定；高相关但无单词不能机械否定，需要先判断价格、Listing、变体、广告位和竞价是否影响转化。\n- 投放词尽量不轻易否定；如果表现不好，优先考虑降低竞价。\n- 能出单的词很多，约 `30` 天数据表现仍较差，或 `7-14` 天点击次数多但订单数据差的词，可以否掉。\n- 不用过度担心否掉主流词；如果后续广告组数据变差，可以再考虑把这个词重新放出来。\n- 2026-09-21 用户确认 JZAC 灯光伞广告的候选否词包括 `beach umbrella`、`heavy umbrella stand outdoor base`、`cantilever umbrella base`、`in pool umbrella`、`pedestal umbrella`。它们只在对应广告范围内进入候选，不自动扩展为全账户永久否定。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 搜索词与罗马伞、尺寸、底座、灯光、使用场景明显不相关 | 加入否定关键词 | 如果该词历史有明确订单贡献，先复查匹配关系 |\n| 搜索词大量点击但无单，且相关性低 | 加入否定关键词 | 无 |\n| 搜索词大量点击但无单，但相关性高 | 暂不直接否定，先复查价格、Listing、变体、广告位和竞价，并优先考虑降竞价 | 如果 `7-14` 天点击多但订单差，或约 `30` 天表现仍差，再考虑否定 |\n| 搜索词可能造成版本误导，如底座、尺寸、灯光不匹配 | 优先否定或拆分到正确变体广告 | 如果页面已清楚承接该需求，可保留观察 |\n\n## 禁止事项\n\n- 不要只因 7 天无单就机械否定高相关核心词。\n- 不要将带底座需求词投给无法承接的非带底座变体后继续放任消耗。\n- 不要否定尚未达到最低判断数据量的高相关词，除非明显不相关。\n\n## 输出结果\n\n- 每周否定关键词清单。\n- 高点击无单但暂不否定的观察清单。\n- 高相关但优先降竞价而非否定的词清单。\n- 可考虑重新放出的历史否定词清单。\n- 因版本误导需要拆分或调整承接变体的搜索词清单。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 搜索词相关性 | 每周 | 与产品、尺寸、底座、灯光、场景是否匹配 |\n| 点击次数 | 最近 7 天 | 判断是否有足够点击 |\n| 广告订单数 | 最近 7 天 | 判断是否出单 |\n| ACOS / Spend | 最近 7 天 | 判断消耗压力 |\n| 高相关词否定判断 | 7-14 天 / 30 天 | 判断是否已经达到否词周期 |\n\n## 待验证认知\n\n- “大量点击但不出单”的具体点击阈值。\n- 重新放出历史否定词时的触发条件。\n- 上述 5 个候选词在否定前后的 Spend、Orders、CVR、ACOS 和搜索词迁移效果。\n"}, {"id": "source-13", "title": "高点击无转化处理", "path": "04-广告运营/02-搜索词规则/高点击无转化处理.md", "content": "# 高点击无转化处理\n\n## 适用场景\n\n用于规范 `高点击无转化处理` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 搜索词 / 投放词 | 广告报表 | 是 | 判断高点击无转化对象 |\n| 点击次数 | 广告报表 | 是 | 判断是否达到处理阈值 |\n| 订单数 | 广告报表 | 是 | 判断是否无转化 |\n| 价格 / Coupon | Amazon 前台 / 后台 | 是 | 判断是否价格承接弱 |\n| 变体承接 | 广告结构 / Listing | 是 | 判断是否投错颜色、尺寸或底座版本 |\n\n## 已确认规则\n\n- 高点击无转化每周必须处理，但处理动作不等于一律否定。\n- 低相关高点击无转化词优先否定。\n- 高相关高点击无转化词需要先诊断价格、Listing、变体承接和广告位。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 低相关且高点击无转化 | 否定关键词 | 无 |\n| 高相关但高点击无转化 | 检查价格、Coupon、Listing、变体和广告位 | 如果连续多周期无改善，可降竞价或否定 |\n| 有点击但投放变体不匹配 | 更换或增加广告变体 | 如果当前变体是唯一可售承接，先调 Listing 或价格 |\n| 有点击但竞品价格更强 | 考虑降价、Coupon 或促销 | 如果利润不足，先控竞价或减少预算 |\n\n## 禁止事项\n\n- 不要只看无订单就直接否定所有高相关词。\n- 不要忽略广告归因延迟和最近 7 天样本量。\n- 不要把价格、变体承接问题误判成关键词问题。\n\n## 输出结果\n\n- 需要否定的低相关高点击无单词。\n- 需要继续观察或优化承接的高相关高点击无单词。\n- 需要调整价格、Listing、变体或广告位的对象。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| Clicks | 最近 7 天 | 判断是否高点击 |\n| Orders | 最近 7 天 | 判断是否无转化 |\n| CVR | 最近 7 天 | 判断承接能力 |\n| ACOS / Spend | 最近 7 天 | 判断消耗压力 |\n\n## 待验证认知\n\n- 不同尺寸和广告类型的高点击阈值。\n"}, {"id": "source-14", "title": "核心关键词库", "path": "03-Listing与内容/03-关键词/核心关键词库.md", "content": "# 核心关键词库\n\n## 当前 Listing 核心词\n\n| 关键词 | 类型 | 适用产品 | 用途 | 备注 |\n|---|---|---|---|---|\n| cantilever patio umbrella | 核心品类词 | 全部 | 标题/广告/后台词 | 最核心品类表达 |\n| outdoor cantilever patio umbrella | 核心品类词 | 全部 | 标题/五点 | 页面标题主结构 |\n| offset umbrella | 核心品类词 | 全部 | 标题/广告 | 与 cantilever 同义流量 |\n| patio umbrella with base | 功能组合词 | 带底座变体 | 标题/广告 | 不带底座不能使用 |\n| weighted base included | 功能组合词 | 带底座变体 | 标题/五点 | 强化是否含底座 |\n| solar LED patio umbrella | 功能词 | 9x9 | 标题/广告 | 9x9 页面强调 Solar LED |\n| patio umbrella with LED lights | 功能词 | 全部 | 标题/广告 | 9x12/10x13也适用 |\n| 360 degree rotation patio umbrella | 功能词 | 全部 | 五点/图片/广告 | 旋转卖点 |\n| 2-tier patio umbrella | 结构词 | 全部 | 标题/五点 | 双顶结构 |\n| rectangular cantilever umbrella | 尺寸形状词 | 9x12/10x13 | 标题/广告 | 9x9 不适用 |\n| square cantilever umbrella | 尺寸形状词 | 9x9 | 标题/广告 | 9x12/10x13 不适用 |\n\n## 历史高信号词\n\n来自既往广告/反查经验，使用前需结合当前报表验证：\n\n- offset patio umbrella\n- patio umbrella with base\n- patio umbrella with solar lights\n- cantilever offset patio umbrellas\n- outdoor umbrella with base\n- cantilever umbrella with lights\n- large patio umbrella with lights\n- offset patio umbrella with solar lights\n- cantilever umbrella with solar lights\n\n## 注意\n\n- `with base` 类词只投放带底座 ASIN，或在不带底座广告中谨慎使用并监控转化和差评风险。\n- 9x12/10x13 应加强 rectangular、large、pool deck、outdoor dining 等方向。\n"}, {"id": "source-15", "title": "不相关与风险词", "path": "03-Listing与内容/03-关键词/不相关与风险词.md", "content": "# 不相关与风险词\n\n## 风险词与限制\n\n| 词/表达 | 风险 | 处理 |\n|---|---|---|\n| hurricane proof | 夸大防风 | 禁用 |\n| windproof | 绝对化防风 | 谨慎，优先不用 |\n| certified / UL certified | 未确认认证 | 未确认前禁用 |\n| waterproof forever | 绝对化防水 | 禁用 |\n| lifetime warranty | 未确认质保 | 禁用 |\n| base included | 不带底座变体误导 | 不带底座禁用 |\n| remote control | 未确认遥控器 | 未确认前禁用 |\n| power bank included | 未确认配置 | 未确认前禁用 |\n| roman umbrella / roman style umbrella | 美国站主流搜索不匹配 | 不作为核心词 |\n| market umbrella | 产品为 cantilever 结构时意图偏差 | 不主动加入，除非报表证明有效 |\n| commercial restaurant umbrella | 商用适配未确认 | 未确认前禁用 |\n| round patio umbrella | 形状不符 | 方形/矩形产品禁用 |\n| small patio umbrella | 与 10x13 大尺寸冲突 | 10x13 禁用 |\n| electric umbrella | 电动功能不存在 | 禁用 |\n| automatic motorized umbrella | 电动/自动功能不存在 | 禁用 |\n| waterproof gazebo | 产品类型不符 | 禁用 |\n| pergola | 产品类型不符 | 禁用 |\n| commercial grade | 无依据等级 | 未确认前禁用 |\n| all-weather | 绝对化户外能力 | 禁用 |\n| unbreakable | 绝对化耐用承诺 | 禁用 |\n\n## 否词候选方向\n\n- market umbrella without offset intent\n- replacement canopy\n- umbrella cover\n- table umbrella\n- camping umbrella\n- waterproof gazebo\n- pergola\n- electric umbrella\n- automatic motorized umbrella\n- hurricane umbrella\n\n### JZAC 灯光伞广告的已确认候选（2026-09-21）\n\n- `beach umbrella`\n- `heavy umbrella stand outdoor base`\n- `cantilever umbrella base`\n- `in pool umbrella`\n- `pedestal umbrella`\n\n以上 5 个词来自用户对 JZAC 灯光伞广告搜索词的明确确认，表示“进入否词候选清单”，不表示全店、所有尺寸或所有广告组永久否定。`heavy umbrella stand outdoor base` 和 `cantilever umbrella base` 在底座商品或能承接底座需求的广告中可能相关，执行前仍需核对具体广告组、投放变体和历史订单。\n\n所有候选在广告否定前都必须核对搜索词真实表现和承接变体。\n"}, {"id": "source-16", "title": "数据周期选择", "path": "04-广告运营/04-数据判断/数据周期选择.md", "content": "# 数据周期选择\n\n## 适用场景\n\n用于规范 `数据周期选择` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 广告报表 | Amazon 广告后台 / 领星 | 是 | 用于周度优化 |\n| 数据周期 | 报表筛选 | 是 | 周度优化默认看最近 7 天 |\n\n## 已确认规则\n\n- 每周广告优化默认查看最近 `7` 天表现。\n- 最近 `7` 天用于判断投放词、搜索词、广告组和广告位表现。\n- 广告复盘先看最近 `3` 天数据，用于结合近期操作记忆判断广告动作是否有正面影响。\n- 涉及否词、加词、增加或关闭商品广告投放时，至少看 `14` 天数据，并纳入 `30` 天数据作为辅助判断。\n- 罗马伞属于季节性产品，`30` 天以上数据不作为主要判断依据，因为季节流量大小会影响结论。\n- 加/减竞价主要看最近 `7` 天数据。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 每周例行优化 | 使用最近 `7` 天数据 | 大促、断货、广告结构大改时需单独标注 |\n| 判断趋势或复盘动作效果 | 可对比前 7 天 | 如果样本不足，延长周期观察 |\n| 判断最近广告动作是否有效 | 先看最近 `3` 天数据 | 只用于初步判断，不直接做重度否词或关闭动作 |\n| 加/减竞价 | 主要看最近 `7` 天数据 | 可结合最近 `3` 天变化判断短期方向 |\n| 调整广告位置百分比 | 主要看最近 `3` 天和 `7` 天数据 | 样本不足时结合 `14` 天 |\n| 调整 AMC 人群百分比 | 主要看 `7` 天和 `14` 天数据 | 人群样本不足时延长观察 |\n| 否词、加词、增加/关闭商品广告投放 | 至少看 `14` 天，并参考 `30` 天 | 明显低相关词可更快否定 |\n\n## 禁止事项\n\n- 不要把单日异常直接当成周度结论。\n- 不要在广告结构刚大改后直接用 7 天数据做最终判断，需标注数据受影响。\n- 不要只凭最近 `3` 天数据直接否定高相关词、关闭商品投放或大幅重构广告组。\n- 不要把 `30` 天以上历史数据作为季节性产品当前广告动作的主要依据。\n\n## 输出结果\n\n- 最近 7 天投放词表现。\n- 最近 7 天搜索词表现。\n- 最近 7 天广告组表现。\n- 最近 7 天广告位表现。\n- 最近 3 天广告动作与数据变化对照。\n- 最近 14 天和 30 天否词、加词、增减商品投放判断。\n- 最近 7 天加/减竞价判断。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 广告动作后 Spend / Orders / ACOS / CVR 变化 | 最近 3 天 | 判断近期动作是否可能有效 |\n| Spend / Sales / Orders | 最近 7 天 | 判断贡献和消耗 |\n| ACOS / CPC / CTR / CVR | 最近 7 天 | 判断效率和承接 |\n| 否词、加词、变体投放增减 | 14-30 天 | 判断是否达到较重动作的数据周期 |\n| 广告位置百分比 | 3 天 / 7 天 | 判断位置百分比是否需要调整 |\n| AMC 人群百分比 | 7 天 / 14 天 | 判断人群百分比是否需要增减 |\n\n## 待验证认知\n\n- 低流量广告组是否需要 14 天周期辅助判断。\n- “点击次数多、订单数据差”的具体点击阈值和订单阈值。\n- AMC 人群百分比调整的具体阈值。\n"}, {"id": "source-17", "title": "搜索顶部规则", "path": "04-广告运营/03-竞价预算与广告位/搜索顶部规则.md", "content": "# 搜索顶部规则\n\n## 适用场景\n\n用于规范 `搜索顶部规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 广告位报告 | Amazon 广告后台 / 领星 | 是 | 区分首页、其他搜索位置、商品页面 |\n| Top of Search 数据 | 广告位报告 | 是 | 判断首页表现 |\n| ACOS / CPC / CVR / Orders | 广告报表 | 是 | 判断首页抢位是否有效 |\n\n## 已确认规则\n\n- 每周需要查看各广告组不同广告位置表现，首页需要单独判断。\n- 首页表现不能只看花费，要同时看订单、ACOS、CPC 和 CVR。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 首页有订单且 ACOS 可接受 | 可保留或增加首页位置加价 | 如果预算不足，优先给核心词或高转化广告组 |\n| 首页花费高但无订单 | 降低首页位置加价或降低竞价 | 如果数据量不足，继续观察 |\n| 首页曝光低但目标词重要 | 考虑提高竞价或首页加价 | 先确认 Listing 和价格能承接 |\n\n## 禁止事项\n\n- 不要只因为首页流量大就盲目抢首页。\n- 不要把首页、其他搜索位置、商品页面混在一起判断。\n\n## 输出结果\n\n- 首页表现好的广告组。\n- 首页表现差的广告组。\n- 需要调整首页加价或竞价的广告组。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| Top of Search Spend | 最近 7 天 | 判断首页消耗 |\n| Top of Search Orders | 最近 7 天 | 判断首页出单 |\n| Top of Search ACOS | 最近 7 天 | 判断首页效率 |\n| Top of Search CVR | 最近 7 天 | 判断首页承接 |\n\n## 待验证认知\n\n- 不同尺寸核心词适合首页抢位的 ACOS 阈值。\n"}, {"id": "source-18", "title": "商品页面广告位规则", "path": "04-广告运营/03-竞价预算与广告位/商品页面广告位规则.md", "content": "# 商品页面广告位规则\n\n## 适用场景\n\n用于规范 `商品页面广告位规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 广告位报告 | Amazon 广告后台 / 领星 | 是 | 区分商品页面表现 |\n| Product Pages 数据 | 广告位报告 | 是 | 判断商品页面流量是否有效 |\n| 竞品 ASIN / 变体 | 广告结构 / 竞品表 | 否 | 用于判断商品页面承接对象 |\n\n## 已确认规则\n\n- 每周需要查看各广告组商品页面广告位表现。\n- 商品页面表现要和首页、其他搜索位置分开判断。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 商品页面有订单且 ACOS 可接受 | 保留商品页面流量或增加相关竞品投放 | 如果竞品不相关，先清理投放对象 |\n| 商品页面花费高但无订单 | 降低商品页面位置加价、降竞价或优化 ASIN 投放 | 如果数据量不足，继续观察 |\n| 商品页面点击多但不转化 | 检查价格、评价、图片、变体和竞品价格差 | 如果承接弱，考虑换变体或降价 |\n\n## 禁止事项\n\n- 不要把商品页面流量当成搜索词流量处理。\n- 不要忽略竞品页面价格、评价和尺寸/底座差异。\n\n## 输出结果\n\n- 商品页面表现好的广告组。\n- 商品页面表现差的广告组。\n- 需要新增、排除或调整的商品投放对象。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| Product Pages Spend | 最近 7 天 | 判断商品页面消耗 |\n| Product Pages Orders | 最近 7 天 | 判断商品页面出单 |\n| Product Pages ACOS | 最近 7 天 | 判断商品页面效率 |\n| Product Pages CVR | 最近 7 天 | 判断商品页面承接 |\n\n## 待验证认知\n\n- 商品页面广告位适合哪些尺寸和颜色变体。\n"}, {"id": "source-19", "title": "预算调整规则", "path": "04-广告运营/03-竞价预算与广告位/预算调整规则.md", "content": "# 预算调整规则\n\n## 适用场景\n\n用于规范 `预算调整规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 广告组预算消耗 | Amazon 广告后台 / 领星 | 是 | 用于判断市场流量和竞价有效性 |\n| 店铺整体出单量 | Amazon 后台 / 领星 | 是 | 19:00 判断是否触发归因延迟保护补预算 |\n| 点击次数 | Amazon 广告后台 / 领星 | 是 | 20:55 判断竞价合格条件之一 |\n| 曝光量 | Amazon 广告后台 / 领星 | 是 | 20:55 判断竞价合格条件之一 |\n| 广告出单数 | Amazon 广告后台 / 领星 | 是 | 凌晨自动加预算规则条件 |\n| 当前竞价 | Amazon 广告后台 / 领星 | 是 | 判断是否需要加价或降价 |\n| 秒杀/Deal 剩余时间 | Seller Central | 促销期必需 | 判断是否进入最后 1 小时广告冲刺 |\n| 过去 7 天出单时间段 | 订单报表 / 领星 / 广告报表 | 每周复盘必需 | 用于调整晚上加预算时间和递增预算工具 |\n\n## 已确认规则\n\n- 每天中国时间 `15:00` 将目标广告组预算更新为 `$6`，用于观察预算消耗速度，推测当天罗马伞亚马逊市场整体流量情况。\n- 中国时间 `19:00` 如果店铺整体出单量 `\u003e= 2`，因为广告归因存在延迟，可能来自当前广告组出单，需要对已经有预算消耗的广告组增加 `$10-$15` 预算。\n- 中国时间 `20:55` 检查每个广告组：预算耗尽、点击次数 `\u003e= 2`、曝光量 `\u003e= 300`，三项中满足任意一项即代表竞价基本合格。\n- 如果中国时间 `20:55` 三项均未满足，该广告组需要增加竞价。\n- 中国时间 `21:00` 将广告组预算恢复到正常预算。对应美西时间需区分夏令时和冬令时：夏令时约为 PDT `06:00`，冬令时约为 PST `05:00`。\n- 中国时间 `22:00` 再次检测预算消耗：低于 `$18` 或超过 `$35`，都代表竞价或消耗节奏异常，需要复查并调整。\n- 已在领星设置凌晨自动加预算规则，详见 [[09-规则案例与实验/06-已验证结论/广告-日内预算消耗判断市场流量与竞价有效性]]。\n- 秒杀最后 `1` 小时可以对表现良好且承接匹配的广告组加广告，详见 [[09-规则案例与实验/06-已验证结论/广告-秒杀最后一小时加广告]]。\n- 每周需要分析过去 `7` 天出单时间段和每个时间段的出单百分比，用于调整晚上加预算时间；部分表现差但仍有承接价值的广告组，可用递增预算工具在高出单时间段增加预算。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 中国时间 15:00 | 将目标广告组预算更新为 `$6` | 不适用于当天暂停或不观察的广告组 |\n| 中国时间 19:00，店铺整体出单量 `\u003e= 2`，且广告组已有预算消耗 | 给该广告组预算增加 `$10-$15` | 没有预算消耗的广告组不按此规则补预算 |\n| 中国时间 20:55，预算耗尽 / 点击 `\u003e= 2` / 曝光 `\u003e= 300` 任意满足 | 竞价暂定合格 | 仍需结合 ACOS 和转化质量复盘 |\n| 中国时间 20:55，三项均未满足 | 增加广告组竞价 | 若广告组当天不应投放或关键词不相关，则先检查结构 |\n| 中国时间 21:00 | 恢复正常预算 | 正常预算金额按当前广告组策略执行 |\n| 中国时间 22:00，预算消耗 `\u003c $18` | 通常判断为拿量偏低，检查是否需要增加竞价 | 如果当天市场整体流量弱，需要谨慎加价 |\n| 中国时间 22:00，预算消耗 `\u003e $35` | 通常判断为消耗偏高，检查是否需要降低竞价或控预算 | 如果 ACOS 和订单表现优秀，可继续观察 |\n| 中国时间 01:00-04:00，预算耗尽且广告出单 `\u003e= 1` | 领星自动给广告组预算增加 `$30`，每 `15` 分钟检测一次 | 如果 ACOS 失控，需调整自动规则 |\n| 中国时间 05:00-07:00，预算耗尽且广告出单 `\u003e= 2` | 领星自动给广告组预算增加 `$40`，每 `15` 分钟检测一次 | 如果 ACOS 失控，需调整自动规则 |\n| 秒杀最后 1 小时，广告组承接秒杀 ASIN 且表现良好 | 补预算或适度提高竞价 | 若 ACOS 失控、库存不足或利润不足，不加 |\n| 每周复盘发现过去 `7` 天订单集中在某些时间段 | 调整晚上加预算时间 | 需结合 ACOS、CVR、库存和利润 |\n| 表现差广告组错过高出单时间段，但搜索词和变体承接仍合理 | 用递增预算工具在高出单时间段增加预算 | 若低相关、承接错误或 ACOS 失控，不加 |\n\n## 禁止事项\n\n- 不要只看预算耗尽就无条件加预算，必须结合订单数、ACOS、点击质量和广告位。\n- 不要把 19:00 店铺整体出单直接等同于某个广告组已归因出单；该动作是归因延迟保护，需要后续复盘验证。\n- 不要忽略美西夏令时/冬令时差异。\n- 不要把单日预算消耗速度直接等同于市场真实需求。\n- 不要在秒杀最后一小时给低相关词、非秒杀变体或承接错误广告组盲目加预算。\n- 不要只因为某时间段订单多就无条件加预算；必须结合广告组质量、ACOS、CVR、库存和利润。\n- 不要用递增预算工具补救低相关或承接错误的广告组。\n\n## 输出结果\n\n- 每日预算消耗观察结论。\n- 19:00 因店铺整体出单触发的补预算广告组清单。\n- 20:55 竞价合格/需加价广告组清单。\n- 22:00 预算消耗异常广告组清单。\n- 凌晨领星自动加预算触发记录。\n- 秒杀最后一小时广告冲刺记录。\n- 过去 `7` 天出单时间段占比。\n- 晚上加预算时间调整建议。\n- 递增预算工具候选广告组和后续复盘记录。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 预算消耗速度 | 每日 15:00-20:55 | 判断当天市场早段流量 |\n| 店铺整体出单量 | 每日 19:00 | `\u003e= 2` 触发归因延迟保护补预算 |\n| 广告组预算消耗 | 每日 19:00 | 有消耗才补 `$10-$15` |\n| 点击次数 | 每日 20:55 | `\u003e= 2` 为竞价合格信号之一 |\n| 曝光量 | 每日 20:55 | `\u003e= 300` 为竞价合格信号之一 |\n| 预算是否耗尽 | 每日 20:55 | 耗尽为竞价合格信号之一 |\n| 预算消耗金额 | 每日 22:00 | `\u003c $18` 或 `\u003e $35` 触发复查 |\n| 广告订单数 | 凌晨自动规则 | 判断是否允许自动加预算 |\n| ACOS / CPC / CVR | 每日 | 判断加预算和调竞价是否有效 |\n| 秒杀最后一小时花费和订单 | 促销期 | 判断冲刺加广告是否有效 |\n| 出单时间段占比 | 每周 / 最近 7 天 | 判断晚上加预算时间和递增预算工具设置 |\n| 递增预算工具触发后订单和 ACOS | 后续 7 天 | 判断高出单时间段补预算是否有效 |\n\n## 待验证认知\n\n- 15:00-20:55 的预算消耗速度与当天罗马伞整体市场流量的量化对应关系。\n- 19:00 触发补预算后，最终广告归因订单与实际 ACOS 的对应关系。\n- 22:00 异常消耗后的具体竞价调整幅度。\n- 秒杀最后一小时加广告的具体预算和竞价幅度。\n- 过去 `7` 天出单时间段统计口径。\n- 递增预算工具的具体预算增幅和触发时间。\n"}, {"id": "source-20", "title": "每日检查", "path": "04-广告运营/06-广告检查清单/每日检查.md", "content": "# 每日检查\n\n## 检查目标\n\n用于执行 `每日检查`，确保关键运营动作不遗漏。\n\n## 检查频率\n\n- 频率：每日\n- 负责人：待填写\n\n## 检查清单\n\n|  序号 | 检查项             | 数据来源             | 判断标准                                                                  | 异常动作                            |\n| --: | --------------- | ---------------- | --------------------------------------------------------------------- | ------------------------------- |\n|   1 | 15:00 低预算探测     | Amazon 广告后台 / 领星 | 目标广告组预算更新为 `$6`                                                       | 未更新则手动调整，并记录原因                  |\n|   2 | 19:00 归因延迟保护补预算 | Amazon 后台 / 领星   | 店铺整体出单 `\u003e= 2`，且广告组已有预算消耗                                              | 对已有预算消耗广告组加 `$10-$15`           |\n|   3 | 20:55 竞价合格判断    | Amazon 广告后台 / 领星 | 预算耗尽、点击 `\u003e= 2`、曝光 `\u003e= 300` 任意满足一项                                     | 三项均未满足则增加竞价                     |\n|   4 | 21:00 恢复正常预算    | Amazon 广告后台 / 领星 | 广告组预算恢复到正常预算                                                          | 未恢复则立即调整；注意美西夏令时/冬令时            |\n|   5 | 22:00 预算消耗二次检查  | Amazon 广告后台 / 领星 | 预算消耗在 `$18-$35` 区间                                                    | `\u003c $18` 查是否拿量偏低；`\u003e $35` 查是否消耗偏高 |\n|   6 | 凌晨领星自动加预算触发     | 领星自动规则记录         | 01:00-04:00 出单 `\u003e= 1` 且预算耗尽加 `$30`；05:00-07:00 出单 `\u003e= 2` 且预算耗尽加 `$40` | 若 ACOS 失控，复查自动规则                |\n\n## 输出记录\n\n| 日期 | 异常 | 处理动作 | 后续跟进 |\n|---|---|---|---|\n|  |  |  |  |\n"}, {"id": "source-21", "title": "促销期数据判断", "path": "04-广告运营/04-数据判断/促销期数据判断.md", "content": "# 促销期数据判断\n\n## 适用场景\n\n用于规范 `促销期数据判断` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 活动 ASIN / SKU | Seller Central / 领星 | 是 | 确认广告承接对象 |\n| 活动类型与结束时间 | Seller Central | 是 | 判断是否进入最后 1 小时 |\n| 活动价和 Coupon 叠加 | Seller Central / 前台 | 是 | 防止广告加码后利润被打穿 |\n| 广告组花费、订单、ACOS | 广告后台 / 领星 | 是 | 判断是否值得最后一小时加广告 |\n| 当前库存 | Seller Central / 领星 | 是 | 避免活动末段推爆断货或不可售 |\n\n## 已确认规则\n\n- 秒杀最后 `1` 小时可以加广告，用于抓住促销结束前的购买紧迫感和活动流量。\n- 秒杀倒计时会强化买家的时间压力，最后一小时更容易触发“抓住优惠”的下单行为。\n- 最后一小时加广告应优先给秒杀 ASIN 对应的已出单广告组、核心成交词和高相关精准长尾词。\n- 加广告前必须确认活动价、Coupon 叠加和广告成本后仍符合利润底线。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 秒杀进入最后 1 小时，广告组已出单或表现稳定 | 补预算或适度加竞价 | ACOS 已明显失控则不加 |\n| 秒杀进入最后 1 小时，核心词流量不足但相关度高 | 小幅加竞价或给预算 | 如果库存不足或利润不足，先控量 |\n| 广告组承接的不是秒杀 ASIN 或变体 | 不按此规则加广告 | 除非有明确跨变体承接策略 |\n| 最后一小时 CPC 飙升且无订单 | 停止继续加码，活动后复盘 | 不因活动即将结束盲目追流量 |\n\n## 禁止事项\n\n- 禁止把“秒杀最后一小时加广告”理解为所有广告组无条件加预算。\n- 禁止给非秒杀变体、承接不匹配变体或低相关大词盲目加广告。\n- 禁止在未核算 Coupon / 秒杀叠加后利润时加大广告。\n\n## 输出结果\n\n- 秒杀最后一小时加广告对象清单。\n- 补预算或加竞价幅度。\n- 活动结束后的广告花费、订单、ACOS、毛利复盘。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 最后一小时广告花费 | 秒杀最后 1 小时 | 判断冲刺成本 |\n| 最后一小时广告订单 | 秒杀最后 1 小时及归因延迟后 | 判断冲刺有效性 |\n| 最后一小时订单占比 | 活动结束后 | 判断倒计时是否带来额外转化压力 |\n| ACOS / CPC / CVR | 秒杀最后 1 小时及后 24 小时 | 判断加广告质量 |\n| 秒杀总订单和单件毛利 | 活动结束后 | 判断活动整体是否值得复用 |\n\n## 待验证认知\n\n- 不同活动类型、不同尺寸和带底座/不带底座版本，最后一小时加广告的最佳预算和竞价幅度仍需继续复盘。\n- 需要统计秒杀最后一小时订单占比，验证倒计时机制在不同 ASIN 上是否稳定有效。\n"}, {"id": "source-22", "title": "优惠券与折扣规则", "path": "05-价格促销与利润/优惠券与折扣规则.md", "content": "# 优惠券与折扣规则\n\n## 适用场景\n\n用于规范 `优惠券与折扣规则` 相关的执行规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| ASIN / SKU | Seller Central / 领星 | 是 | 确认优惠作用对象 |\n| Coupon 金额或比例 | Seller Central | 是 | 计算最坏利润 |\n| 是否允许与其他促销叠加 | Coupon 设置 | 是 | 只能降低部分叠加风险，不能替代前台验证 |\n| 同期 Deal / 秒杀 / Price Discount / Prime Exclusive Discount | Seller Central | 是 | 需要检查是否可能叠加 |\n| 利润底线 | 利润表 | 是 | 大件商品优先防止亏损 |\n\n## 已确认规则\n\n- 优惠券可能与其他价格工具在前台形成叠加展示，不能默认认为不会叠加。\n- 如果 Coupon 设置了“不与其他优惠活动同时使用”，可降低与部分促销工具叠加的风险，但仍需以前台商品页、购物车和结算页最终价格为准。\n- 大件罗马伞的 Coupon 不应只按点击率考虑，必须按最坏叠加情况计算利润。\n- 活动开始前要检查同 ASIN 是否已有 active coupon、deal、价格折扣或其他促销。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 秒杀或 Deal 价格已经较低 | 暂停 Coupon 或降为小额 Coupon | 若确认不叠加且利润充足，可保留 |\n| Coupon 主要用于前台绿色券提升点击 | 优先使用小额券，例如 `$10-$20` | 需结合售价和利润底线 |\n| 同 ASIN 同时存在多个优惠工具 | 按最坏情况叠加计算利润 | 前台确认不叠加后再按实际价评估 |\n| Coupon 设置不叠加 | 仍需检查商品页、购物车、结算页 | 不同优惠工具可能不完全受该开关控制 |\n\n## 禁止事项\n\n- 禁止在未计算利润底线时叠加大额 Coupon 和秒杀/Deal。\n- 禁止只看后台设置，不做前台最终价验证。\n- 禁止把“设置了不叠加”当成所有优惠工具都绝对不叠加的事实。\n\n## 输出结果\n\n- 活动前输出最低可能成交价。\n- 输出 Coupon 成本和 redemption fee 对利润的影响。\n- 输出是否暂停、降低或保留 Coupon 的建议。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| CTR | 活动期间 | 判断绿色券或活动标签是否提升点击 |\n| CVR | 活动期间及后 3 天 | 判断折扣是否真正提升转化 |\n| 单件毛利 | 活动期间 | 防止折扣叠加打穿利润 |\n| 广告 ACOS / TACOS | 活动期间及后 7 天 | 判断促销是否带动自然单和广告效率 |\n\n## 待验证认知\n\n- Coupon 的“不与其他优惠活动同时使用”对 Lightning Deal、Best Deal、Prime Exclusive Discount、Price Discount 等不同工具的实际限制边界，需要以前台实测和 Seller Central 规则继续验证。\n"}, {"id": "source-23", "title": "秒杀-Z划算-会员日规则", "path": "05-价格促销与利润/秒杀-Z划算-会员日规则.md", "content": "# 秒杀-Z划算-会员日规则\n\n## 适用场景\n\n用于规范 `秒杀-Z划算-会员日规则` 相关的执行规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n| 活动类型 | Seller Central | 是 | Lightning Deal / Best Deal / 7-Day Deal / Prime 相关活动 |\n| 活动价 | Seller Central | 是 | 需和当前售价、Coupon、利润底线合并计算 |\n| 同 ASIN 优惠券 | Seller Central | 是 | 检查是否 active |\n| 前台最终价 | 商品页 / 购物车 / 结算页 | 是 | 以买家视角验证 |\n\n## 已确认规则\n\n- 秒杀和 Coupon 有可能形成前台叠加或造成折扣过深，不能默认安全。\n- 活动前必须检查同 ASIN 是否存在 active Coupon 或其他折扣工具。\n- 如果秒杀价已经接近利润底线，优先暂停或降低 Coupon。\n- 秒杀最后 `1` 小时可以配合广告冲刺，但必须先确认叠加优惠后的利润底线。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 秒杀价后再叠加 Coupon 会低于利润底线 | 暂停 Coupon 或取消活动 | 若活动目标是清库存，需要单独决策记录 |\n| 仅想用 Coupon 标签提升点击 | 使用小额 Coupon，并以前台结算价验证 | 不适合大额券 |\n| 前台显示价格与后台预期不一致 | 暂停新增预算和促销动作，先核价 | 需要截图留档 |\n| 秒杀最后 1 小时且利润仍可接受 | 配合广告加预算或加竞价 | 广告 ACOS 失控或库存不足时不加 |\n\n## 禁止事项\n\n- 禁止同时开启大额 Coupon 和低价秒杀而不做最坏价格计算。\n- 禁止只按后台设置判断是否叠加。\n\n## 输出结果\n\n- 活动前最低成交价核算。\n- Coupon 是否暂停、降低或保留。\n- 活动期间价格检查记录。\n- 最后一小时广告冲刺记录。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 秒杀期间订单数 | 活动期间 | 判断活动放量效果 |\n| 单件毛利 | 活动期间 | 判断是否打穿利润 |\n| 广告花费与自然单变化 | 活动期间及后 7 天 | 判断活动是否带动自然排名和后续销量 |\n| 最后一小时广告冲刺效果 | 秒杀最后 1 小时及归因延迟后 | 判断加广告是否值得复用 |\n| 退货/售后变化 | 活动后 14 天 | 判断低价放量是否带来误购或质量投诉 |\n\n## 待验证认知\n\n- 不同 Deal 类型与 Coupon stacking 设置的实际叠加边界，需要以前台测试、订单最终成交价和 Seller Central 当前规则确认。\n"}, {"id": "source-24", "title": "AMC营销云搜索词分析", "path": "04-广告运营/04-数据判断/AMC营销云搜索词分析.md", "content": "# AMC营销云搜索词分析\n\n## 适用场景\n\n用于记录 Amazon Marketing Cloud 中 Sponsored Ads keyword / search term 查询结果，并把 AMC 的曝光、点击、购买路径数据转成广告动作。\n\n## 数据来源\n\n| 日期 | 来源文件 | 查询类型 | 状态 |\n|---|---|---|---|\n| 2026-06-13 | `/Users/kedaya007/Documents/Codex/project/New project/outputs/lingxing_reports/part-00000-cd51c19e-4978-482a-97b4-f11e52f35053-c000.csv` | Traffic by keyword and search term | 已分析 |\n| 2026-06-13 | `/Users/kedaya007/Documents/Codex/project/New project/outputs/lingxing_reports/part-00000-45650fdd-922f-46cf-be72-a8236e78a7f0-c000.csv` | Attributed conversions by keyword and search term | 已分析 |\n| 2026-06-13 | `/Users/kedaya007/Documents/Codex/project/New project/outputs/lingxing_reports/part-00000-cd53b6e9-0c56-41c4-aa38-2adc0413918e-c000.csv` | First vs attributed search terms | 已分析 |\n| 2026-06-13 | `/Users/kedaya007/Documents/Codex/project/New project/outputs/lingxing_reports/amc_keyword_traffic_conversion_path_analysis_2026-06-12.xlsx` | 合并分析工作簿 | 已生成 |\n\n## 已观察结果\n\n当前 AMC 可见搜索词中，有 attributed purchases 的主要搜索词：\n\n| 搜索词 | 购买数 | 判断 |\n|---|---:|---|\n| `cantilever umbrella with base included` | 10 | 核心成交词，建议单独精准/词组承接 |\n| `cantilever umbrella` | 7 | 核心大词，需用预算和竞价控制 |\n| `deck umbrella with base` | 7 | 高价值场景词，适合重点拓展 |\n| `cantilever patio umbrellas` | 3 | 可保留并观察 |\n| `large patio umbrella with lights` | 2 | 灯款机会词，需继续验证 |\n\n路径查询中可见路径主要为同词成交，暂未发现明显的“先搜 A、后搜 B 成交”的辅助路径。该结论可能受样本量和 AMC 隐私阈值影响。\n\n## 操作规则\n\n- 有购买的可见搜索词优先进入精准匹配或词组匹配候选。\n- `deck umbrella with base` 应单独关注，因为同时具备较好点击意愿和购买归因。\n- `cantilever umbrella with base included` 不应只依赖 broad 扩词，需要独立精准承接。\n- 大词如 `cantilever umbrella` 不能只因 CTR 较低就否定，需结合购买、ACOS、广告位和预算消耗判断。\n- 空白或隐藏维度不能用于加词或否词，只能作为 AMC 隐私阈值下的整体贡献参考。\n- 如果 `total_dpv` 全部为 0，只能分析购买归因，不能分析详情页浏览漏斗。\n\n## 风险边界\n\n- AMC 数据可能因隐私阈值隐藏部分搜索词或路径。\n- 当前分析缺少 spend、sales、ACOS、CPC，因此不能直接决定最终否词和降价。\n- 否定词必须结合广告后台 7 天或 14 天花费、点击、订单、ACOS 再确认。\n\n## 下一步\n\n- 将有购买词与广告后台搜索词报表交叉验证。\n- 对 `deck umbrella with base`、`cantilever umbrella with base included` 单独建组或加精准后，观察 7 天点击、花费、订单和 ACOS。\n- 对点击多但无购买的相关词，先进入观察表，不立即机械否定。\n\n"}, {"id": "source-25", "title": "2026-06-13-AMC搜索词与转化分析归档", "path": "13-LLM-Wiki工作台/raw/广告/2026-06-13-AMC搜索词与转化分析归档.md", "content": "# 2026-06-13 AMC搜索词与转化分析归档\n\n## 原始输入\n\n用户提供 Amazon Marketing Cloud 导出的三个 CSV 文件：\n\n- Traffic by keyword and search term\n- Attributed conversions by keyword and search term\n- First vs attributed search terms\n\n## 生成文件\n\n- `/Users/kedaya007/Documents/Codex/project/New project/outputs/lingxing_reports/amc_sponsored_ads_keyword_traffic_analysis_2026-06-12.xlsx`\n- `/Users/kedaya007/Documents/Codex/project/New project/outputs/lingxing_reports/amc_keyword_traffic_conversion_path_analysis_2026-06-12.xlsx`\n\n## 主要分析结论\n\n- 可见搜索词中，`cantilever umbrella with base included`、`cantilever umbrella`、`deck umbrella with base`、`cantilever patio umbrellas`、`large patio umbrella with lights` 有 attributed purchases。\n- `deck umbrella with base` 同时具有较好 CTR 和购买归因，值得单独重点测试。\n- 路径查询中未观察到明显跨词辅助路径，可见路径多为同词成交。\n- 空白/隐藏维度购买较多，推测受 AMC 隐私阈值影响，不能用于加词或否词。\n- 当前数据缺少 spend、sales、ACOS，不能直接决定最终否词。\n\n## 编译入口\n\n- [[04-广告运营/04-数据判断/AMC营销云搜索词分析]]\n\n"}, {"id": "source-26", "title": "销售心理学在罗马伞运营中的应用", "path": "13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用.md", "content": "# 销售心理学在罗马伞运营中的应用\n\n## 定位\n\n本页把《影响力》和《思考，快与慢》中的消费者心理学，编译成 JZAC / QZYD 罗马伞运营的跨模块方法论。\n\n上位通用框架：\n\n- [[13-LLM-Wiki工作台/wiki/运营概念/亚马逊消费者心理通用框架]]\n\n适用模块：\n\n- Listing：标题、五点、主图、副图、A+、QA。\n- 广告：关键词分组、变体承接、广告素材承接。\n- 定价促销：价格锚点、Coupon、秒杀、颜色价差。\n- 售后客服：降低风险感、修复买家最后体验。\n- VOC：把评论和售后问题反向补到页面内容。\n\n## 核心结论\n\n罗马伞买家不是先完整比较所有参数再下单，而是通常按以下路径决策：\n\n1. 先凭直觉判断产品是否高级、稳定、值得这个价格。\n2. 再理性验证尺寸、底座、安装、配送、风损、LED 和售后风险。\n3. 最后根据风险感决定现在买、再看竞品，或放弃购买。\n\n因此，罗马伞运营的核心不是单纯展示功能，而是：\n\n- 用主图、标题和价格建立第一信任。\n- 用副图、五点、A+ 和 QA 降低购买风险。\n- 用评论管理、售后模板和真实物流说明强化安全感。\n- 用广告和价格建立清晰价值锚点。\n\n## 买家心理模型\n\n| 心理问题 | 买家真实顾虑 | 运营承接 |\n|---|---|---|\n| 价值感 | 这个伞看起来值不值这个价格 | 主图质感、场景图、尺寸覆盖、结构证据、价格锚点 |\n| 安全感 | 会不会不稳、风损、缺件、难退货 | 底座说明、强风收伞提醒、结构图、售后 SOP、QA |\n| 省心感 | 是否带底座、是否双包裹、是否难安装 | 标题和五点明确版本，副图说明分箱、安装和配件检查 |\n| 风格感 | 放在我的庭院是否好看 | 高级场景图、颜色场景、泳池/露台/餐桌使用图 |\n| 决策紧迫感 | 现在买有没有理由 | 真实 Coupon、Deal、季节需求、库存和促销节奏 |\n\n## Listing 应用\n\n### 系统1：搜索结果页第一判断\n\n搜索结果页要快速回答：\n\n- 这是什么尺寸和品类？\n- 是否带底座？\n- 是否有 LED？\n- 看起来是否高级、稳定、真实？\n- 价格是否合理？\n\n优先优化项：\n\n- 标题前半段保留品牌、尺寸、品类、LED、底座版本。\n- 主图清晰展示完整产品，避免比例失真和过度 AI 感。\n- 价格不要低到破坏高客单产品的质量信号。\n- Coupon 用于增强点击吸引力，但不能掩盖利润风险。\n\n### 系统2：详情页理性验证\n\n详情页要降低买家的损失厌恶：\n\n- 是否带底座，底座是否需要另购。\n- 伞和底座是否分两个包裹。\n- 底座如何填充，是否先填充再组装。\n- 是否适合目标餐桌、泳池、露台或后院。\n- 风大、暴雨或不用时如何收伞维护。\n- LED 如何充电、开关和排障。\n- 安装是否清晰，缺件时如何处理。\n\n## 图片和 A+ 顺序建议\n\n| 顺序 | 目标 | 内容 |\n|---|---|---|\n| 1 | 建立价值感 | 高级庭院 / 泳池 / 露台场景图，产品比例真实 |\n| 2 | 证明遮阳面积 | 尺寸覆盖图，适配餐桌、沙发区或泳池边 |\n| 3 | 降低稳定性顾虑 | 底座、填充方式、版本差异说明 |\n| 4 | 提供结构证据 | 铝合金框架、伞骨、2-Tier、连接结构 |\n| 5 | 展示功能便利 | 360 度旋转、倾斜、摇柄、脚踏等操作 |\n| 6 | 提升溢价感 | LED 夜间氛围和使用场景 |\n| 7 | 预防售后误会 | 双包裹、安装、强风收伞、配件检查提醒 |\n\n## 广告应用\n\n不同关键词代表不同买家心理，广告承接必须和页面内容一致。\n\n| 关键词类型 | 买家心理 | 承接规则 |\n|---|---|---|\n| 尺寸明确型：`10x13 cantilever umbrella`、`9x12 patio umbrella` | 已知道所需尺寸，关注配置和价格 | 对应尺寸变体承接，标题和主图突出尺寸 |\n| 省心购买型：`patio umbrella with base`、`base included` | 不想单独配底座，怕不匹配 | 只用带底座版本承接，副图说明底座和双包裹 |\n| 风险规避型：`heavy duty`、`sturdy` | 担心不稳、风损、材质差 | 用结构、底座、使用维护图承接，不夸张抗风 |\n| 场景代入型：`poolside`、`backyard`、`deck`、`outdoor dining` | 想象家中使用效果 | 用对应场景图和场景词承接 |\n| 氛围功能型：`solar LED`、`lighted patio umbrella` | 关注夜间氛围和功能 | 用 LED 版本承接，避免无灯或半灯混投 |\n\n## 定价和促销应用\n\n高客单罗马伞的价格不只是成交门槛，也是质量信号。\n\n已确认原则：\n\n- 不要默认降价一定提升销量。\n- 对高客单产品，过低价格可能让买家怀疑质量、颜色受欢迎程度或售后风险。\n- Coupon 往往比直接大幅降价更适合保持价值感。\n- 带底座版本要让买家理解“省心、匹配、稳定”的价值，而不是只看到更贵。\n- 秒杀、Coupon、季节活动可以形成行动理由，但必须基于真实促销，不得虚假稀缺。\n\n需要和已验证结论联动：\n\n- [[09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示]]\n- [[09-规则案例与实验/06-已验证结论/广告-秒杀最后一小时加广告]]\n\n## 售后应用\n\n售后不是单纯处理问题，而是降低买家的最后风险记忆。\n\n| 场景 | 买家心理 | 回复重点 |\n|---|---|---|\n| 只收到底座 / 只收到一箱 | 以为少件或被骗 | 解释分箱配送，提供另一箱 tracking，说明继续跟进 |\n| 风损 | 认为产品不耐用 | 先理解失望，索要证据，给解决方案，温和提醒强风收伞 |\n| 缺配件 | 安装被中断，情绪强 | 直接道歉，确认缺失配件，优先补发，不让买家退整套大件 |\n| LED 不亮 | 认为功能失效 | 先排障，再根据证据补发配件或给方案 |\n| 物流慢 | 认为体验差，容易低评分 | 明确下一步检查时间，必要时评估补偿或补发，不绑定评价 |\n\n合规边界：\n\n- 不诱导好评。\n- 不要求修改或删除 Review / Feedback。\n- 不用退款、补偿或礼品换评价、撤销 A-to-z 或删除反馈。\n- 不承诺未确认的质保、防风等级、认证或绝对稳定性。\n\n## VOC 反哺规则\n\n差评和售后不是只用于“灭火”，还要反向修正 Listing。\n\n| 高频问题 | 页面补救方向 |\n|---|---|\n| `only received base` | 双包裹说明图、五点分箱说明、售后模板 |\n| `wind broke it` / `unstable` | 强风收伞提醒、底座填充说明、结构证据，不写 windproof |\n| `hard to assemble` | 安装步骤图、视频、配件检查图 |\n| `LED not working` | 充电、开关、连接线和排障说明 |\n| `color different` | 真实光线场景图，避免过度修图 |\n| `too small` / `too large` | 尺寸适配图、餐桌/沙发/泳池场景对比 |\n\n## 检查清单\n\n### Listing\n\n- [ ] 标题前半段是否包含尺寸、品类、灯光和底座版本。\n- [ ] 主图是否一眼看出大、稳、高级、真实。\n- [ ] 副图是否解释底座、双包裹、安装、强风收伞。\n- [ ] 五点是否用具体证据替代空泛形容。\n- [ ] A+ 是否建立生活方式和品牌信任。\n- [ ] QA 是否覆盖配送、底座、安装、风、LED 问题。\n\n### 广告\n\n- [ ] 关键词是否按买家心理分组。\n- [ ] `with base` 词是否只承接带底座版本。\n- [ ] `heavy duty` 词是否有结构和底座图承接。\n- [ ] `poolside/backyard/deck` 词是否有对应场景图承接。\n- [ ] 主推颜色是否有足够高级的图片和价格锚点。\n\n### 售后\n\n- [ ] 是否每周整理差评关键词。\n- [ ] 高频售后问题是否反向补到 Listing。\n- [ ] 是否有只收到一箱、风损、缺配件、LED 不亮模板。\n- [ ] 售后邮件是否先承认不便，再给明确方案。\n- [ ] 是否避开评价诱导和未确认承诺。\n\n## 风险边界\n\n- 本页是销售心理学方法论，不是产品事实库。\n- 底座重量、抗风能力、UV、LED 续航、材质、认证、质保等只能引用已确认产品事实。\n- 未取得正式测试报告和授权前，不得写具体 `wind rating` 或持续抗风承诺。\n- 稀缺、库存、Deal、Coupon 只能基于真实平台信息和可执行运营动作。\n\n## 待补证据\n\n- 各尺寸/颜色主图和副图对 CTR、CVR 的影响。\n- 不同心理关键词分组的广告 ACOS、CVR 和订单占比。\n- Coupon 与直接降价在高客单罗马伞上的转化差异。\n- 差评关键词补图/补五点后，相关售后咨询和低星 Review 是否下降。\n"}, {"id": "source-27", "title": "亚马逊消费者心理通用框架", "path": "13-LLM-Wiki工作台/wiki/运营概念/亚马逊消费者心理通用框架.md", "content": "# 亚马逊消费者心理通用框架\n\n## 定位\n\n本页是亚马逊运营的通用消费者心理框架，用于解释买家如何判断、如何信任、如何犹豫，以及页面、广告、价格、评论和售后如何影响转化。\n\n本页是上位框架，不直接作为 JZAC / QZYD 罗马伞的产品事实或对外文案使用。罗马伞专用落地页见：\n\n- [[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]\n\n## 核心结论\n\n亚马逊运营不是简单展示产品，而是在设计买家的决策环境。\n\n这个决策环境包括：\n\n- 买家第一眼看到什么。\n- 买家是否容易理解。\n- 买家是否相信。\n- 买家是否觉得别人也认可。\n- 买家是否感觉风险可控。\n- 买家是否觉得价格合理。\n- 买家是否能想象自己拥有产品后的状态。\n- 买家出现问题后是否感到被认真对待。\n\n正确使用心理学，不是操控买家，而是减少不确定性、降低理解成本、提升信任感，帮助买家更容易做出适合自己的购买决定。\n\n## 决策路径：系统1与系统2\n\n| 阶段 | 买家心理 | 亚马逊触点 | 运营目标 |\n|---|---|---|---|\n| 系统1：快速判断 | 这个产品看起来好吗、安全吗、是不是我要的 | 主图、标题前半段、价格、优惠、星级、品牌感 | 快速建立兴趣、信任和匹配感 |\n| 系统2：理性验证 | 参数是否符合、评论是否可靠、风险是否可控、是否值得 | 五点、图片说明、A+、QA、评论、售后说明 | 给足购买理由，降低风险感 |\n| 下单前犹豫 | 会不会买错、退货麻烦、质量不符、买贵 | 差评、竞品价格、优惠、配送时间、退货体验 | 降低损失厌恶，明确价值锚点 |\n| 购买后记忆 | 收货、使用、出问题后的最后体验 | 物流、包装、说明书、客服、补发/退款 | 修复负面体验，降低评价和申诉风险 |\n\n## 《影响力》原则在亚马逊中的通用应用\n\n| 原则 | 核心含义 | 亚马逊运营应用 | 禁区 |\n|---|---|---|---|\n| 互惠 | 主动降低对方麻烦，会提升正向感受 | 售后主动给清晰方案，减少买家沟通成本 | 不能用退款、礼品、补偿换评论或改差评 |\n| 承诺与一致性 | 信息一致会增强信任 | 标题、主图、五点、A+、QA、广告和售后口径一致 | 广告承诺与详情页不一致 |\n| 社会认同 | 买家会参考他人选择 | 评论、评分、买家秀、QA、真实反馈反哺页面 | 虚假评论、刷评、诱导评论 |\n| 喜好 | 买家更愿意接近喜欢和信任的品牌 | 图片舒适、文案自然、客服真诚、品牌调性稳定 | 过度套近乎或制造压力 |\n| 权威 | 具体证据比自夸更可信 | 参数、结构、材质、安装、对比、测试依据 | 编造认证、参数、测试或绝对承诺 |\n| 稀缺 | 真实机会有限会减少犹豫 | Coupon、Deal、Prime Day、季节窗口、真实库存 | 虚假库存紧张、虚假倒计时、夸大限时 |\n| 统一性 | 买家更接受符合自己身份和生活方式的产品 | 场景图、品牌故事、目标人群生活方式表达 | 空泛情绪包装，导致实物预期落差 |\n\n## 《思考，快与慢》在亚马逊中的通用应用\n\n| 概念 | 核心含义 | 亚马逊运营应用 |\n|---|---|---|\n| 认知轻松感 | 简单、清楚、熟悉的信息更容易被接受 | 标题结构清晰，图片一眼能懂，五点不堆砌 |\n| 锚定效应 | 第一信息会影响后续判断 | 首图、标题前半段、价格带、Coupon、星级是关键锚点 |\n| 可得性启发 | 容易想起的信息会被放大 | 差评关键词和强烈负面表达会放大风险感 |\n| 代表性启发 | 买家会根据外观快速归类 | 页面质感影响“高端/低端、专业/杂牌”的判断 |\n| 损失厌恶 | 买家更怕损失，而不只是想获得好处 | 页面要解释风险、限制、售后、尺寸、配送和退货顾虑 |\n| 前景理论 | 价格感受依赖参照点 | 优惠、竞品、原价、配置和品牌感共同决定价格是否合理 |\n| 框架效应 | 同一事实的表达方式会改变感受 | 用维护建议替代生硬限制，用清晰解释替代警告 |\n| 禀赋效应 | 想象拥有会提升价值感 | 场景图和生活方式图让买家想象使用后的状态 |\n| 峰终定律 | 最强体验和最后体验影响记忆 | 首图第一印象和售后最后处理非常重要 |\n| 过度自信 | 运营容易高估自己的判断 | 用 A/B、广告、CTR、CVR、评论和竞品数据验证 |\n| 规划谬误 | 容易低估时间、成本和难度 | 上新、广告、备货、图片和售后计划要留缓冲 |\n| 基率忽视 | 个案容易盖过整体数据 | 单条差评、单日爆单、单个词出单不能直接代表趋势 |\n| 所见即全部 | 买家只根据页面已有信息判断 | 重要信息没展示，买家不会自动替卖家补充理解 |\n\n## 通用运营检查清单\n\n### Listing\n\n- [ ] 主图是否能在系统1阶段建立好感和信任。\n- [ ] 标题前半段是否清楚说明产品是什么、适合谁、核心差异是什么。\n- [ ] 五点是否给系统2足够购买理由，而不是堆砌形容词。\n- [ ] 重要风险和限制是否用买家容易接受的方式表达。\n- [ ] 页面信息是否前后一致，避免广告、标题、图片、QA、售后口径冲突。\n\n### 广告\n\n- [ ] 广告关键词是否能对应到买家心理和页面承接内容。\n- [ ] 点击后详情页首屏是否满足该关键词代表的需求。\n- [ ] 广告效果差时，是否先检查承接页、价格、评论、配送和库存，而不是只调竞价。\n\n### 定价促销\n\n- [ ] 价格是否与品牌感、图片质感、配置和评论匹配。\n- [ ] Coupon / Deal 是否形成真实行动理由。\n- [ ] 是否避免用虚假稀缺或过度低价破坏信任。\n\n### 评论与售后\n\n- [ ] 差评关键词是否反向补到图片、五点、QA 或说明书。\n- [ ] 售后回复是否先承认不便，再给明确方案。\n- [ ] 是否避免任何诱导评论、补偿换评价或要求修改差评的表达。\n\n## 与罗马伞运营的连接\n\n罗马伞属于高客单价、大件、安装型、季节型产品，买家损失厌恶更强，主要担心尺寸、底座、风损、双包裹、安装、LED、配送和售后。\n\n因此，通用框架落到罗马伞时，需要重点查看：\n\n- [[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]\n- [[03-Listing与内容/00-Listing总体原则]]\n- [[04-广告运营/00-广告总体策略]]\n- [[05-价格促销与利润/价格体系总览]]\n- [[07-售后客服与合规/00-售后总原则]]\n- [[08-市场竞品与VOC/市场与消费者需求]]\n\n## 风险边界\n\n- 本页只能作为运营分析框架，不能替代产品事实库。\n- 任何 ASIN、SKU、尺寸、底座重量、认证、防风等级、质保承诺、Power Bank、材质、UV 等信息，都必须以产品事实库和禁区规则为准。\n- 心理学原则不能用于诱导评论、虚假稀缺、虚假权威、夸大承诺或误导售后沟通。\n\n"}, {"id": "source-28", "title": "上新资料收集与验收清单", "path": "03-Listing与内容/06-上新资料与验收/上新资料收集与验收清单.md", "content": "# 罗马伞上新资料收集与验收清单\n\n## 适用范围与状态\n\n- 适用于 JZAC \u0026 QZYD Amazon US 罗马伞的新链接、拆分尺寸链接及新增颜色变体。\n- 本页的移动端验收标准和资料收集顺序为 `2026-08-13 用户指定执行标准`，不是某一 ASIN 的产品事实。\n- 本页列出的数字或能力字段均须逐个对应到尺寸、颜色、灯光版本、是否带底座和 ASIN/SKU；未取得证据前统一标记 `待确认`，不得写入标题、图片、五点、A+、后台属性或客服承诺。\n\n## 上新放行门槛\n\n在开始文案、作图或上传后台属性前，先建立一份“变体参数主表”。每一行至少应能唯一定位为：\n\n`父体/链接 + 子体 ASIN/SKU + 尺寸与形状 + 颜色 + 灯光版本 + 是否带底座 + 底座型号 + 证据来源/日期`\n\n未能定位版本时，停止发布；不能用同系列、另一颜色或另一尺寸的参数代替。\n\n### A. 伞面与面料资料\n\n| 必收字段 | 需记录的证据/口径 | 发布前判断 |\n|---|---|---|\n| 面料材质 | 材质名称、供应商规格书或适用型号 | 不能把通用 `polyester` 延伸为未证实的具体工艺或等级 |\n| 面料克重 | `GSM` 数值、来源日期、规格文件、适用变体 | 2026-10-16 用户确认当前尺寸级口径：9x9 为 `210 GSM`，9x12/10x13 为 `250 GSM`，见 [[02-产品事实库/04-通用结构与功能/伞布材质与性能]]；上新需匹配实际 ASIN/SKU，`240 GSM` 仍不是已确认参数 |\n| 防水性 | 测试方法、等级/结果、适用产品和允许的英文表述 | 无明确等级时，不写具体防水等级或 `100% waterproof` |\n| UV 防护 | UPF 测试结果、测试标准、适用面料/颜色 | `UPF 50+` 只能在有对应报告时使用 |\n| UV 阻隔率 | 阻隔率、测试方法、适用产品 | 不可由 UPF 示例或其他型号推导到当前变体 |\n| 双顶透气性 | 是否为双顶、通风结构说明及可用表述 | 只描述已确认结构；不推导为抗风承诺 |\n| 可拆卸/可更换 | 可拆卸部位、替换件 SKU、安装边界、说明书 | 未确认前不得写 `replaceable canopy` 或承诺可单独更换 |\n\n### B. 灯光系统资料\n\n| 必收字段 | 需记录的证据/口径 | 发布前判断 |\n|---|---|---|\n| 供电方式 | Solar、Power Bank、充电电池或其他；输入/接口/包装内容 | 不得把一种供电方式复制到其他灯光版本 |\n| 伞骨灯/灯珠 | 灯光布局、灯珠数量、适用版本 | 不展示或描述实际不存在的灯珠布局 |\n| 中心灯 | 是否有、位置、数量和独立开关关系 | 全灯、半灯、无灯必须分开确认 |\n| 灯光颜色 | 实际色温/颜色、是否可切换 | 不把暖光、白光或多色温互相替代 |\n| 亮度/色温调节 | 档位数量、每档定义、控制方式 | 未确认前不写“多档”“3档”或可调色温 |\n| 续航 | 测试条件、亮度档位、满电/日照条件、时长 | 不写脱离测试条件的笼统续航承诺 |\n| 开关位置 | 物理位置、图示和操作说明 | 图片、五点、说明书口径一致 |\n\n### C. 尺寸、结构与空间资料\n\n参考用户提供的尺寸示意图，对每个尺寸建立以下字段；图中出现的 `8x8 / 9x9 / 9x12 / 10x13` 和面积数字只作版式示例，不作为本产品参数。\n\n| 分类 | 必收字段 |\n|---|---|\n| 整伞 | 整伞总高度、主杆高度、横臂长度、伞下净空高度、伞面最低点高度 |\n| 伞面 | 伞面长度、伞面宽度、伞面面积、尺寸/形状 |\n| 悬臂结构 | 伞中心到主杆距离、主杆截面宽 × 高、横臂截面宽 × 高 |\n| 收拢状态 | 收拢后总高度、收拢后占地宽度 |\n| 底座 | 底座长、宽、高、占地面积、是否包含、适用填充/配重资料 |\n| 实际使用 | 阴影覆盖面积的适用条件、360° 旋转所需空间/旋转直径 |\n\n记录测量单位、测量位置、允许误差、图纸/实测来源和适用 SKU。阴影面积会随太阳角度变化，不能把示意面积写成固定保证。\n\n## 移动端三档验收\n\n| 宽度 | 定位 | 必检项 | 放行标准 |\n|---|---|---|---|\n| `360 px` | 最低兼容标准 | 主图与副图文字、关键尺寸标注、按钮及页面主体 | 图片和页面信息清晰可辨，不截断、不重叠、不因压缩而无法理解 |\n| `400 px` | 主流手机标准 | 标题长度和换行、图片排版、文字密度、首屏节奏 | 阅读和浏览舒适；标题不显得拥挤，图片说明不挤压主体 |\n| `420 px` | Pro Max 等较宽屏重点标准 | 高端大伞链接的主图、副图、尺寸/场景布局 | 页面和图片不留大块无意义空白，仍保持高端大尺寸产品的完整感 |\n\n- `390 px` 与 `402 px` 作为接近 iPhone 实际宽度的补充抽检点；不能替代上述三档。\n- 验收必须覆盖：父体落地页、每个尺寸、每个颜色、带/不带底座、灯光差异版本，以及图片放大后的文字可读性。\n- 留存每档的页面截图、设备/浏览器、检查日期、发现问题、修改版本与复测结果；没有实机或预览证据时，状态为 `待验证`。\n\n## 同父体的内容一致性与差异化\n\n### 一致性优先\n\n- 目标是让买家在同一链接内理解为同系列产品，并在符合 Amazon 变体政策的前提下减少不必要的内容差异；不能把“评论共享”当作必然结果或通过不实属性强行合并变体。\n- 标题、五点、图片、A+、后台属性和包装信息应共享已确认的共性；只在尺寸、形状、颜色、灯光版本、底座版本及其真实参数处作必要差异化。\n- 任何共享文案都必须先通过“变体参数主表”逐项核对。尤其不可跨版本复制：底座包含情况、灯珠/中心灯、供电方式、GSM、UPF、UV 阻隔率、防水等级、续航和可替换性。\n\n### 标题与投词的颜色差异化：待验证策略\n\n- 在不牺牲品牌、尺寸、品类词、灯光和底座版本识别的前提下，可为颜色变体分配一个不同的、真实相关的场景词，避免各子体标题与后台词完全同质。\n- 初始候选：Beige 可测试 `outdoor`，Grey 可测试 `backyard`；这只是投词/标题差异化假设，不代表词与颜色存在已验证的固定对应关系。\n- 广告中把相应场景词投向能正确承接的颜色变体，不能用不匹配颜色来承接搜索意图，也不能因为词不同而改变实际产品属性。\n- 以搜索词报告和广告数据验证：Impressions、CTR、CVR、Orders、CPC、ACOS、自然订单；先观察 `7-14` 天或足够样本，再保留、替换或撤回该颜色词。样本不足或结果相互矛盾时标记 `无结论`。\n- 关键词应优先由往年真实出单词反查：按尺寸、颜色、底座/灯光版本清洗后，选高相关且可由该变体承接的词；不把历史出现过但不相关、已重复或会误导版本的词硬埋进标题/后台词。\n\n## 分尺寸作图硬性要求\n\n- 每个尺寸必须单独作图，不能仅替换尺寸文字后复用同一比例场景。\n- 主图/场景图中应通过同类庭院家具、人物、活动区或俯视覆盖图，直观表现 9x9、9x12、10x13 的形状与实际大小差异；矩形长边方向必须准确。\n- 大尺寸图必须表现其明显覆盖范围，但不得夸大伞面、阴影、立柱、横臂或底座比例。\n- 至少提供：展开侧视尺寸图、展开俯视/旋转空间图、收拢状态图、主杆与横臂截面图、底座尺寸图、伞面尺寸/覆盖参考图。若某部件或底座不包含，图上必须按实际版本说明。\n- 图上尺寸、面积、旋转范围、防护与灯光文案均须回填至“变体参数主表”核验；无法核验则不出图或使用 `待确认` 内部占位。\n\n## 上线前最终签核\n\n1. 参数主表与供应商资料、测试报告、包装清单逐项一致。\n2. 标题符合现有 `75` 字符规则，并已完成 360/400/420 px 检查。\n3. 各变体的图片、五点、A+、后台属性和广告落地页相互一致。\n4. 不带底座版本没有被图片或关键词误导为带重型填充底座。\n5. 灯光、面料、UV、防水、可拆换等受控表达均有对应证据。\n6. 尺寸图展示真实差异且单位、方向、面积/旋转说明可追溯。\n7. 颜色场景词测试已记录基线、动作与复盘窗口；未验证时不固化为长期规则。\n\n## 关联页面\n\n- [[03-Listing与内容/Listing优化SOP]]\n- [[03-Listing与内容/01-标题/标题规则]]\n- [[03-Listing与内容/03-关键词/后台Search-Term]]\n- [[03-Listing与内容/04-图片与视频/主图规则]]\n- [[03-Listing与内容/04-图片与视频/副图结构]]\n- [[04-广告运营/05-按产品策略/颜色变体广告策略]]\n- [[12-收集箱与附件/03-待确认产品信息]]\n"}, {"id": "source-29", "title": "销量-FBA转运预留导致配送时效变长", "path": "09-规则案例与实验/06-已验证结论/销量-FBA转运预留导致配送时效变长.md", "content": "# 销量-FBA转运预留导致配送时效变长\n\n## 状态\n\n- 类型：已验证结论\n- 主题：销量 / FBA 库存 / 前台配送时效\n- 来源：用户运营经验\n- 日期：2026-07-08\n\n## 用户原始结论\n\n影响销量的特别是 FBA 销售的，很有可能是货物还在转运中或者预留的，前台页面显示的配送时间比较长导致销量下降。\n\n## 适用条件\n\n- 适用于 FBA 发货的 JZAC / QZYD 罗马伞 ASIN / SKU。\n- 后台看似有库存，但部分库存处于转运、预留、处理中、入仓未完成或其他非完全可售状态。\n- 前台页面配送时间明显变长，或 Prime / Buy Box / 预计送达体验变差。\n- 同期销量、转化率或广告转化下降，但价格、广告曝光、Listing 主要内容没有明显恶化。\n\n## 判断规则\n\n当销量下降时，不要只从价格、广告和市场流量解释，必须同步检查前台配送体验。\n\n优先排查顺序：\n\n1. 用前台页面检查目标 ZIP / 主要销售区域的预计送达时间、Prime 展示和 Buy Box 状态。\n2. 在后台或领星检查 FBA 可售库存、预留库存、转运中库存、入仓处理中库存。\n3. 对比最近 3-7 天的 Sessions、CVR、Orders、广告点击和 ACOS。\n4. 如果曝光和点击没有明显下降，但 CVR 和订单下降，同时前台配送时间变长，应优先标记为配送时效影响转化。\n5. 等库存释放或配送时效恢复后，再观察销量是否恢复，避免误判为价格或广告问题。\n\n## 操作规则\n\n- 不要在配送时效变长时立刻大幅降价，否则可能把物流问题误处理为价格问题。\n- 不要只因为 FBA 后台有总库存就判断库存健康，必须看可售、预留、转运和前台配送承诺。\n- 如果前台配送时间明显影响转化，广告预算和竞价应谨慎，优先保护高确定性词和已出单广告组。\n- 如有 FBM 备货或其他履约方案，可评估是否作为临时承接，但不得承诺前台无法保证的送达时间。\n- 每次周复盘销量异常时，把前台配送时间作为固定检查项。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 前台预计送达时间 | 每日 / 异常时 | 用主要 ZIP 检查是否延长 |\n| FBA 可售库存 | 每日 / 异常时 | 可售数量是否足以支撑广告和自然流量 |\n| 预留 / 转运 / 处理中库存 | 每日 / 异常时 | 判断库存是否未真正释放到前台体验 |\n| CVR | 3-7 天 | 配送变慢时是否同步下降 |\n| Orders | 3-7 天 | 是否出现非广告原因的订单下降 |\n| ACOS / CPC / CTR | 3-7 天 | 判断广告点击质量是否变化，避免误判 |\n\n## 风险边界\n\n- 不能把所有销量下降都归因于 FBA 转运或预留，仍需同步检查市场流量、价格、促销、Buy Box、广告和竞品。\n- 不得在客服或 Listing 中承诺平台未显示的具体送达日期。\n- 不得把“后台有库存”直接等同于“前台配送体验正常”。\n- 如果前台配送时间只在少数 ZIP 异常，需要进一步判断是否为区域性仓库分布问题。\n\n## 待补数据\n\n- 具体 ASIN / SKU。\n- 前台配送时间截图，包含测试 ZIP。\n- 后台 FBA 库存截图或报表：可售、预留、转运、处理中。\n- 配送时效变长前后 3-7 天 Sessions、CVR、Orders、广告 ACOS。\n- 配送恢复后销量是否恢复的数据。\n\n"}, {"id": "source-30", "title": "价格-非主卖颜色加价与低库存展示", "path": "09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示.md", "content": "# 价格-非主卖颜色加价与低库存展示\n\n## 状态\n\n- 结论状态：已验证\n- 记录日期：2026-06-11\n- 来源：用户运营经验\n- 适用模块：价格促销与利润、库存与物流、颜色变体运营\n\n## 原始结论\n\n针对颜色变体，如果某个颜色不是主卖变体，且当前销量表现不好，可以尝试在原售价基础上加价约 `$10`，同时将后台可售库存展示控制在约 `10` 把，使前台出现库存不足或仅剩约 `10` 把的稀缺提示。用户已验证：这个动作后，该颜色变体销量反而会变好。\n\n## 适用条件\n\n| 条件 | 要求 |\n|---|---|\n| 变体类型 | 同一父体下的颜色变体 |\n| 变体角色 | 非主卖颜色，不承担主流量和主转化 |\n| 当前状态 | 销量较弱、点击或浏览存在但下单动力不足 |\n| 价格空间 | 加价约 `$10` 后仍不明显脱离同尺寸、同配置、同颜色竞品价格带 |\n| 库存边界 | 前台展示的可售数量应与真实可售计划、后台可售设置和平台规则保持一致 |\n\n## 操作规则\n\n1. 先确认该颜色不是当前主卖颜色，不要对核心走量颜色直接套用。\n2. 检查该颜色近期销量、转化率、广告花费和库存周转，避免把缺流量问题误判为价格问题。\n3. 在原售价基础上加价约 `$10`。\n4. 将前台可见可售库存控制在约 `10` 把，使买家感知到库存有限。\n5. 观察调整后销量、转化率、Session、广告 ACOS、自然排名和退款退货变化。\n6. 如果加价后转化继续下降，或广告 ACOS 明显恶化，应回退价格或恢复库存展示。\n\n## 可复用判断\n\n- 非主卖颜色低价不一定能拉动转化，有时低价会强化“滞销颜色”感知。\n- 适度加价可能让该颜色看起来更有价值，同时低库存展示会提高购买紧迫感。\n- 该策略更适合已经有一定流量但下单犹豫的颜色，不适合完全没有曝光的颜色。\n\n## 风险与边界\n\n- 不得把虚假库存写进 Listing、图片、五点、客服回复或站外宣传。\n- 不得为了制造稀缺感而让前台展示与真实可售计划严重不一致。\n- 如果该颜色实际库存压力很大，需要同时评估清库存目标，不能只看短期转化。\n- 如果竞品同色价格明显更低，加价可能损害点击率和转化率。\n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| Sessions | 调整前后 7-14 天 | 判断流量是否变化 |\n| Unit Session Percentage | 调整前后 7-14 天 | 判断转化是否改善 |\n| 订单量 | 调整前后 7-14 天 | 判断销量是否真实提升 |\n| 广告 ACOS | 调整前后 7-14 天 | 判断广告承接是否恶化 |\n| 自然排名 | 调整前后 7-14 天 | 判断销量提升是否带动排名 |\n| 退款退货率 | 调整后 14-30 天 | 判断加价是否引发预期落差 |\n\n## 待补充数据\n\n- 具体尺寸、颜色、ASIN / SKU。\n- 调整前价格、调整后价格。\n- 调整前后 7 天和 14 天销量。\n- 调整前后转化率、Sessions、广告 ACOS。\n- 前台库存展示截图或后台库存设置记录。\n"}, {"id": "source-31", "title": "2026-06-16-知无不言广告目的分析待验证", "path": "13-LLM-Wiki工作台/raw/广告/2026-06-16-知无不言广告目的分析待验证.md", "content": "# 2026-06-16 知无不言广告目的分析待验证\n\n## 来源\n\n- 链接：https://www.wearesellers.com/question/121032\n- 页面标题：90%的亚马逊运营，其实不会分析广告……拿到任何一组广告数据，第一件事不是问：“我要怎么调？” 而是问：这个广告，是来干嘛的？\n- 来源类型：外部社区文章\n- 用户标记：广告 / 待验证\n- 抓取日期：2026-06-16\n\n## 原文核心观点摘录整理\n\n该文章的核心判断是：广告分析不应第一步就看 ACOS 或直接调竞价、加否定词，而应该先确认广告目标。不同目标的广告，判断标准不同。\n\n文章提出的广告目标大致包括：\n\n| 广告目标 | 优先判断指标 |\n|---|---|\n| 出单 | 转化率、订单、ACOS、预算是否花在高转化位置 |\n| 拓词 | 是否带出新的、有价值的搜索词 |\n| 拿流量 | 预算是否能消耗、曝光和点击是否起来 |\n| 控自然排名 | 对应关键词前台自然排名是否达到目标 |\n\n## 待验证假设\n\n### 假设 1：复盘前先定义广告目标，能减少错误调广告\n\n- 内容：每次分析广告前，先判断该广告是为了出单、拓词、拿流量还是控排名，再选择对应指标和动作。\n- 适用对象：JZAC / QZYD 罗马伞广告活动、广告组、投放词。\n- 验证方式：对比使用“先定目标再分析”的复盘记录，与只按 ACOS 调整时的后续 ACOS、CVR、订单和花费变化。\n- 风险：目标定义过粗会导致动作仍然模糊，需要在广告命名或复盘记录中写清楚目标。\n\n### 假设 2：控排名型精准词活动，应把自然排名作为核心判断指标之一\n\n- 内容：如果某个精准词广告的目标是控自然排名，复盘时不仅看 ACOS / CPC，还要看该词前台自然排名是否达到目标。\n- 适用对象：核心精准关键词广告，例如高相关主词或尺寸功能词。\n- 验证方式：记录目标词自然排名、广告订单、广告位、Spend、CPC、ACOS、CVR，观察广告动作后自然排名是否稳定或提升。\n- 风险：自然排名受库存、价格、转化、评论、竞品、季节流量影响，不能只归因于广告。\n\n### 假设 3：预算有限时，把预算集中到高转化广告位可能提升整体效率\n\n- 内容：当预算有限且不同广告位置转化差异明显时，可以降低整体 bid，同时提高 Top of Search 溢价，让预算更多集中在高转化位置。\n- 适用对象：Top of Search 转化明显优于 Rest of Search / Product Pages 的广告组。\n- 验证方式：对比调整前后 `3` 天和 `7` 天的 Top of Search 曝光、点击、订单、CPC、ACOS、CVR，以及其他位置无效花费是否下降。\n- 风险：Top of Search CPC 可能上升；如果首页转化率并不稳定，可能造成更高花费。\n\n### 假设 4：同一广告活动内目标冲突的词，应考虑拆分\n\n- 内容：如果一个广告活动里有的词偏拓词、有的词偏出单，目标冲突后可能互相牵制，应考虑拆成不同活动，让每个活动只服务一个目标。\n- 适用对象：同一广告组中流量体量、目标、转化特征差异明显的投放词。\n- 验证方式：先在原活动内优化 bid 和广告位，等新活动能承接订单后，再逐步降低原活动中该词投放，避免直接切断历史权重。\n- 风险：过快拆分可能导致历史权重和订单承接断层；需要小步迁移。\n\n## 与现有知识库的关系\n\n- 与 [[09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择]] 兼容：先看近期动作反馈，但具体动作前需要先确认广告目标。\n- 与 [[04-广告运营/04-数据判断/数据周期选择]] 兼容：位置百分比调整仍需看 `3` 天和 `7` 天数据。\n- 与 [[04-广告运营/02-搜索词规则/搜索词迁移规则]] 兼容：拆分活动和迁移词时，需要避免承接断层。\n\n## 待补证据\n\n- JZAC / QZYD 当前广告活动的目标分类：出单、拓词、拿流量、控排名。\n- 核心精准词的前台自然排名跟踪数据。\n- 分广告位的 `3` 天、`7` 天 Spend、Clicks、Orders、ACOS、CPC、CVR。\n- 拆分活动前后的广告订单、总订单、自然排名和 ACOS。\n"}, {"id": "source-32", "title": "README", "path": "09-规则案例与实验/01-待验证假设/README.md", "content": "# 01-待验证假设\n\n## 假设/实验看板\n\n| 编号 | 假设 | 适用对象 | 验证方式 | 成功标准 | 状态 | 结论 |\n|---|---|---|---|---|---|---|\n|  |  |  |  |  | 待验证 |  |\n| AD-H-20260616-01 | 广告复盘前先定义广告目标，能减少错误调广告 | 全部广告活动/广告组 | 复盘记录中先标注出单、拓词、拿流量、控排名，再追踪后续 ACOS、CVR、订单和花费变化 | 动作更清晰，错误否词/错误加价减少，目标指标改善 | 待验证 |  |\n| AD-H-20260616-02 | 控排名型精准词活动应把自然排名作为核心判断指标之一 | 核心精准词广告 | 记录目标词自然排名、广告订单、广告位、Spend、CPC、ACOS、CVR | 广告动作后自然排名稳定或提升，且广告效率可接受 | 待验证 |  |\n| AD-H-20260616-03 | 预算有限时，把预算集中到高转化广告位可能提升整体效率 | Top of Search 转化明显更好的广告组 | 调整前后看 `3` 天和 `7` 天广告位数据 | 高转化位置曝光/订单稳定，低效位置浪费下降，整体 ACOS/CVR 改善 | 待验证 |  |\n| AD-H-20260616-04 | 同一活动内目标冲突的词应考虑拆分 | 同组内拓词型和出单型混杂的投放词 | 先优化原活动，再新建承接活动，逐步降低原活动对应词 | 新活动能承接订单，原活动目标更清晰，总体 ACOS/订单不恶化 | 待验证 |  |\n| AD-H-20260617-01 | 用 Seller Central Brand Analytics / 品牌分析报告交叉验证广告优化，可能提升加词、否词、商品投放和变体投放判断质量 | 广告复盘、搜索词拓展、商品投放、变体广告组合 | 导出品牌分析报告，与同周期广告后台 search term、targeting、placement、advertised product 数据对齐 | 加词/否词/商品投放动作更少误判，`7-14` 天后 ACOS、CVR、订单或自然排名改善 | 待验证 |  |\n\n## 待验证认知\n\n- \n- 广告活动是否需要在命名或复盘记录中强制标注目标：出单、拓词、拿流量、控排名。\n- 控排名型广告中，自然排名、广告订单和 ACOS 的权重如何排序。\n- 广告位预算集中策略是否适用于当前罗马伞核心词和精准长尾词。\n- 拆分目标冲突投放词时，如何避免历史权重和订单承接断层。\n- Seller Central 品牌分析中哪些报告和字段最适合反哺罗马伞广告优化。\n- 品牌分析数据与广告后台数据发生冲突时，应优先相信哪一类数据。\n\n## 验证记录\n\n| 日期 | 动作 | 数据/证据 | 初步判断 |\n|---|---|---|---|\n|  |  |  |  |\n"}, {"id": "source-33", "title": "品牌分析报告广告优化待验证", "path": "04-广告运营/04-数据判断/品牌分析报告广告优化待验证.md", "content": "# 品牌分析报告广告优化待验证\n\n## 状态\n\n- 状态：待验证\n- 记录日期：2026-06-17\n- 来源：用户运营想法\n- 适用模块：广告运营、Brand Analytics、品牌分析、搜索词、竞品点击份额、转化承接、Listing 优化\n\n## 原始想法\n\n分析亚马逊卖家后台的品牌分析里的各个报告数据，用来优化广告。\n\n## 核心假设\n\n卖家后台 Brand Analytics / 品牌分析中的搜索、点击、购买、竞品和品牌表现数据，可能帮助广告复盘不只停留在广告后台的 spend、clicks、orders、ACOS，而是补充判断：\n\n- 哪些搜索词有市场需求，但广告没有覆盖或覆盖不足。\n- 哪些词点击份额或购买份额低，需要广告或 Listing 承接加强。\n- 哪些竞品/ASIN 在同一搜索词下抢走点击或购买，可以反推商品投放、价格或图片优化。\n- 哪些词虽然广告 ACOS 不好，但从品牌分析看仍有类目机会，适合降竞价观察而不是直接否定。\n- 哪些品牌词、核心词、长尾词应该分开看广告目标：出单、拓词、拿流量、控排名。\n\n## 待确认报告清单\n\n以下报告名称和字段需要以当前 Seller Central 后台实际可见页面为准，不能在未截图或未导出前写成固定事实。\n\n| 报告/数据方向 | 可能用途 | 待确认字段 |\n|---|---|---|\n| Search Query Performance / 搜索查询表现 | 判断搜索词市场需求、品牌点击份额、品牌购买份额、转化漏斗 | 搜索量、展示、点击、加购、购买、品牌份额 |\n| Search Catalog Performance / 搜索目录表现 | 判断具体 ASIN 在搜索流量中的曝光、点击、加购和购买承接 | ASIN、搜索展示、点击、加购、购买、转化率 |\n| Top Search Terms / 热门搜索词 | 拓展高相关关键词和趋势词 | 搜索词排名、点击份额、购买份额、Top ASIN |\n| Market Basket Analysis / 购物篮分析 | 找互补品和搭配场景，辅助商品投放和 A+ 场景 | 同购商品、同购频率、组合关系 |\n| Repeat Purchase Behavior / 重复购买行为 | 判断复购弱/强，但罗马伞大件低频复购，广告使用价值需谨慎 | 复购率、复购周期、购买人数 |\n| Brand Metrics / 品牌指标 | 判断品牌认知、考虑、购买漏斗是否改善 | 品牌指标、类目对比、漏斗阶段 |\n\n## 可验证广告动作\n\n### 1. 用搜索查询表现找广告覆盖缺口\n\n| 判断 | 广告动作 | 验证方式 |\n|---|---|---|\n| 品牌购买份额低，但搜索词高度相关 | 加入精准/词组候选，或提高相关广告组预算 | 对比加词后 `7-14` 天 clicks、orders、ACOS、CVR |\n| 品牌点击份额低，但购买份额相对好 | 可能需要提高曝光或点击入口 | 测试竞价、广告位、主图/标题承接 |\n| 点击份额高但购买份额低 | 可能是价格、Listing、变体或页面承接问题 | 不急于加预算，先查 CVR、价格、Coupon、Review、变体 |\n\n### 2. 用搜索目录表现检查 ASIN 承接\n\n| 判断 | 广告动作 | 验证方式 |\n|---|---|---|\n| 某 ASIN 搜索点击多但购买弱 | 减少该 ASIN 在相关词的投放或降竞价 | 对比调整后 ACOS、CVR、订单变化 |\n| 某 ASIN 购买承接好但广告投放弱 | 增加该 ASIN 对应词和广告组覆盖 | 对比 `7-14` 天订单和自然排名变化 |\n| 同一词下不同变体承接差异大 | 调整广告变体组合 | 对比不同变体广告订单、CVR、ACOS |\n\n### 3. 用热门搜索词和竞品份额拓词\n\n| 判断 | 广告动作 | 验证方式 |\n|---|---|---|\n| 高相关长尾词有购买份额但当前广告未覆盖 | 加入手动精准/词组 | 观察 `7-14` 天点击、订单、ACOS |\n| Top ASIN 与我方产品高度相似 | 加入商品投放或竞品页面测试 | 观察商品投放点击、订单、ACOS |\n| 大词流量高但相关性偏泛 | 不直接重预算抢大词，先用低预算测试 | 防止浪费预算 |\n\n### 4. 用购物篮分析找商品投放和场景机会\n\n| 判断 | 广告动作 | 验证方式 |\n|---|---|---|\n| 与户外家具、庭院桌椅、伞座等高相关商品同购 | 测试相关 ASIN 商品投放或场景词 | 观察商品投放订单、ACOS |\n| 同购商品与罗马伞需求弱相关 | 不作为广告拓展方向 | 避免低相关流量 |\n\n## 与现有广告规则的关系\n\n- 与 [[09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择]] 兼容：品牌分析数据用于辅助判断，但广告动作仍需按 `3` 天、`7` 天、`14-30` 天周期验证。\n- 与 [[09-规则案例与实验/01-待验证假设/README]] 中“先按广告目标分析”兼容：不同报告应先服务不同目标，例如拓词、控排名、出单、拿流量。\n- 与 [[04-广告运营/04-数据判断/AMC营销云搜索词分析]] 互补：AMC 更偏广告触达和转化路径，品牌分析更偏搜索需求、点击份额、购买份额和竞品对比。\n\n## 风险边界\n\n- 品牌分析不能直接替代广告后台数据，必须和 spend、clicks、orders、sales、ACOS、CPC、CTR、CVR 交叉验证。\n- 品牌分析中的高流量词不等于一定适合投放；仍需判断与罗马伞尺寸、底座、灯光、场景是否匹配。\n- 竞品点击份额或购买份额高，不等于我方应该无条件抢同一词；需要看价格、Review、图片、配送、Coupon 和变体承接。\n- 报告名称、字段和权限可能随 Seller Central 后台变化；未导出前不得写成固定字段事实。\n\n## 待补数据\n\n- 当前卖家后台 Brand Analytics 可见报告截图或导出文件。\n- 每个报告的字段名、时间范围和数据粒度。\n- 与广告后台同周期的 search term、targeting、placement、advertised product 数据。\n- 选 `5-10` 个核心词和长尾词做首次交叉验证。\n- 记录使用品牌分析后的广告动作和后续 `7-14` 天广告结果。\n"}, {"id": "source-34", "title": "颜色变体运营", "path": "13-LLM-Wiki工作台/wiki/运营概念/颜色变体运营.md", "content": "# 颜色变体运营\n\n## 定位\n\n颜色变体不是完全平等的 SKU。每个颜色在父体中可能承担不同角色：主卖走量、利润修复、清库存、防守广告、测试市场偏好或承接特定场景。\n\n## 角色分类\n\n| 角色 | 特征 | 主要目标 | 常见动作 |\n|---|---|---|---|\n| 主卖颜色 | 流量和销量最高，承担父体主转化 | 稳定排名和转化 | 价格稳定、广告保护、库存优先 |\n| 潜力颜色 | 有点击或加购，但销量未完全释放 | 提升转化 | 小幅价格实验、图片/排序优化、广告测试 |\n| 非主卖颜色 | 销量弱，不承担主流量 | 找到可盈利转化方式 | 差异化定价、低库存展示、少量广告验证 |\n| 清库存颜色 | 库存压力大，周转慢 | 降低库存占用 | Coupon、降价、定向广告、捆绑促销 |\n| 风险颜色 | 退货、差评或误解较多 | 控制损失 | 降低投放、修正 Listing、排查质量问题 |\n\n## 已验证结论\n\n| 结论 | 适用条件 | 页面 |\n|---|---|---|\n| 非主卖颜色在销量较弱时，不一定靠降价解决；适度加价约 `$10` 并结合真实低库存展示，可能提升购买紧迫感和销量 | 非主卖颜色、销量弱、有一定流量、加价后仍在合理竞品价格带内 | [[09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示]] |\n\n## 操作前检查\n\n1. 该颜色是否为主卖颜色。\n2. 该颜色是否有足够 Sessions 判断转化。\n3. 当前价格是否低于、接近或高于同类竞品。\n4. 库存是否支持前台低库存展示。\n5. 广告是否在浪费预算，还是流量不足。\n6. 是否存在颜色图片、主图、标题或五点不一致。\n\n## 待验证方向\n\n- 不同颜色是否需要不同 Coupon，而不是统一促销。\n- 非主卖颜色是否适合投放竞品 ASIN，而不是核心大词。\n- 主卖颜色的低价是否会压制其他颜色转化。\n- 颜色排序、主图颜色和价格差异是否影响父体整体转化。\n\n"}, {"id": "source-35", "title": "00-Listing总体原则", "path": "03-Listing与内容/00-Listing总体原则.md", "content": "# Listing总体原则\n\n## 页面来源\n\n- Amazon 页面：`https://www.amazon.com/dp/B0G79MQ7YF`\n- 抓取日期：2026-06-10\n- 变体组：9x9、9x12、10x13；带底座/不带底座；颜色 Beige、Black、FogGrey、Grey、Navy、Red、Turquoise。\n\n## 当前 Listing 核心定位\n\n- 品牌：JZAC \u0026 QZYD。\n- 类目路径：Patio, Lawn \u0026 Garden \u003e Patio Furniture \u0026 Accessories \u003e Umbrellas \u0026 Shade \u003e Umbrellas。\n- 产品类型：Outdoor Cantilever Patio Umbrella / Offset Umbrella。\n- 核心卖点：LED 灯光、360 度旋转、可调倾角、2-Tier 双顶、铝合金框架、聚酯伞布、UV Blocking、Water Resistant、Fade Resistant。\n- 主要使用场景：patio、pool deck、backyard、garden、outdoor dining、poolside、deck。\n\n## 标题总原则\n\n- 尺寸必须放前面：9x9 / 9x12 / 10x13。\n- 是否带底座必须写清楚：`with Base Included` 只能用于带底座变体。\n- 10x13 和 9x12 应突出 rectangular / large coverage；9x9 应突出 square / compact but adequate shade。\n- 灯光词要保留：Solar LED / LED Lights / Lighted。\n- 结构词要保留：Cantilever、Offset、2-Tier、Aluminum、360-Degree Rotation。\n\n## 五点总原则\n\n- 第一五点优先解决“带不带底座”和尺寸覆盖问题。\n- 第二五点讲 LED 夜间氛围和续航/亮度，但未确认型号不要写 3 档亮度。\n- 第三五点讲 360 度旋转和倾角调节。\n- 第四五点讲铝合金框架、8 ribs、2-Tier、耐锈和稳定性。\n- 第五五点讲 UV、防水、耐褪色和场景覆盖。\n\n## 高风险表达\n\n- 不带底座产品不得写 Base Included。\n- 图片展示底座但不带底座时，必须明确 sold separately。\n- 不得写未经确认的防风等级、认证、质保年限。\n- 底座重量只能在确认对应变体和对应底座时使用。\n\n## 已确认规则：Listing三层分工\n\n### 标题\n\n标题负责承载最重要的核心词、尺寸、形状、版本、灯光和关键结构。标题不是把所有卖点全部塞进去，而是让消费者快速判断“这是什么、是不是我要的版本”。\n\n### 五点\n\n五点负责说明购买理由、功能体验、重要限制、底座说明和适用场景。每一点应先写消费者价值，再解释对应功能或参数。\n\n### 后台 Search Terms\n\n后台 Search Terms 只补充标题和五点没有自然覆盖、但与产品高度相关的同义词、场景词、长尾词根和替代表达。不要机械复制标题和五点。\n\n## 已确认规则：优化前检查\n\n每次优化前必须先确认：\n\n- 尺寸、形状、颜色。\n- 灯光类型。\n- 带底座或不带底座。\n- 底座类型和包装内容。\n- 旋转方式、倾角方式和结构。\n- 是否有已确认参数白名单。\n\n如果版本不明确，不得开始正式优化。\n\n## 待验证认知\n\n- 9x9、9x12、10x13 不同尺寸的标题和五点信息优先级是否需要按广告转化数据进一步分化。\n- 当前标题长度是否已经达到最佳平衡，需要结合 CTR、CVR 和自然排名观察。\n\n## 跨模块方法论入口\n\n- [[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]\n"}, {"id": "source-36", "title": "每周优化", "path": "04-广告运营/06-广告检查清单/每周优化.md", "content": "# 每周优化\n\n## 检查目标\n\n用于执行每周广告优化，重点处理否词、投放词表现、广告位表现和表现差广告组的后续动作。\n\n## 检查频率\n\n- 稳定投放期：每周二固定复盘优化\n- 推新品期：每 `2` 天至少复盘一次\n- 负责人：待填写\n\n## 频率边界\n\n- 稳定投放期以周二为固定复盘日，重点看最近 `7` 天表现，减少日内短期波动造成的误判。\n- 推新品期复盘节奏必须加快，至少每 `2` 天检查一次曝光、点击、预算消耗、低相关搜索词和初始转化承接。\n\n## 检查清单\n\n| 序号 | 检查项 | 数据来源 | 判断标准 | 异常动作 |\n|---:|---|---|---|---|\n| 1 | 最近 `3` 天广告动作反馈 | 广告报表 / 操作记录 | 近期广告动作后 Spend、Orders、ACOS、CPC、CVR 是否有变化 | 标记可能有效/无效动作，进入后续 `7-14` 天验证 |\n| 2 | 否定低相关搜索词 | 搜索词报告 | 搜索词与罗马伞、尺寸、底座、灯光、场景不相关 | 加入否定关键词 |\n| 3 | 处理高点击无单关键词 | 搜索词报告 / 投放词报告 | `7-14` 天点击多但订单差，或约 `30` 天表现仍差 | 先判断相关性；低相关否定，高相关优先降竞价，必要时后续再否 |\n| 4 | 查看投放词最近 `7` 天表现 | 广告报表 | Spend、Clicks、Orders、Sales、ACOS、CPC、CTR、CVR | 标记表现好/差投放词，并决定加预算、降竞价或保留观察 |\n| 5 | 查看广告组不同位置表现 | 广告位报告 | 最近 `3` 天和 `7` 天分别看首页、其他搜索位置、商品页面 ACOS、CPC、CVR、订单 | 调整广告位加价、竞价或广告结构 |\n| 6 | 查看同一广告投放下不同变体表现 | 广告组/商品维度报表 | 各变体 Spend、Orders、Sales、ACOS、CVR 是否明显不同 | 增加、减少或关闭某些变体投放，重动作至少看 `14` 天并参考 `30` 天 |\n| 7 | 判断是否集中推最佳主卖变体 | 广告组/商品维度报表 / 自然订单 | 前期约 `7` 天测试后，某个主卖变体 Orders、ACOS、CVR、CPC、CTR 和自然订单承接明显更好 | 将核心词、精准长尾词、主要预算和优质广告位尽量集中到该变体 |\n| 8 | 查看 AMC 人群百分比表现 | AMC / 人群报表 | `7` 天和 `14` 天人群表现是否明显好/差 | 增加或减少人群百分比 |\n| 9 | 拓展新词和精准长尾词组 | 搜索词报告 / 自动广告组 / 竞品观察 / Listing 关键词库 / AMC 搜索词分析 | 词组高相关，且能被对应尺寸、底座、灯光或场景承接；自动广告出单词优先 | 新增到手动组、精准组或词组投放，手动组内词流量尽量相当 |\n| 10 | 分析过去 `7` 天出单时间段 | 订单报表 / 广告订单报表 / 领星 | 每个时间段订单数和出单百分比 | 调整晚上加预算时间；对适合的广告组用递增预算工具在高出单时间段加预算 |\n| 11 | 诊断最近 `7` 天表现差广告组 | 广告组报表 | 花费高、订单少、ACOS 高、CVR 低、流量不足或预算错过高出单时间段 | 考虑增加广告关键词、增加广告变体、调整广告、降价，或在高出单时间段递增预算 |\n| 12 | 输出下周动作清单 | 每周复盘 | 每个动作有对象、原因、预期指标 | 进入下周复盘跟踪 |\n| 13 | 新品广告 `2` 天复盘 | 新品广告组报表 / 搜索词报告 | 新品期每 `2` 天至少复盘曝光、点击、花费、订单、搜索词相关性和预算消耗 | 补精准长尾词、否定低相关词、调整预算或竞价，并记录下一轮观察动作 |\n\n## 输出记录\n\n| 日期 | 异常 | 处理动作 | 后续跟进 |\n|---|---|---|---|\n|  |  |  |  |\n| 2026-06-13 | AMC 可见搜索词有购买归因 | 将 `deck umbrella with base`、`cantilever umbrella with base included` 等纳入精准拓词候选 | 结合广告后台 spend、sales、ACOS 复核 |\n\n## 关联规则\n\n- [[09-规则案例与实验/06-已验证结论/广告-每周优化检查SOP]]\n- [[04-广告运营/02-搜索词规则/否定关键词规则]]\n- [[04-广告运营/02-搜索词规则/高点击无转化处理]]\n- [[04-广告运营/02-搜索词规则/搜索词迁移规则]]\n- [[04-广告运营/01-广告结构/SP关键词广告]]\n- [[04-广告运营/04-数据判断/数据周期选择]]\n- [[09-规则案例与实验/06-已验证结论/广告-复盘步骤与数据周期选择]]\n- [[04-广告运营/04-数据判断/AMC营销云搜索词分析]]\n- [[04-广告运营/03-竞价预算与广告位/搜索顶部规则]]\n- [[04-广告运营/03-竞价预算与广告位/商品页面广告位规则]]\n- [[09-规则案例与实验/06-已验证结论/广告-每周出单时间段复盘与递增预算]]\n- [[09-规则案例与实验/06-已验证结论/广告-前期多主卖变体测试后集中推最佳变体]]\n"}, {"id": "source-37", "title": "每月复盘", "path": "04-广告运营/06-广告检查清单/每月复盘.md", "content": "# 每月复盘\n\n## 复盘目标\n\n用于沉淀每月广告表现、关键动作、预算效率、关键词变化和下月策略。\n\n## 复盘周期\n\n- 月份：待填写\n- 负责人：待填写\n\n## 核心指标\n\n| 指标 | 本月 | 上月 | 变化 | 结论 |\n|---|---:|---:|---:|---|\n| 广告花费 |  |  |  |  |\n| 广告销售额 |  |  |  |  |\n| ACOS |  |  |  |  |\n| TACOS |  |  |  |  |\n| CTR |  |  |  |  |\n| CPC |  |  |  |  |\n| CVR |  |  |  |  |\n\n## 本月关键动作\n\n| 日期 | 产品/活动 | 动作 | 目标 | 结果 |\n|---|---|---|---|---|\n|  |  |  |  |  |\n\n## 有效结论\n\n- \n\n## 无效或待验证结论\n\n- \n\n## 下月策略\n\n1. \n2. \n3. \n"}, {"id": "source-38", "title": "广告案例模板", "path": "11-AI与模板/04-笔记模板/广告案例模板.md", "content": "# 广告案例模板\n\n## 模板用途\n\n用于创建 `广告案例模板` 类型笔记。\n\n## 标准结构\n\n```markdown\n# 标题\n\n## 基本信息\n\n## 已确认内容\n\n## 条件规则 / 判断逻辑\n\n## 待确认\n\n## 证据来源\n\n## 更新记录\n```\n\n## 使用说明\n\n- 复制标准结构到新笔记。\n- 删除不适用字段。\n- 不要把待确认内容写成事实。\n"}, {"id": "source-39", "title": "广告分析", "path": "11-AI与模板/03-常用提示词/广告分析.md", "content": "# 广告分析\n\n## 适用场景\n\n用于在 `广告分析` 任务中调用 AI/Codex 生成结构化输出。\n\n## 输入资料\n\n- 必需：\n- 可选：\n\n## 提示词模板\n\n```text\n请基于以下资料完成【任务名称】：\n\n目标：\n输入：\n限制：\n输出格式：\n```\n\n## 输出格式\n\n- \n\n## 禁止事项\n\n- 不得编造未确认事实。\n- 不得输出违反亚马逊规则的内容。\n\n## 示例\n\n待补充。\n"}, {"id": "source-40", "title": "04-待验证观点", "path": "12-收集箱与附件/04-待验证观点.md", "content": "# 待验证观点\n\n## 用途\n\n用于记录售后、广告、Listing、VOC 中尚未形成确认规则的运营判断。未经验证前，不得写入 Listing 或客服承诺。\n\n## 待验证\n\n- 大件退货中，部分退款 `$30-$50` 是否为当前利润结构下的最优挽留区间。\n- 严重运损时，免退货补发是否比退回后补发更节省总成本。\n- 分箱订单中，买家只收到一箱时的最佳等待天数和跟进节点。\n- 风损问题中，不同尺寸、是否带底座与实际投诉率的关系。\n- `12-15 mph` 是否适合作为 9x9 带底座罗马伞客服、A+、副图和说明书中的收伞提醒阈值。\n- `20 mph` 是否适合作为客服统一收伞提醒阈值，以及它与 `12-15 mph` Review 阈值、蒲福 `6` 级测试口径之间如何区分。\n- 蒲福 `6` 级 / `24-30 mph` 是否有正式测试报告支持，并是否适合在美国 Listing、A+、说明书或客服中作为受控短时测试说明。\n- 灯光故障中，买家误操作、电源未唤醒、线材问题、部件损坏的占比。\n- 广告分析是否应先按广告目标分为出单、拓词、拿流量、控排名，再决定看哪些指标和采取哪些动作。\n- 是否可以通过 Seller Central Brand Analytics / 品牌分析中的各类报告，辅助广告加词、否词、商品投放、竞品判断和变体投放优化。\n- 退款处理后的常见到账时间在旧规则中存在 `3-5` 与 `3-7` 个工作日两种口径；在取得当前 Amazon 页面或订单后台证据前，不应固定承诺。\n- JZAC 灯光伞广告的 `beach umbrella`、`heavy umbrella stand outdoor base`、`cantilever umbrella base`、`in pool umbrella`、`pedestal umbrella` 五个候选否词，需复盘否定前后表现，不能扩展为全店永久否词。\n\n## 记录表\n\n| 日期 | 对象 | 内容 | 依据 | 状态 | 备注 |\n|---|---|---|---|---|---|\n| 2026-06-10 | 售后退款 | 部分退款 `$30-$50` 是否适合作为轻微问题默认挽留区间 | 现有售后邮件规则 | 待验证 | 需要结合利润和退货成本复盘 |\n| 2026-06-10 | 分箱物流 | 第二箱仍在运输时应等待多久再升级补发或索赔 | 售后分箱场景 | 待验证 | 需要按承运商和仓库规则确认 |\n| 2026-06-10 | 风损 | 风损是否与未加重底座、未收伞、极端天气高度相关 | 售后场景判断 | 待验证 | 不能写成产品事实或买家责任 |\n| 2026-06-16 | 广告复盘 | 广告分析先确认广告目标，再决定指标和动作；控排名型广告看自然排名，预算有限时向高转化广告位集中，目标冲突词考虑拆分 | 知无不言外部文章 https://www.wearesellers.com/question/121032 | 待验证 | 已整理至 [[13-LLM-Wiki工作台/raw/广告/2026-06-16-知无不言广告目的分析待验证]] 和 [[09-规则案例与实验/01-待验证假设/README]] |\n| 2026-06-17 | 广告数据判断 | 分析卖家后台 Brand Analytics / 品牌分析里的各个报告数据来优化广告 | 用户运营想法 | 待验证 | 已整理至 [[04-广告运营/04-数据判断/品牌分析报告广告优化待验证]] |\n| 2026-06-30 | 风速使用限制 | 预报风速达到或超过 `12-15 mph` 时建议关闭伞面并收纳，可降低 9x9 带底座买家误用和差评风险 | 2026-06-27 jimmy moon 3星 Review，标题 `Caution` | 待验证 | 不得写成官方 wind rating；已整理至 [[08-市场竞品与VOC/2026-06-27-9x9带底座-Beige-风速使用限制与买家预期管理]] |\n| 2026-07-01 | 抗风测试与美国表述 | 蒲福 `6` 级约等于 `24-30 mph`，但 GB/T 抗风测试为短时受控测试，不等于持续户外大风展开使用；需确认是否可作为美国对外说明 | 用户提供蒲福风级换算截图、GB/T 31895-2015 截图和运营解释 | 待确认 / 待验证 | 不得写成官方 wind rating；已整理至 [[08-市场竞品与VOC/2026-07-01-抗风测试方法与美国表述边界]] |\n| 2026-07-02 | 客服风速阈值 | “风力不大于 20，大于 20 要收起来”是否可作为客服统一回复口径 | 用户补充客服口径 | 待确认 / 待验证 | 单位暂按 `mph` 候选处理，需确认单位、适用型号和证据；不得写成官方 wind rating |\n| 2026-09-08 | 风中摇晃原因与配重 | “底座未灌满是最常见原因”及“加沙比仅加水晃动更小”的适用型号和改善效果 | 用户五点回复建议 | 待验证 | 需底座型号、允许填充方案、原因统计及处理结果；客服不写“最常见”或保证消除晃动 |\n| 2026-09-08 | 立杆接口松旷 | 底座基本不动而整根立杆晃时，接口间隙/固定件问题是否为主因，以及继续加重的改善是否有限 | 用户五点回复建议 | 待验证 | 可作为排查线索，需接口影像、部件检查与处理结果，不能仅凭描述确诊 |\n| 2026-09-08 | 旋转与倾角减晃 | 利用 360° 旋转避开最大迎风面积、减少倾角是否能明显减晃，以及适用条件 | 用户五点回复建议 | 待验证 / 与现有收伞口径存在冲突 | 原文保留于 [[13-LLM-Wiki工作台/raw/售后/2026-09-08-伞在风中摇晃明显-用户回复建议]]；当前执行 [[07-售后客服与合规/01-常见问题处理/风中摇晃明显排查与回复]] 的起风收伞口径 |\n| 2026-09-21 | 退款到账时间 | 旧对话出现 `3-5` 个工作日，现有知识页曾使用 `3-7` 个工作日 | ChatGPT 网页版对话与既有规则冲突 | 待确认 / 待验证 | 对客只使用当前订单后台或 Amazon 当时显示的真实时效 |\n| 2026-09-21 | 广告否词候选 | JZAC 灯光伞广告的 5 个用户确认候选词是否应否定及其净效果 | 搜索词对话，附件未展开 | 待验证 | 按广告组、变体、历史订单和否定前后数据复盘 |\n\n## 广告打法汇总待补事项（2026-11-03）\n\n本次为既有内容整理，完整入口见 [[13-LLM-Wiki工作台/wiki/策略地图/广告打法总整理]]。以下缺口保持待确认或待验证，不设为账户执行值。\n\n| 事项 | 状态 | 需要的数据或确认 |\n|---|---|---|\n| 日内预算规则实际对象和花费口径 | 待确认 | 原文称“广告组”的实际预算层级、对象 ID、适用列表、正常预算、统计日界，以及 22:00 的 $18–$35 是全天累计还是阶段消耗 |\n| 凌晨领星规则当前状态与上限 | 待确认 | 当前开关、对象范围、每 15 分钟检测下的最大触发次数、重复触发限制、总预算上限及 ACOS 保护条件 |\n| 高点击无单与较差表现阈值 | 待验证 | 分尺寸、广告类型的点击、花费、订单最低样本及 ACOS、CVR 标准；不能自行补成统一点击数 |\n| 初始竞价和每次调整幅度 | 待验证 | 基础竞价、加减幅度、位置加价和 AMC 人群调整标准；与 7 天或 7–14 天结果对照 |\n| 主卖候选变体测试 | 待验证 | 约 7 天测试的最低样本、指标优先级、非主推预算比例，以及集中后 7–14 天自然订单与父体总订单 |\n| 时段补预算及秒杀加广告 | 待验证 | 店铺订单与广告订单口径、统一时区、触发记录、具体增幅、归因完成后的订单、ACOS 和利润 |\n| 颜色场景词差异化 | 待验证 | Beige 测试 outdoor、Grey 测试 backyard 等真实相关词的基线与 7–14 天结果；不固化颜色与词的对应关系 |\n| TACOS 与利润约束 | 待确认 | 各产品和阶段的毛利底线、TACOS 目标及广告预算上限；现有经营目标仍有空项 |\n\n现有 `with base` 承接口径差异及检查周期差异已在汇总中保留来源；本次不改写历史原文，不将待验证思路升级为已验证结论。\n\n## 风中摇晃建议的验证方式（2026-09-08）\n\n- 范围：本次用户建议未标记“已验证”，不能升格为全型号原因判断或抗风效果承诺。\n- 最小动作：逐单记录尺寸、底座型号、填充情况、地面、晃动位置、接口影像、处理动作及是否解决；每例处理完成后复盘，有后续反馈时补记是否复发。\n- 判断指标：已查明原因的案例占比、匹配填充方案或修复连接件后的解决率、复发情况；证据不足的案例保持“原因待确认”。\n- 旋转/倾角建议先核对对应型号说明书及供应商已有测试资料，不安排买家在风中展开测试。未取得依据前，不输出“明显减晃”或可继续在风中使用的结论。\n- 停止条件：明显松旷、变形、无法锁定、部件损坏或现场起风时，停止操作并按结构故障/风损流程处理。\n- 关联：[[07-售后客服与合规/01-常见问题处理/风中摇晃明显排查与回复]]、[[13-LLM-Wiki工作台/wiki/问题队列/待补证据清单]]。\n"}, {"id": "source-41", "title": "待补证据清单", "path": "13-LLM-Wiki工作台/wiki/问题队列/待补证据清单.md", "content": "# 待补证据清单\n\n## 用途\n\n本页记录已经进入知识库、但还缺少数据、截图、后台字段或复盘证据的事项。\n\n## 待补证据\n\n| 日期 | 主题 | 缺少证据 | 用途 | 状态 |\n|---|---|---|---|---|\n| 2026-11-03 | 广告打法执行阈值和当前配置 | 适用广告对象及预算层级、正常预算、22:00 花费口径、领星规则当前开关与重复触发上限；分尺寸样本、竞价幅度、ACOS/TACOS/利润标准；同周期广告、变体和时段报表 | 补齐 [[13-LLM-Wiki工作台/wiki/策略地图/广告打法总整理]] 的执行条件，复核历史经验适用性；细项见 [[12-收集箱与附件/04-待验证观点]] | 待确认 / 待验证 |\n| 2026-10-16 | 面料克重书面资料 | 对应型号、颜色、批次的面料规格书或供应商确认文件，以及克重允许误差 | 当前用户已确认尺寸级口径：9x9 为 210 GSM，9x12/10x13 为 250 GSM；补齐可追溯资料，支持具体子体上新核验 | 用户已确认，书面资料待补 |\n| 2026-06-11 | 非主卖颜色加价与低库存展示 | 具体尺寸、颜色、ASIN / SKU；调整前后价格；调整前后 7 天和 14 天销量、Sessions、转化率、广告 ACOS；前台库存展示截图 | 验证该结论是否可扩展到更多颜色和尺寸 | 待补 |\n| 2026-06-22 | 退款争议与物流延迟客户风险 | 最近 `3-6` 个月主动联系、差评、A-to-z、退款失败/延迟、较大金额退款诉求、物流延迟天数、补发和退款结果数据 | 验证各风险信号的升级概率，并确定补偿、退款或补发阈值 | 待补 |\n| 2026-06-30 | 9x9 带底座 Beige 风速使用限制 | 2026-06-27 jimmy moon 3星 Review 截图或链接；对应订单/ASIN/颜色后台确认；说明书或供应商是否已有风速建议；近 3-6 个月风损、倾倒、底座移动和低星 Review 数据 | 判断 `12-15 mph` 是否可作为客服、A+、副图和说明书中的收伞提醒阈值 | 待补 |\n| 2026-07-01 | 抗风测试方法与美国表述边界 | 供应商/工厂正式测试报告；适用型号和尺寸；测试等级、测试风速、持续时间、测试次数和结果；是否允许在 Amazon Listing、A+、客服或说明书公开引用 | 判断蒲福 `6` 级 / `24-30 mph` 是否可以作为美国对外短时测试说明，以及如何避免被理解为持续 wind rating | 待补 |\n| 2026-07-02 | 客服风速阈值 `20 mph` | 用户补充“风力不大于 20，大于 20 要收起来”的单位确认、适用型号、说明书/供应商依据、与 `12-15 mph` Review 阈值和蒲福 `6` 级测试口径的关系 | 判断是否能形成客服统一收伞提醒口径，且避免被理解为官方 wind rating | 待补 |\n\n## 2026-09-08：风中摇晃明显排查\n\n- 缺少证据：客户型号与底座信息、填充方案、安装环境及接口影像、对应说明书/装配图、允许复紧部位、处理后是否解决及复发记录。\n- 待验证：配重不足的实际占比、接口松旷与加重效果的关系，以及旋转/倾角减晃建议的适用边界。旋转/倾角部分先查供应商已有资料，不要求买家在风中测试。\n- 用途：完善 [[07-售后客服与合规/01-常见问题处理/风中摇晃明显排查与回复]]，避免把排查线索写成确诊或防风承诺。\n- 状态：待补；观点见 [[12-收集箱与附件/04-待验证观点]]，产品信息见 [[12-收集箱与附件/03-待确认产品信息]]。\n\n## 处理规则\n\n- 缺少证据不影响保留用户已验证经验，但会限制规则扩展范围。\n- 没有具体数据前，不得把个案结论写成全店通用规则。\n- 补齐证据后，应回填到对应已验证结论页和业务模块总览。\n"}, {"id": "source-42", "title": "02-当前经营目标", "path": "00-知识库入口/02-当前经营目标.md", "content": "# 当前经营目标\n\n## 当前阶段\n\n- 阶段：待填写\n- 时间范围：待填写\n- 主要产品：9x9、9x12、10x13 罗马伞\n- 店铺/品牌：JZAC / QZYD\n\n## 一级目标\n\n| 目标 | 当前值 | 目标值 | 截止日期 | 负责人 | 备注 |\n|---|---:|---:|---|---|---|\n| 销售额 |  |  |  |  |  |\n| 毛利 |  |  |  |  |  |\n| TACOS |  |  |  |  |  |\n| 库存周转 |  |  |  |  |  |\n\n## 本月重点\n\n1. \n2. \n3. \n\n## 当前最大风险\n\n- 库存风险：\n- 广告风险：\n- 售后风险：\n- 价格风险：\n- 竞品风险：\n"}, {"id": "source-43", "title": "SP自动广告", "path": "04-广告运营/01-广告结构/SP自动广告.md", "content": "# SP自动广告\n\n## 适用场景\n\n用于规范 `SP自动广告` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-44", "title": "SP商品投放", "path": "04-广告运营/01-广告结构/SP商品投放.md", "content": "# SP商品投放\n\n## 适用场景\n\n用于规范 `SP商品投放` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-45", "title": "SB视频广告", "path": "04-广告运营/01-广告结构/SB视频广告.md", "content": "# SB视频广告\n\n## 适用场景\n\n用于规范 `SB视频广告` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-46", "title": "按产品广告结构", "path": "04-广告运营/01-广告结构/按产品广告结构.md", "content": "# 按产品广告结构\n\n## 适用场景\n\n用于规范 `按产品广告结构` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-47", "title": "搜索词相关性分类", "path": "04-广告运营/02-搜索词规则/搜索词相关性分类.md", "content": "# 搜索词相关性分类\n\n## 适用场景\n\n用于规范 `搜索词相关性分类` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-48", "title": "初始竞价规则", "path": "04-广告运营/03-竞价预算与广告位/初始竞价规则.md", "content": "# 初始竞价规则\n\n## 适用场景\n\n用于规范 `初始竞价规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-49", "title": "加价与降价规则", "path": "04-广告运营/03-竞价预算与广告位/加价与降价规则.md", "content": "# 加价与降价规则\n\n## 适用场景\n\n用于规范 `加价与降价规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-50", "title": "CTR-CPC-CVR-ACOS判断", "path": "04-广告运营/04-数据判断/CTR-CPC-CVR-ACOS判断.md", "content": "# CTR-CPC-CVR-ACOS判断\n\n## 适用场景\n\n用于规范 `CTR-CPC-CVR-ACOS判断` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-51", "title": "TACOS与利润判断", "path": "04-广告运营/04-数据判断/TACOS与利润判断.md", "content": "# TACOS与利润判断\n\n## 适用场景\n\n用于规范 `TACOS与利润判断` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-52", "title": "最低数据量规则", "path": "04-广告运营/04-数据判断/最低数据量规则.md", "content": "# 最低数据量规则\n\n## 适用场景\n\n用于规范 `最低数据量规则` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-53", "title": "9x9广告策略", "path": "04-广告运营/05-按产品策略/9x9广告策略.md", "content": "# 9x9广告策略\n\n## 适用场景\n\n用于规范 `9x9广告策略` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-54", "title": "9x12广告策略", "path": "04-广告运营/05-按产品策略/9x12广告策略.md", "content": "# 9x12广告策略\n\n## 适用场景\n\n用于规范 `9x12广告策略` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-55", "title": "10x13广告策略", "path": "04-广告运营/05-按产品策略/10x13广告策略.md", "content": "# 10x13广告策略\n\n## 适用场景\n\n用于规范 `10x13广告策略` 相关的广告规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- \n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-56", "title": "2026-09-21-ChatGPT网页版对话批量整理", "path": "13-LLM-Wiki工作台/raw/聊天归档/2026-09-21-ChatGPT网页版对话批量整理.md", "content": "# 2026-09-21 ChatGPT 网页版对话批量整理\n\n## 归档范围\n\n- 来源：Codex 当前能够读取的最近任务列表中的 `39` 个 ChatGPT 网页版对话。\n- 读取方式：逐页读取完整对话；长售后对话已翻到最早一页，不只读取标题或摘要。\n- 时间边界：本页只代表 2026-09-21 当时列表中可见的最近对话，不等于账号全部历史；更早或已归档且未出现在当前列表中的对话不在本次范围。\n- 附件边界：对话读取结果只包含附件名称和临时路径标记，不包含附件正文、图片像素或表格单元格内容，因此附件中的数据未被当作已核验事实。\n- 证据边界：用户明确输入、确认或纠正的内容可作为本次整理依据；助手在旧对话中的建议、推测、网页摘要和临时计算不自动升级为产品事实或正式规则。\n- 隐私边界：客户姓名、完整订单号、完整 tracking number、邮箱、电话和地址不进入通用知识页。\n\n## 去重与编译结果\n\n| 主题 | 处理结果 | 规范入口 |\n|---|---|---|\n| 多店铺售后邮件共同规则 | 合并为一份共同规则；店铺名和落款作为动态字段，不复制多份同文规则 | [[07-售后客服与合规/售后邮件撰写规则]] |\n| 真实售后案例沉淀 | 新增“去隐私、未审核、不得自动升级正式规则”的单一规范入口 | [[07-售后客服与合规/06-案例沉淀/售后增量案例记录规则]] |\n| 分箱退货与 FedEx 标签 | 将包装照片、组装/灌装状态、标签映射、旧标签处理和贴标照片合并到同一 SOP | [[07-售后客服与合规/02-退款退货与补发/退货标签规则]] |\n| 分箱发货 | 补齐伞体箱与底座箱的物流核对和客户解释规则 | [[06-库存与物流/伞体与底座分箱规则]] |\n| 灯光、C 部件、风中摇晃、小底座填充 | 已有规范页面，本次仅纠正“不要索要视频”等冲突项，不重复新建 | [[07-售后客服与合规/01-常见问题处理/灯光与结构故障]]、[[07-售后客服与合规/01-常见问题处理/C部件拆卸问题]]、[[07-售后客服与合规/01-常见问题处理/风中摇晃明显排查与回复]] |\n| JZAC 灯光伞广告否词 | 将用户确认的 5 个词记为特定广告范围的否词候选，不扩展为全店永久否词 | [[04-广告运营/02-搜索词规则/否定关键词规则]]、[[03-Listing与内容/03-关键词/不相关与风险词]] |\n| 场景图与图像修改 | 沉淀真实住宅、不得伪造项目背书、指定元素单独修改等执行边界 | [[03-Listing与内容/04-图片与视频/场景图规则]] |\n| Ombrellon / Deconk 系列规划、说明书尺寸、Home Depot 资料 | 仅作为待确认产品/品牌站资料，不写入产品事实矩阵 | [[12-收集箱与附件/03-待确认产品信息]] |\n| 退款到账时间、部分退款金额、品牌站系列适用范围 | 存在不同对话口径或依赖订单授权，进入待验证，不固化为统一承诺 | [[12-收集箱与附件/04-待验证观点]] |\n| 订单、客户、退款、物流个案 | 不写入通用规则；如后续需要复盘，应按去隐私流程进入未审核案例池 | [[07-售后客服与合规/06-案例沉淀/售后增量案例记录规则]] |\n| Excel、网页抓取、API、Bluehost、SSL、做饭等工具型或非本库内容 | 仅保留来源索引，不复制进罗马伞业务知识页 | 本页“对话清单” |\n\n## 对话清单与处置\n\n| # | 对话标题 | 对话 ID | 处置 |\n|---:|---|---|---|\n| 1 | 别墅庭院摄影提示詞 | `6ab0a201-25a4-83ec-8c61-7d2c5119c1c9` | 场景提示词来源；附件未展开，归档索引 |\n| 2 | 售后视频建议 | `6ab0c735-5970-83ec-b5d4-8c7962b47222` | 视频选题建议；未确认功能不升格产品事实 |\n| 3 | WorkBuddy接入微信 | `6a914c38-6274-83ec-8f0e-844d36e32397` | AI/流程想法与大量杂项；与既有 AI 页面重复部分跳过 |\n| 4 | 豪宅泳池图像提示词 | `6aaf8d31-a374-83ec-ab00-20276bff0489` | 场景提示词来源；附件未展开，归档索引 |\n| 5 | 补发手柄确认 | `6a729865-2ea8-83ec-a246-70b2fc21e657` | 售后共同规则、退货标签、补发和排障已编译；个案隐私不入通用页 |\n| 6 | 登记退款数据 | `6aaa0c86-6248-83e9-8073-e0b92adeb39e` | Excel 口径来源；附件未展开，不复写数值表 |\n| 7 | 售后邮件回复规则 | `6aa112d7-ce6c-83ec-b6f9-6a853fdfa33a` | Ombrellon 售后规则并入共同规范；品牌落款保留为动态字段 |\n| 8 | 售后邮件回复规范 | `6aa11a45-9654-83ec-ba1f-044b34647f87` | CoolCover by Han 版本与共同规则去重；金额不设为全店默认 |\n| 9 | 每周运营计划 | `6a94e554-13e0-83ec-83e3-cf67e236fdcf` | 周计划属时点性内容；不覆盖长期规则 |\n| 10 | Strong sales outlook for patio umbrellas | `6a29fba9-8e48-83ec-9ba0-9a74114abf0c` | 销量规划和杂项；规划数字保留为历史假设，不升格事实 |\n| 11 | 网页三件套解释 | `6a3e4322-9184-83e8-83cc-30500c663116` | 混合长对话；产品编码、物流和附件数据仅留来源边界 |\n| 12 | 广泛匹配数据 | `6aaf8916-35ec-83ec-a1a2-20fbd19bf607` | 仅有附件和分析请求，附件未展开 |\n| 13 | OMbrellon品牌站 | `6aaf5086-36fc-83ec-af9c-49366f16ab82` | 系列规划进入待确认，不覆盖 Amazon 产品事实 |\n| 14 | Deconk品牌站 | `6aaf40c1-129c-83ec-98a3-bfcdf8f27925` | 系列规划进入待确认，不覆盖 Amazon 产品事实 |\n| 15 | JZAC店灯组伞无关词查询 | `6a730a8e-3b30-83ec-8bba-2ec53220b5ea` | 5 个用户确认候选词按广告范围编译 |\n| 16 | 售后邮件回复标准 | `6aa10fea-b1ec-83ec-aff8-580e81e13736` | Kantilevee 版本并入共同规范；店铺落款动态化 |\n| 17 | 售后规则归纳与填写 | `6a54926f-4b64-83ec-ae57-99fcbc51b33e` | 新增案例沉淀规则和全项目邮件红线 |\n| 18 | 广告组词策略 | `6aa8ffdb-0f00-83e9-8a22-0aaafb1985da` | 附件驱动分析请求；无附件正文，不固化词组方案 |\n| 19 | 调用ChatGPT API | `6aaa548c-fbac-83e9-865e-dfc31b060a83` | 通用技术问题，不进入本业务库 |\n| 20 | Home Depot产品申请填表 | `6aa8e56e-1f70-83ea-8631-bc65f53e9735` | 竞品/申请材料和附件驱动内容；未核实参数不入事实库 |\n| 21 | 售后邮件规则整理 | `6aa10fa5-40f4-83ec-a544-a17865b2133b` | 与共同售后规范去重 |\n| 22 | 排查SSL连接错误 | `6a962e40-5cb4-83ec-9b50-a9ece3875c66` | 混合工具、建站、客服流程；仅净新增边界编译 |\n| 23 | 高端罗马伞品牌监控 | `6a86c2f3-1244-83ec-9654-aa679ee1d81f` | 场景图研究要求编译；外部品牌结论未实时复核 |\n| 24 | 确认亚马逊售后页面 | `6a9b7be8-c840-83ec-a7ca-709a56caf70f` | 品牌站、售后、广告和规划混合；按主题分流 |\n| 25 | 生成展示网页 | `6a97d72a-e680-83ec-9f97-8efb7f493dca` | 大量售后个案与规划；共同规则编译，个案仅留来源 |\n| 26 | 房产摄影提示词 | `6aa79d29-2ac0-83ec-91eb-ae1134494d44` | 场景提示词来源；附件未展开 |\n| 27 | 网页版聊天是否消耗Codex额度 | `6aa52e8b-c404-83ec-947f-a007ae3a2f03` | OpenAI 产品问题，不进入本业务库 |\n| 28 | 售后邮件回复 | `6a325e7b-8180-83ec-a386-f239c9862784` | 超长售后个案库；完整读取后只编译可复用规则 |\n| 29 | 对比ASIN列表 | `6a9e2a4e-a454-83ec-968a-d87e6c7e13f8` | Excel/ASIN 校验请求；附件未展开，不写映射事实 |\n| 30 | 抓取商品链接 | `6aa36692-eff4-83ec-92ac-57f8f248adfb` | Home Depot 抓取任务索引，不复制抓取结果 |\n| 31 | 抓取商品数据 | `6aa37026-00a4-83ec-8aec-08fa95a8cba0` | Home Depot 抓取任务索引，不复制抓取结果 |\n| 32 | 解析配送地址 | `6aa369f9-9e04-83ec-b20b-d2cd969c3447` | 含客户隐私的单案工具任务，不入通用知识页 |\n| 33 | 回复亚马逊索赔 | `6aa0b194-a05c-83ec-a9e8-b2be0a3df5fa` | A-to-z/送达证明个案；沿用既有申诉规则，不重复 |\n| 34 | 修改遮阳伞纹理 | `6aa20717-cc50-83ec-82fb-ff64d6781e4d` | 图像编辑约束并入场景图规则 |\n| 35 | 煎溏心荷包蛋指南 | `6aa147c1-3d68-83ec-8434-7be7d8a4a60d` | 与业务无关，仅保留索引 |\n| 36 | 修改把手光影一致 | `6aa129a1-14b0-83ec-8ca0-a7bbbce70de9` | 图像编辑约束并入场景图规则 |\n| 37 | 售后邮件撰写原则 | `6aa10fd3-9c78-83ec-8ab9-35be040be519` | 与共同售后规范去重 |\n| 38 | 国际站营销策略 | `6a8698db-10f8-83ec-80ce-9cf9821c95df` | 属阿里国际站知识域，本库仅留来源索引 |\n| 39 | JZAC店匹配送达时间 | `6a94f288-50dc-83ec-9011-7aa705f3714a` | Excel/Word 匹配任务；附件未展开，不复写订单数据 |\n\n## 未进入正式规则的主要内容\n\n- `1800` 把伞的年度销量、月份和周度拆分：属于特定年度计划假设，需以最终库存、预算、历史销售和促销日历单独确认。\n- Home Depot 入驻、保险、GLN、EDI、费用和类目认证：旧对话中混有外部资料与助手摘要，本次未做官网核验，不写成当前政策。\n- Ombrellon / Deconk 系列名称和尺寸功能组合：保留在待确认信息中，不能替代产品矩阵。\n- 退款 `3-5` 与 `3-7` 个工作日存在冲突；当前邮件不得固定承诺，需以订单后台/平台当时显示为准。\n- `$20/$30/$50/$70/$99/$100` 等金额来自不同店铺、不同订单和不同授权，不是统一退款权限。\n- 保护膜导致无法打开、说明书尺寸印错、某些排障动作来自具体案例；没有型号/批次证据时，不扩展为全产品事实。\n\n## 后续补证据入口\n\n- 附件需要真正入库时，应重新提供原始 Excel、Word、PDF、图片或导出文件，再按文件内容核验。\n- 产品参数、品牌站系列、说明书错误和部件适用范围：[[12-收集箱与附件/03-待确认产品信息]]。\n- 退款时效、部分退款金额、排障适用范围和广告候选词效果：[[12-收集箱与附件/04-待验证观点]]。\n"}, {"id": "source-57", "title": "2026-08-13-上新-移动端与参数原始要求", "path": "13-LLM-Wiki工作台/raw/Listing/2026-08-13-上新-移动端与参数原始要求.md", "content": "# 上新：移动端与参数原始要求\n\n## 来源\n\n- 日期：2026-08-13\n- 来源：用户直接输入与 3 张截图。\n- 截图主题：尺寸图版式示例、尺寸参数字段表、UPF 等级与紫外线阻隔率参考表。\n- 状态：原始资料；其中的示例尺寸、GSM、UPF 和阻隔率不可直接视为 JZAC \u0026 QZYD 任一产品参数。\n\n## 用户原始要求整理\n\n1. 移动端页面按 `360 / 400 / 420 px` 三档检查：360 确保图片和页面清晰显示；400 检查标题长度、图片排版与阅读舒适度；420 面向 Pro Max 等较宽屏，尤其高端伞链接避免图片和布局过空。`390 / 402 px` 可作为接近 iPhone 实际宽度的参考。\n2. 同一链接的颜色变体，标题词可有所区分；示例为 Beige 使用 `outdoor`、Grey 使用 `backyard`，以便广告对不同颜色测试不同词、扩展流量入口。\n3. 新上链接先确定面料、灯光、尺寸等参数：面料包括材质、GSM、防水性/等级、UPF、UV 阻隔率、双顶透气性、可替换/可拆卸；灯光包括供电方式、伞骨灯/灯珠、中心灯、颜色、亮度/色温调节、续航、开关位置。\n4. 标题和亮点需考虑同父体内容的共性；除了尺寸、颜色等真实差异外，后台其他参数尽量保持一致。关键词可由往年真实出单词反查后进行高相关埋词。\n5. 不同尺寸必须单独作图并明显展示大小差异。尺寸图版式应能承载整伞、伞面、悬臂、收拢、底座、覆盖面积和旋转空间等信息。\n\n## 编译去向\n\n- [[03-Listing与内容/06-上新资料与验收/上新资料收集与验收清单]]\n- [[03-Listing与内容/Listing优化SOP]]\n- [[03-Listing与内容/01-标题/标题规则]]\n- [[03-Listing与内容/04-图片与视频/副图结构]]\n- [[04-广告运营/05-按产品策略/颜色变体广告策略]]\n- [[12-收集箱与附件/03-待确认产品信息]]\n"}, {"id": "source-58", "title": "2026-07-09-销售心理学在罗马伞运营中的应用", "path": "13-LLM-Wiki工作台/raw/Listing/2026-07-09-销售心理学在罗马伞运营中的应用.md", "content": "---\ntitle: 《影响力》《思考，快与慢》在亚马逊罗马伞销售中的应用\ntags:\n  - 亚马逊运营\n  - 销售心理学\n  - Listing优化\n  - 罗马伞\n  - 消费者心理\n  - 广告投放\nsource:\n  - 用户提供附件\n  - 《影响力》Robert Cialdini\n  - 《思考，快与慢》Daniel Kahneman\nstatus: 原始资料\ndate: 2026-07-09\n---\n\n# 《影响力》《思考，快与慢》在亚马逊罗马伞销售中的应用\n\n## 原始资料说明\n\n用户提供一篇完整方法论草稿，用于把《影响力》和《思考，快与慢》中的消费者心理学概念应用到 JZAC / QZYD 亚马逊罗马伞运营。\n\n原始附件路径：\n\n`/Users/kedaya007/.codex/attachments/a398f5b3-51b4-4cef-aa75-d60a9e18ffbb/pasted-text.txt`\n\n## 核心原始判断\n\n- 亚马逊买家并不是完全理性地看完所有信息后才下单。\n- 罗马伞属于高客单价、大件、安装型、季节型产品，买家通常先凭第一感觉判断产品是否高级、稳定和值这个价，再用理性验证尺寸、底座、安装、风损、配送和售后风险。\n- 罗马伞运营不是单纯展示功能，而是先用主图和标题建立第一信任，再用附图和五点降低购买风险，最后用评论、售后、价格和广告建立安全感与价值锚点。\n\n## 可编译主题\n\n| 主题 | 可写入模块 | 处理方式 |\n|---|---|---|\n| 系统1 / 系统2购买路径 | Listing、广告、VOC | 编译为买家决策路径和内容承接规则 |\n| 社会认同、权威、稀缺、互惠、一致性、喜好 | Listing、定价、售后 | 编译为跨模块策略，不直接写成产品事实 |\n| 损失厌恶、锚定、可得性、框架效应、光环效应、确认偏误、峰终定律 | Listing、广告、售后 | 编译为风险感管理和转化优化框架 |\n| 双包裹、底座、风损、安装、LED 等顾虑 | Listing、售后、VOC | 与已有高频售后和图片说明规则合并 |\n| 底座重量、风速、LED 亮度等具体参数 | 产品事实库 / 禁区 | 仅能引用已确认事实；未确认内容不得直接对外使用 |\n\n## 风险边界\n\n- 附件中的底座重量、抗风、LED、结构参数等内容，必须以产品事实库和具体变体为准。\n- 不得把销售心理学框架写成夸张承诺，例如 `windproof`、`storm proof`、`guaranteed stable`、`best quality`。\n- 稀缺策略必须基于真实库存、真实促销和平台允许展示方式，不得虚假制造紧迫感。\n- 售后补偿、退款或补发不能与 Review、Feedback 或 A-to-z 撤销绑定。\n\n## 编译结果\n\n- 已编译到：[[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]\n\n"}, {"id": "source-59", "title": "2026-07-09-亚马逊销售心理学通用启发", "path": "13-LLM-Wiki工作台/raw/Listing/2026-07-09-亚马逊销售心理学通用启发.md", "content": "---\ntitle: 《影响力》《思考，快与慢》对亚马逊销售的通用启发\ntags:\n  - 亚马逊运营\n  - 消费者心理\n  - 销售心理学\n  - 影响力\n  - 思考快与慢\n  - Listing优化\n  - 转化率\nsource:\n  - 用户提供附件\n  - 《影响力》Robert Cialdini\n  - 《思考，快与慢》Daniel Kahneman\nstatus: 原始资料\ndate: 2026-07-09\n---\n\n# 《影响力》《思考，快与慢》对亚马逊销售的通用启发\n\n## 原始资料说明\n\n用户提供一篇通用方法论草稿，用于把《影响力》和《思考，快与慢》中的消费者心理学概念迁移到亚马逊销售、Listing 优化、广告承接、价格促销、评论管理和售后体验中。\n\n原始附件路径：\n\n`/Users/kedaya007/.codex/attachments/0d7da4ea-cb54-4886-af66-7ad46e232a7e/pasted-text.txt`\n\n## 核心原始判断\n\n- 买家在亚马逊上通常不会完整阅读所有信息后再做决定，而是会受到主图、标题前半段、价格、优惠、星级、评论、差评、图片可信度、页面清晰度、风险感和售后安心感影响。\n- 《影响力》帮助运营理解买家如何信任、如何被说服、如何因社会认同、权威、稀缺、互惠、一致性、喜好和统一性降低犹豫。\n- 《思考，快与慢》帮助运营理解买家如何快速判断、如何被第一印象、锚点、表达方式、损失厌恶、差评记忆和认知轻松感影响。\n- 亚马逊运营不是简单展示产品，而是设计买家的决策环境：降低不确定性、降低理解成本、提升信任感，帮助买家更容易做出适合自己的购买决定。\n\n## 与罗马伞专用方法论的关系\n\n- 本页是通用上位框架。\n- 罗马伞专用落地页：[[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]\n- 已编译通用框架页：[[13-LLM-Wiki工作台/wiki/运营概念/亚马逊消费者心理通用框架]]\n\n## 风险边界\n\n- 本资料是方法论，不是产品事实。\n- 任何产品参数、认证、功能、质保、材质、风速、防水、防晒等对外承诺，仍必须回到产品事实库和合规边界确认。\n- 互惠、稀缺、社会认同等原则只能用于改善体验、降低理解成本和真实呈现信息，不能用于诱导评论、虚假稀缺、虚假评价或误导承诺。\n\n"}, {"id": "source-60", "title": "README", "path": "99-归档/历史广告策略/README.md", "content": "# 历史广告策略\n\n## 归档范围\n\n用于存放 `历史广告策略` 相关历史资料。\n\n## 归档索引\n\n| 日期 | 文件/主题 | 原位置 | 归档原因 | 是否仍可参考 |\n|---|---|---|---|---|\n|  |  |  |  |  |\n\n## 使用规则\n\n- 归档内容默认不作为当前执行依据。\n- 如需重新启用，必须先复核并迁回正式模块。\n"}, {"id": "source-61", "title": "Listing优化SOP", "path": "03-Listing与内容/Listing优化SOP.md", "content": "# Listing优化SOP\n\n## 目标\n\n用于规范 JZAC \u0026 QZYD 罗马伞标题、五点、Search Terms、图片和视频的优化流程，避免版本误导、参数编造和重复修改。\n\n## 第一步：确认产品版本\n\n正式优化前必须确认：\n\n- 尺寸。\n- 形状。\n- 灯光类型。\n- 带底座或不带底座。\n- 底座类型。\n- 颜色。\n- 结构。\n- 旋转方式。\n- 倾角方式。\n- 包装内容。\n\n如果版本不明确，不得开始正式优化。\n\n## 第二步：建立参数白名单\n\n只允许使用已确认信息：\n\n- 产品尺寸。\n- 形状。\n- 材质。\n- 伞骨数量。\n- 灯光档位。\n- 续航。\n- 底座是否包含。\n- 配重参数。\n- 使用方式。\n\n无法确认的内容进入 [[12-收集箱与附件/03-待确认产品信息]]，不得写入 Listing。\n\n## 第三步：确认主要销售目标\n\n优化前明确此次目标：\n\n- 提升自然搜索覆盖。\n- 提高 CTR。\n- 提高 CVR。\n- 突出高利润产品。\n- 降低底座误购。\n- 降低分箱误解。\n- 强化大遮荫定位。\n- 强化夜间灯光体验。\n\n不同目标会影响标题和五点信息优先级。\n\n## 第四步：确定主关键词\n\n每个 Listing 选择：\n\n- 1 个最核心产品词。\n- 2-4 个重要补充词。\n- 相关尺寸词。\n- 相关形状词。\n- 关键功能词。\n\n不要把所有词都塞进标题。\n\n## 第五步：编写标题\n\n检查：\n\n- 前半段是否包含品牌、尺寸和核心词。\n- 带底座与不带底座是否正确。\n- 是否自然可读。\n- 是否重复。\n- 是否有未经确认参数。\n- 是否混入其他尺寸信息。\n\n参考：[[03-Listing与内容/01-标题/标题规则]]\n\n## 第六步：编写五点\n\n每一点只解决一个主要购买问题：\n\n1. 灯光。\n2. 调节。\n3. 结构。\n4. 面料。\n5. 遮荫和场景。\n6. 底座或包装，仅在需要六点时。\n\n如只有五点，底座提醒需要前置整合。\n\n参考：[[03-Listing与内容/02-五点/五点规则]]\n\n## 第七步：补充Search Terms\n\n将标题和五点未覆盖的相关词根放入后台词。\n\n执行：\n\n- 去重。\n- 去品牌。\n- 去竞品词。\n- 去不相关词。\n- 去误导性版本词。\n- 去无意义修饰词。\n\n参考：[[03-Listing与内容/03-关键词/后台Search-Term]]\n\n## 第八步：检查Listing一致性\n\n标题、五点、图片、A+ 和视频必须一致：\n\n- 尺寸一致。\n- 颜色一致。\n- 底座一致。\n- 灯光一致。\n- 结构一致。\n- 伞骨数量一致。\n- 使用场景一致。\n- 包装内容一致。\n\n## 第九步：保留修改记录\n\n每次修改记录：\n\n- 修改日期。\n- 修改前版本。\n- 修改后版本。\n- 修改原因。\n- 目标。\n- 观察周期。\n- CTR 变化。\n- CVR 变化。\n- 自然排名变化。\n- 退货和售后变化。\n\n记录位置：[[03-Listing与内容/05-Listing修改记录/README]]\n\n## 第十步：新品资料与移动端验收\n\n新链接、拆分尺寸链接或新增颜色变体，在作图和上线前必须完成：\n\n- 建立可定位到每个 ASIN/SKU 的参数主表，收集面料、GSM、防水、UV/UPF、双顶、可拆换、灯光、尺寸、底座和旋转空间资料。\n- 未确认的参数进入 [[12-收集箱与附件/03-待确认产品信息]]；不得把示例参数或另一变体参数写入当前 Listing。\n- 分别在 `360 px`、`400 px`、`420 px` 检查页面；`390 px`、`402 px` 为补充抽检。记录截图和复测结果。\n- 为 9x9、9x12、10x13 分别制作真实比例和场景参照的尺寸图，不能只改图中文字。\n- 同父体内容先保证共性一致，再只对真实的尺寸、颜色、灯光和底座差异作修改；颜色场景词差异化须按广告数据验证。\n\n完整清单：[[03-Listing与内容/06-上新资料与验收/上新资料收集与验收清单]]。\n\n## 输出\n\n- 更新后的标题、五点、Search Terms 或图片/视频规则。\n- 修改记录。\n- 待确认问题清单。\n- 事实冲突或合规风险提示。\n"}, {"id": "source-62", "title": "价格体系总览", "path": "05-价格促销与利润/价格体系总览.md", "content": "# 价格体系总览\n\n## 定位\n\n本文件用于维护 `价格体系总览` 的总览信息、当前状态和相关入口。\n\n## 当前状态\n\n- 状态：持续维护\n- 最近更新：2026-06-11\n- 负责人：待填写\n\n## 核心内容\n\n- 价格策略不只看单品绝对售价，还要结合颜色变体角色、销量状态、库存展示、广告承接和利润空间判断。\n- 主卖颜色优先维持价格竞争力和转化稳定性；非主卖颜色可以承担差异化价格、利润修复或库存节奏测试。\n- 涉及前台库存展示的动作，必须以真实可售库存、后台可设置范围和平台规则为边界，不得制造与实际可售状态明显不符的稀缺表达。\n- 高客单罗马伞的价格也是质量信号；过低价格可能降低买家对稳定性、材质和售后可靠性的信任。Coupon、Deal 和颜色价差需要服务价值锚点，而不是只追求低价。\n\n## 关联文件\n\n- [[05-价格促销与利润/价格实验记录]]\n- [[09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示]]\n- [[06-库存与物流/库存与备货总原则]]\n- [[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]]\n\n## 更新记录\n\n| 日期 | 更新内容 | 更新人 | 备注 |\n|---|---|---|---|\n| 2026-07-09 | 增加高客单罗马伞价格作为质量信号和价值锚点的规则入口 | AI | 来自销售心理学方法论编译 |\n| 2026-06-11 | 增加非主卖颜色变体加价与低库存展示策略入口 | AI | 用户标记为已验证，待补充具体 ASIN 和数据 |\n"}, {"id": "source-63", "title": "价格-库存-转化联动", "path": "13-LLM-Wiki工作台/wiki/跨模块结论/价格-库存-转化联动.md", "content": "# 价格-库存-转化联动\n\n## 定位\n\n价格、库存展示和转化率需要一起判断。单独降价、单独加价或单独调整库存展示，都可能误判真实原因。\n\n## 当前已知结论\n\n| 结论 | 状态 | 适用范围 | 来源 |\n|---|---|---|---|\n| 非主卖颜色低价不一定提升销量；适度加价和真实低库存展示可能增强购买紧迫感 | 已验证 | 非主卖颜色变体 | [[09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示]] |\n\n## 判断框架\n\n| 现象 | 可能原因 | 优先检查 | 可测试动作 |\n|---|---|---|---|\n| 有流量无转化 | 价格、图片、评价、版本误解、颜色偏好 | Sessions、转化率、竞品价格、主图、五点 | 小幅价格实验、图片排序、Coupon 测试 |\n| 低价仍无销量 | 颜色弱、流量不精准、低价削弱价值感 | 搜索词、广告位、竞品同色、评价 | 停止盲目降价，测试差异化定价 |\n| 加价后销量提升 | 稀缺感、价值感、流量质量变化 | 调整前后 Sessions、转化率、广告 ACOS | 继续观察 7-14 天，避免过快扩大 |\n| 库存展示减少后转化提升 | 买家紧迫感增强 | 真实可售库存、后台规则、补货节奏 | 仅在真实库存边界内使用 |\n| 广告 ACOS 恶化 | 加价影响转化或流量不匹配 | 搜索词、广告位、CPC、CVR | 降低竞价或回退价格 |\n\n## 风险边界\n\n- 不得把库存展示策略写成对外承诺。\n- 不得让 Listing、客服、图片暗示虚假的库存或促销事实。\n- 不得用短期销量提升掩盖长期库存压力。\n- 不得把一个颜色的实验结论直接套用到所有尺寸和颜色。\n\n## 复盘指标\n\n| 指标 | 用途 |\n|---|---|\n| Sessions | 判断流量是否变化 |\n| Unit Session Percentage | 判断转化是否变化 |\n| 订单量 | 判断销量是否真实提升 |\n| 广告 ACOS | 判断广告承接是否恶化 |\n| Buy Box / 前台价格展示 | 判断价格是否正常生效 |\n| 前台库存展示 | 判断库存信号是否按预期出现 |\n| 退款退货率 | 判断是否产生预期落差 |\n\n"}, {"id": "source-64", "title": "断货与滞销处理", "path": "06-库存与物流/断货与滞销处理.md", "content": "# 断货与滞销处理\n\n## 适用场景\n\n用于规范 `断货与滞销处理` 相关的物流/库存规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- FBA 仍有总库存但处于转运、预留或处理中时，前台配送时间可能变长，实际转化效果可能接近“隐性缺货”。\n- 销量下降时，应先确认是否为配送时效问题，再决定是否降价、加广告或判断滞销。\n- 详细规则见 [[09-规则案例与实验/06-已验证结论/销量-FBA转运预留导致配送时效变长]]。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n| 前台配送时间明显变长，且 FBA 库存处于转运/预留/处理中 | 标记为配送时效影响转化，谨慎降价和加大广告 | 如果同时存在价格过高、竞品强促销或 Listing 问题，需并行排查 |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- \n"}, {"id": "source-65", "title": "销量预测与安全库存", "path": "06-库存与物流/销量预测与安全库存.md", "content": "# 销量预测与安全库存\n\n## 适用场景\n\n用于规范 `销量预测与安全库存` 相关的物流/库存规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- 销量预测不能只看后台总库存，还要检查 FBA 可售库存、预留库存、转运中库存和前台预计送达时间。\n- 如果前台配送时间变长，同时 CVR 和订单下降，需要把配送时效作为销量下降的重要原因之一，避免误判为价格、广告或市场需求问题。\n- 详细规则见 [[09-规则案例与实验/06-已验证结论/销量-FBA转运预留导致配送时效变长]]。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- \n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n| 前台预计送达时间 | 每日 / 销量异常时 | 用主要销售区域 ZIP 检查是否变长 |\n| FBA 可售 / 预留 / 转运库存 | 每日 / 销量异常时 | 判断库存是否真实可承接前台转化 |\n| CVR / Orders | 3-7 天 | 判断配送时效变化是否影响转化 |\n\n## 待验证认知\n\n- \n"}, {"id": "source-66", "title": "2027亚马逊运营注意事项", "path": "13-LLM-Wiki工作台/wiki/策略地图/2027亚马逊运营注意事项.md", "content": "# 2027亚马逊运营注意事项\n\n## 来源\n\n- 日期：2026-07-28\n- 输入来源：用户提问“根据当前的知识库，明年我在做亚马逊的时候要注意哪些地方”。\n- 性质：基于当前知识库的跨模块年度策略备忘。\n\n## 核心判断\n\n2027 年继续运营 JZAC / QZYD 罗马伞时，重点不是增加零散动作，而是保证广告、Listing、价格、库存、配送体验和售后之间互相承接。\n\n核心链路：\n\n```text\n竞品与 VOC\n  -\u003e Listing 定位与卖点\n  -\u003e 广告投放与搜索词\n  -\u003e 价格与促销\n  -\u003e 库存与发货体验\n  -\u003e 售后反馈与评价\n  -\u003e 反哺产品事实、Listing 和广告策略\n```\n\n## 年度优先事项\n\n### 1. 先补经营目标\n\n当前 [[00-知识库入口/02-当前经营目标]] 中销售额、毛利、TACOS、库存周转等字段仍待填写。2027 年开始前，应先确认：\n\n- 9x9、9x12、10x13 各尺寸销售额目标。\n- 每个店铺 / 品牌毛利目标。\n- TACOS 上限。\n- 旺季前备货目标和清库存节点。\n- 主卖颜色、利润款、清库存款和防守款的角色划分。\n\n没有年度目标时，广告、价格、促销和库存动作容易各自优化但目标冲突。\n\n### 2. 标题新规作为长期约束\n\n2026-07-27 后标题应按 `75` 字符规则长期执行。标题只保留品牌、尺寸、产品类型、灯光和底座版本等核心判断信息。\n\n低优先级信息如 `Heavy Duty`、`2-Tier`、`Aluminum`、`360-Degree Rotation`、场景词，应更多迁移到 Item Highlights、五点、图片、A+ 或后台词。\n\n执行边界：\n\n- 不带底座版本不得写 `Base Included`。\n- 带底座和不带底座必须在标题、五点、图片和售后口径中严格区分。\n- 不得为了关键词覆盖重新堆砌超长标题。\n\n### 3. 广告按目标分层\n\n广告需要先区分目标，再判断动作：\n\n- 拉排名：看核心词和自然排名变化。\n- 保利润：看已验证转化词、ACOS、CVR 和利润。\n- 挖词：看自动、广泛、词组带来的有效搜索词。\n- 防守：看品牌词和己方 ASIN 承接。\n- 清库存：看滞销变体、季节尾期和促销承接。\n\n复盘周期：\n\n- 最近 `3` 天：判断近期动作反馈。\n- 最近 `7` 天：用于竞价、广告位、出单时间段判断。\n- 最近 `14` 天：用于否词、加词、增加或关闭商品投放。\n- 最近 `30` 天：只作辅助判断。\n- `30` 天以上数据不作为罗马伞当前广告动作的主要依据。\n\n### 4. 新品和多主卖变体先测试再集中\n\n如果前期有多个主卖候选变体，应先给各变体约 `7` 天广告测试机会，再根据 Orders、ACOS、CVR、CPC、CTR 和自然订单变化选出表现最好的主卖变体。\n\n后续核心词、精准长尾词、主要预算和优质广告位尽量集中到最佳主卖变体，用集中广告信号提升权重并带动自然流量。\n\n边界：\n\n- 不要把明确指向尺寸、底座、灯光或颜色需求的搜索词投给不匹配变体。\n- 集中主卖变体不等于完全关闭其他变体的防守、清库存或低成本测试。\n\n### 5. 库存复盘必须看前台配送体验\n\nFBA 总库存不等于前台配送体验正常。销量异常时，必须同步检查：\n\n- 前台预计送达时间。\n- Prime / Buy Box 展示。\n- FBA 可售、预留、转运和处理中库存。\n- 配送时效变化前后 Sessions、CVR、Orders 和广告 ACOS。\n\n如果前台配送时间变长，不要第一反应只调价格或广告。\n\n### 6. 价格服务价值锚点和利润\n\n高客单罗马伞的价格本身也是质量信号。2027 年价格动作应同时看：\n\n- 颜色变体角色。\n- 竞品价格。\n- 利润空间。\n- 库存压力。\n- 广告承接和转化率。\n\n主卖颜色优先保持转化稳定；非主卖颜色可继续测试差异化价格、利润修复或真实库存展示节奏，但不得把个案经验直接扩展为全店规则。\n\n### 7. 促销前计算最坏叠加利润\n\nCoupon、秒杀、Deal、Price Discount 等工具可能在前台形成叠加。即使 Coupon 设置了“不与其他优惠活动同时使用”，也必须以前台商品页、购物车和结算页最终价为准。\n\n每次促销前应确认：\n\n- 最低可能成交价。\n- Coupon 成本和 redemption fee。\n- 同期 Deal / 秒杀 / Price Discount / Prime Exclusive Discount。\n- 单件毛利底线。\n- 活动期广告 ACOS / TACOS。\n\n### 8. 售后反哺 Listing 和产品改进\n\n售后不只是处理问题，也是 Listing、图片、QA 和产品改进的数据源。\n\n重点反哺方向：\n\n- 只收到一箱：强化双包裹说明。\n- 底座加重错误：强化填充方式和先填充后组装说明。\n- 风损：强化收伞提醒和使用边界，但不得写未确认 wind rating。\n- LED / 结构故障：沉淀排障 SOP 和配件补发清单。\n- 物流慢：高风险订单提前跟进。\n\n高风险售后信号包括退款未成功、退款状态不清楚、较大金额退款诉求、物流明显延迟、多次追问或提及 A-to-z。\n\n## 2027最大风险\n\n### 合规表述风险\n\n未取得正式测试报告、供应商确认和可公开授权前，不得新增防风等级、风速等级、认证、UPF / UV 数值、防水等级、质保承诺或 Power Bank 等信息。\n\n### 数据缺口风险\n\n现有多个已验证结论仍缺少可扩展数据。尤其需要补：\n\n- 非主卖颜色加价与低库存展示的 ASIN / SKU、价格、Sessions、CVR、销量和 ACOS。\n- FBA 配送时效异常的前台截图、库存状态和前后数据。\n- 促销叠加后的最终成交价和利润。\n- 风损、退款争议、物流延迟和低星 Review 的 3-6 个月数据。\n\n### 季节性误判风险\n\n罗马伞是季节性强的产品。广告、库存和价格判断不能机械套用长期历史数据，应结合当前季节流量、天气、配送时效、竞品价格和库存状态判断。\n\n## 推荐年度执行方式\n\n把现有经验升级为有阈值的 SOP。每条规则都需要回答：\n\n1. 什么条件触发。\n2. 具体怎么操作。\n3. 观察几天。\n4. 什么结果算成功。\n5. 什么结果必须停止或回退。\n\n## 关联页面\n\n- [[13-LLM-Wiki工作台/wiki/策略地图/店铺运营策略地图]]\n- [[00-知识库入口/02-当前经营目标]]\n- [[04-广告运营/00-广告总体策略]]\n- [[03-Listing与内容/01-标题/标题规则]]\n- [[05-价格促销与利润/价格体系总览]]\n- [[05-价格促销与利润/优惠券与折扣规则]]\n- [[06-库存与物流/库存与备货总原则]]\n- [[07-售后客服与合规/00-售后总原则]]\n- [[13-LLM-Wiki工作台/wiki/问题队列/待补证据清单]]\n"}, {"id": "source-67", "title": "店铺运营策略地图", "path": "13-LLM-Wiki工作台/wiki/策略地图/店铺运营策略地图.md", "content": "# 店铺运营策略地图\n\n## 定位\n\n本页用于把 JZAC / QZYD 罗马伞运营中的广告、Listing、定价、库存、售后和竞品信息连接起来，避免各模块各自优化但目标冲突。\n\n## 总体链路\n\n```text\n竞品与VOC\n  -\u003e Listing定位与卖点\n  -\u003e 广告投放与搜索词\n  -\u003e 价格与促销\n  -\u003e 库存与发货体验\n  -\u003e 售后反馈与评价\n  -\u003e 反哺产品事实、Listing和广告策略\n```\n\n## 模块联动\n\n| 模块 | 输入 | 输出 | 反哺对象 |\n|---|---|---|---|\n| 竞品与 VOC | 竞品价格、评论、广告位、买家痛点 | 机会点、风险点、卖点优先级 | Listing、广告、定价 |\n| Listing | 产品事实、关键词、买家疑虑 | 标题、五点、图片、Search Terms | 广告、售后 |\n| 广告 | 搜索词、点击、转化、ACOS、广告位 | 关键词分层、预算和竞价动作 | Listing、定价、竞品 |\n| 定价 | 利润、竞品价格、转化率、库存压力 | 售价、Coupon、促销、价格实验 | 广告、库存 |\n| 库存 | 可售库存、补货周期、仓库、发货方式 | 库存展示、断货预警、清库存动作 | 定价、广告 |\n| 售后 | 破损、缺件、误解、评价、申诉 | 客服 SOP、Listing 修正点、产品改进点 | Listing、产品事实、库存 |\n\n## 当前重点策略\n\n| 策略 | 状态 | 相关页面 |\n|---|---|---|\n| 非主卖颜色变体加价与低库存展示 | 已验证 | [[09-规则案例与实验/06-已验证结论/价格-非主卖颜色加价与低库存展示]] |\n| 亚马逊消费者心理通用框架 | 方法论 | [[13-LLM-Wiki工作台/wiki/运营概念/亚马逊消费者心理通用框架]] |\n| 销售心理学驱动 Listing、广告、定价、售后联动 | 方法论 | [[13-LLM-Wiki工作台/wiki/策略地图/销售心理学在罗马伞运营中的应用]] |\n| FBA 转运/预留导致前台配送时效变长并影响销量 | 已验证 | [[09-规则案例与实验/06-已验证结论/销量-FBA转运预留导致配送时效变长]] |\n| 带底座与不带底座严格区分 | 已确认规则 | [[02-产品事实库/05-参数与表述禁区/带底座与不带底座区分]] |\n| Listing 三层分工：标题、五点、后台词 | 已确认规则 | [[03-Listing与内容/00-Listing总体原则]] |\n\n## 待持续沉淀\n\n- 广告搜索词如何反哺标题和五点。\n- 颜色变体如何区分主卖、防守、清库存和利润修复角色。\n- 不同尺寸在定价、广告和库存策略上的差异。\n- 售后高频问题如何变成 Listing 风险提醒。\n"}, {"id": "source-68", "title": "AI接入与运营助手使用方式", "path": "13-LLM-Wiki工作台/wiki/策略地图/AI接入与运营助手使用方式.md", "content": "# AI接入与运营助手使用方式\n\n## 定位\n\n本页记录将 JZAC / QZYD 罗马伞 Obsidian 知识库接入 AI 后的主要使用方式。目标不是让 AI 泛泛回答运营问题，而是让 AI 先读取产品事实、规则、实验结论和合规边界，再执行分析、整理、判断和复盘。\n\n## 核心能力\n\n| 使用方式 | 输入 | AI 输出 | 依赖知识库 |\n|---|---|---|---|\n| 问答型使用 | 运营问题、产品问题、规则问题 | 基于现有事实和规则的回答 | `13-LLM-Wiki工作台/index.md`、业务模块总则、产品事实库 |\n| 报表分析 | 广告报表、订单利润表、库存表 | 关键词、竞价、否词、预算、价格或库存建议 | 广告规则、价格规则、库存规则、已验证结论 |\n| 自动整理 | 用户零散想法、已验证经验、待验证假设 | 结构化入库、索引更新、日志更新 | `workflows.md`、`log.md`、相关业务模块 |\n| SOP 执行 | 售后案例、Listing 修改、广告优化任务 | 可执行步骤、检查清单、文案或动作建议 | 售后规则、Listing SOP、广告检查清单 |\n| 决策辅助 | 是否降价、是否加预算、是否否词、是否换变体 | 建议动作、依据、风险、观察指标 | 已验证结论、待补证据、相关模块规则 |\n| 周报/月报/复盘 | 一段时间内的动作、数据和结果 | 复盘摘要、有效动作、失败动作、下步计划 | `10-决策日志与复盘`、`13-LLM-Wiki工作台/log.md` |\n\n## 推荐接入路径\n\n1. 先用 Codex 直接读写本地 Obsidian 文件，维护事实、规则和 SOP。\n2. 逐步接入广告、订单、库存、利润等报表，让 AI 按知识库规则分析。\n3. 当规则稳定后，可以做成专门的 Amazon 运营助手，用于上传报表、生成动作清单、维护知识库和输出复盘。\n\n## 使用边界\n\n- AI 回答前必须先读知识库入口和对应业务模块，不得只凭通用 Amazon 经验判断。\n- 涉及 ASIN、SKU、尺寸、底座、认证、防风、质保、Power Bank 等事实时，必须以 `02-产品事实库` 或用户提供证据为准。\n- 未确认内容进入待确认或待验证，不得写成 Listing 文案、客服承诺或已验证规则。\n- AI 可以辅助分析和执行 SOP，但最终需要用户结合后台实际数据确认关键动作。\n\n## 典型提问方式\n\n```text\n按知识库规则分析这个广告报表，输出本周要否定、加词、调价和调广告位的清单。\n```\n\n```text\n这个颜色变体销量差，按我们的定价和库存规则怎么处理？\n```\n\n```text\n按售后规则处理这条客户消息，不要新增未确认承诺。\n```\n\n```text\n把今天这些运营想法整理进知识库，已验证和待验证分开。\n```\n\n"}, {"id": "source-69", "title": "竞品广告分析", "path": "08-市场竞品与VOC/竞品广告分析.md", "content": "# 竞品广告分析\n\n## 分析对象\n\n| ASIN/品牌 | 产品 | 价格 | Coupon | Rating | Reviews | 观察日期 |\n|---|---|---:|---|---:|---:|---|\n|  |  |  |  |  |  |  |\n\n## 观察维度\n\n- Listing：\n- 价格/促销：\n- 广告位：\n- 图片/视频：\n- Review/VOC：\n\n## 对我们的启发\n\n| 发现 | 证据 | 可执行动作 | 优先级 |\n|---|---|---|---|\n|  |  |  |  |\n"}, {"id": "source-70", "title": "01-AI使用总规则", "path": "00-知识库入口/01-AI使用总规则.md", "content": "# AI使用总规则\n\n## 总原则\n\nAI 在处理 JZAC-QZYD 罗马伞相关任务时，必须先区分三类信息：已确认事实、待确认信息、运营假设。不能把假设写成事实，不能为了让文案更好看而新增未经确认的产品参数。\n\n## 强制读取顺序\n\n1. [[00-知识库入口/02-当前经营目标|当前经营目标]]\n2. [[02-产品事实库/00-产品矩阵总表|产品矩阵总表]]\n3. [[02-产品事实库/05-参数与表述禁区/不得新增的参数与功能|不得新增的参数与功能]]\n4. [[02-产品事实库/05-参数与表述禁区/带底座与不带底座区分|带底座与不带底座区分]]\n5. 具体任务对应模块规则\n\n## 禁止行为\n\n- 禁止编造 ASIN、SKU、颜色、尺寸、底座重量、认证、防风等级、质保承诺。\n- 禁止把不带底座产品写成带底座。\n- 禁止把半灯、全灯、无灯混写。\n- 禁止擅自增加 Power Bank、太阳能板参数、遥控器、风速等级等未经确认功能。\n- 禁止在售后回复中诱导好评、要求修改 Review，或承诺平台规则不允许的补偿。\n\n## 输出要求\n\n- 涉及决策时，必须写明依据、风险和需要验证的数据。\n- 涉及广告优化时，必须区分搜索词、投放词、ASIN 投放和广告位。\n- 涉及产品内容时，必须引用事实库或标记为待确认。\n- 涉及售后时，必须优先遵守合规规则。\n"}, {"id": "source-71", "title": "00-产品矩阵总表", "path": "02-产品事实库/00-产品矩阵总表.md", "content": "# 产品矩阵总表\n\n## 来源\n\n- 页面：Amazon `https://www.amazon.com/dp/B0G79MQ7YF`\n- 抓取日期：2026-06-10\n- 店铺/品牌：JZAC \u0026 QZYD\n- 说明：以下 ASIN 来自当前 Amazon 变体页面公开信息；SKU、各颜色对应 ASIN 仍需后台或表格确认。\n\n## 产品线\n\n| 尺寸 | 灯光 | 底座 | 颜色 | ASIN | SKU | 状态 | 备注 |\n|---|---|---|---|---|---|---|---|\n| 9x9 | Solar LED | 不带底座，含金属十字底座 | Beige/Black/FogGrey/Grey/Navy/Red/Turquoise | B0G797B211 | 待确认 | 已上线 | 页面提示重型填充底座需另购，建议承重 220 lb 以上 |\n| 9x9 | Solar LED | 带可填充底座 | Beige/Black/FogGrey/Grey/Navy/Red/Turquoise | B0G79MQ7YF | 待确认 | 已上线 | 当前入口 ASIN；页面显示 9x9 Weighted Base Included |\n| 9x12 | LED | 不带底座，底座另售 | Beige/Black/FogGrey/Grey/Navy/Red/Turquoise | B0GS1TNH5G | 待确认 | 已上线 | 页面强调图片中的重型底座另售 |\n| 9x12 | LED | 带可填充底座 | Beige/Black/FogGrey/Grey/Navy/Red/Turquoise | B0GS1ZF41M | 待确认 | 已上线 | 页面显示 9x12 Weighted Base Included |\n| 10x13 | LED | 不带底座，含钢制十字底座 | Beige/Black/FogGrey/Grey/Navy/Red/Turquoise | B0GS21B48Y | 待确认 | 已上线 | 页面提示匹配重型填充底座另售 |\n| 10x13 | LED | 带可填充底座 | Beige/Black/FogGrey/Grey/Navy/Red/Turquoise | B0GS1XCSSF | 待确认 | 已上线 | 页面显示 10x13 Weighted Base Included |\n\n## 用户确认面料克重\n\n- 来源：2026-10-16 用户明确确认；单位按面料克重常用口径记为 GSM（g/m2）。\n\n| 尺寸 | 面料克重 | 状态 |\n|---|---|---|\n| 9x9 | 210 GSM（210 g/m2） | 已确认（用户口述） |\n| 9x12 | 250 GSM（250 g/m2） | 已确认（用户口述） |\n| 10x13 | 250 GSM（250 g/m2） | 已确认（用户口述） |\n\n- 详细来源、适用范围和表述边界见 [[02-产品事实库/04-通用结构与功能/伞布材质与性能]]；本次为尺寸级确认，不新增各颜色 ASIN/SKU 映射。\n\n## 维护规则\n\n- 每个 ASIN/SKU 必须对应唯一尺寸、颜色、是否带底座。\n- 未确认的功能和参数不能进入 Listing 文案。\n- 分箱、底座、配件信息必须和售后规则一致。\n- 页面确认的颜色选项为 Beige、Black、FogGrey、Grey、Navy、Red、Turquoise；具体颜色 ASIN/SKU 映射待后台确认。\n- 带底座和不带底座必须在标题、五点、图片和售后邮件中严格区分。\n"}, {"id": "source-72", "title": "带底座与不带底座区分", "path": "02-产品事实库/05-参数与表述禁区/带底座与不带底座区分.md", "content": "# 带底座与不带底座区分\n\n## 当前变体区分\n\n| 尺寸 | 不带底座 ASIN | 带底座 ASIN |\n|---|---|---|\n| 9x9 | B0G797B211 | B0G79MQ7YF |\n| 9x12 | B0GS1TNH5G | B0GS1ZF41M |\n| 10x13 | B0GS21B48Y | B0GS1XCSSF |\n\n## 规则\n\n- `Base Included` 只能用于带底座 ASIN。\n- 不带底座 ASIN 可以写 cross base included，但不能让买家误以为含重型填充底座。\n- 图片展示另售底座时，必须加 sold separately。\n- 售后遇到“只收到底座/只收到伞体”时，先确认购买的是带底座还是不带底座变体。\n- Cross Base 不等于 Weighted Base。不能仅因为包装中包含 Cross Base 就写 `Base Included`。\n- 不带配重底座版本标题通常无需写 `No Base Included`，但五点、图片和详情页必须清楚说明 Weighted Base Not Included 或 Weighted Base Sold Separately。\n- 带底座版本需要在标题、五点、图片和售后说明中保持一致，避免买家误以为漏发或多箱未送达。\n\n## 高风险场景\n\n- 不带底座标题误写 Base Included。\n- 不带底座主图展示重型底座但没有 sold separately。\n- 带底座分箱发货导致买家误以为漏发。\n- 底座退货时买家已经加水/沙。\n\n## 条件规则：底座重量\n\n- 10x13 历史确认参数：注水约 290 lbs，湿沙约 550 lbs。该参数只能用于已确认的 10x13 大底座版本。\n- 9x9 灯珠伞带底座版本和 9x12 半灯伞带底座版本：用户确认使用小底座；可按 `90%` 沙 + `10%` 水填充，正确填充后总配重约 `220 lbs`。\n- 9x9 和 9x12 历史方向：不带底座版本另购 fillable weighted base 时，建议承重能力超过 220 lbs。该建议主要适用于历史确认的 9x9 和 9x12 不带底座体系。\n- 重量表达应说明是填充后的总配重能力，不是空底座净重。\n"}, {"id": "source-73", "title": "不得新增的参数与功能", "path": "02-产品事实库/05-参数与表述禁区/不得新增的参数与功能.md", "content": "# 不得新增的参数与功能\n\n## 适用场景\n\n用于规范 `不得新增的参数与功能` 相关的执行规则。\n\n## 输入信息\n\n| 输入 | 来源 | 是否必需 | 备注 |\n|---|---|---|---|\n|  |  | 是 |  |\n\n## 已确认规则\n\n- 未取得正式测试报告、供应商确认和可公开授权前，不得新增具体防风等级、风速等级或认证。\n- 蒲福 `6` 级约 `24-30 mph` 当前只能作为用户提供的测试方法换算口径，不得写成 JZAC / QZYD 产品官方 `wind rating`。\n- 短时抗风测试不能表述为真实户外持续大风、阵风、暴雨或无人看管情况下可展开使用。\n\n## 条件规则\n\n| 条件 | 动作 | 例外 |\n|---|---|---|\n|  |  |  |\n\n## 禁止事项\n\n- 禁止写 `Wind rating: 30 mph`、`Withstands 30 mph winds`、`windproof`、`storm proof`、`hurricane proof`。\n- 禁止把蒲福等级、GB/T 测试方法或换算风速包装成美国官方认证。\n- 禁止把适用于某一尺寸或某一结构的测试口径复制到所有尺寸、带底座和不带底座版本。\n\n## 输出结果\n\n- \n\n## 复盘指标\n\n| 指标 | 观察周期 | 判断方式 |\n|---|---|---|\n|  |  |  |\n\n## 待验证认知\n\n- 蒲福 `6` 级 / `24-30 mph` 是否有正式报告支持，并是否允许在美国 Listing、A+、说明书或客服中作为受控短时测试说明。\n"}]</script><script>
+(() => {
+ const sections = [...document.querySelectorAll('.doc-section')];
+ const query = document.getElementById('query');
+ const clear = document.getElementById('clear-search');
+ const status = document.getElementById('search-status');
+ const empty = document.getElementById('empty-result');
+ const dialog = document.getElementById('source-viewer');
+ const sourceData = JSON.parse(document.getElementById('source-data').textContent);
+ const sources = new Map(sourceData.map(item => [item.id,item]));
+ let focusedLink;
+ function removeMarks() {
+   document.querySelectorAll('#document-body mark').forEach(mark => {
+     const parent = mark.parentNode;
+     mark.replaceWith(document.createTextNode(mark.textContent));
+     parent.normalize();
+   });
+ }
+ function markText(section, term) {
+   const walker = document.createTreeWalker(section, NodeFilter.SHOW_TEXT);
+   const nodes = [];
+   while(walker.nextNode()) nodes.push(walker.currentNode);
+   let total = 0;
+   for (const node of nodes) {
+     const text = node.nodeValue;
+     let start = 0, position = text.toLocaleLowerCase().indexOf(term);
+     if(position === -1) continue;
+     const fragment = document.createDocumentFragment();
+     while(position !== -1) {
+       fragment.append(text.slice(start,position));
+       const mark = document.createElement('mark');
+       mark.textContent = text.slice(position, position + term.length);
+       fragment.append(mark); total++;
+       start = position + term.length;
+       position = text.toLocaleLowerCase().indexOf(term,start);
+     }
+     fragment.append(text.slice(start)); node.replaceWith(fragment);
+   }
+   return total;
+ }
+ function search() {
+   removeMarks();
+   const term = query.value.trim().toLocaleLowerCase();
+   let visible = 0, total = 0;
+   sections.forEach(section => {
+     const show = !term || section.textContent.toLocaleLowerCase().includes(term);
+     section.hidden = !show;
+     document.querySelectorAll('nav a[data-chapter="' + section.dataset.chapter + '"]').forEach(link => link.hidden = !show);
+     if(show) { visible++; if(term) total += markText(section,term); }
+   });
+   clear.hidden = !term;
+   empty.hidden = visible > 0;
+   status.textContent = term ? '找到 ' + total + ' 处匹配，显示 ' + visible + ' 个相关章节。清除搜索可恢复全文。' : '共 ' + sections.length + ' 个章节 · 搜索正文并高亮匹配内容；点击来源链接可查看内嵌原文。';
+ }
+ query.addEventListener('input',search);
+ clear.addEventListener('click',()=>{ query.value=''; search(); query.focus(); });
+ document.getElementById('reset-search').addEventListener('click',()=>{query.value='';search();query.focus();});
+ document.getElementById('print').addEventListener('click',()=>window.print());
+ document.getElementById('source-close').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('close',()=>focusedLink?.focus({preventScroll:true}));
+ document.addEventListener('click',event=>{
+   const link = event.target.closest('[data-source]');
+   if(!link) return;
+   const source = sources.get(link.dataset.source);
+   if(!source) return;
+   event.preventDefault(); focusedLink=link;
+   document.getElementById('source-title').textContent = source.title;
+   document.getElementById('source-path').textContent = source.path;
+   document.getElementById('source-text').textContent = source.content;
+   dialog.showModal(); dialog.scrollTop=0;
+ });
+ document.querySelectorAll('nav a[data-chapter]').forEach(link => link.addEventListener('click',()=>{
+   const details = link.closest('details'); if(details) details.open=false;
+ }));
+ const observer = new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+     if(!entry.isIntersecting) return;
+     document.querySelectorAll('nav a').forEach(link=>{
+       const active = link.dataset.chapter === entry.target.parentElement.dataset.chapter;
+       link.classList.toggle('active',active);
+       if(active) link.setAttribute('aria-current','location'); else link.removeAttribute('aria-current');
+     });
+   });
+ },{rootMargin:'-5% 0px -80% 0px',threshold:0});
+ document.querySelectorAll('.doc-section h2').forEach(heading=>observer.observe(heading));
+ document.addEventListener('keydown',event=>{
+   if(dialog.open) return;
+   const editing = ['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName) || document.activeElement.isContentEditable;
+   if(event.key==='/' && !editing) {event.preventDefault();query.focus();}
+   if(event.key==='Escape' && query.value) {query.value='';search();query.focus();}
+ });
+ search();
+})();
+</script>
+</body></html>
