@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消费者注意力与罗马伞作图指南 · 方法篇</title>
+<style>
+:root{--ink:#173831;--paper:#faf9f4;--green:#164f42;--line:#d7e0d8;--copper:#995329;--pale:#e8efe8}
+*{box-sizing:border-box}html{scroll-padding-top:72px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+.wrap,main,footer{width:min(94%,1024px);margin:auto}header{background:#103f36;color:#fff}.bar,nav .wrap,.tools,footer{display:flex;justify-content:space-between;align-items:center}.bar{height:56px;letter-spacing:.06em;font-size:13px;border-bottom:1px solid #ffffff36;color:#e4eee9}.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:8%;align-items:center;padding:48px 0 52px}h1,h2,h3,p{margin:0}h1{font:600 clamp(36px,4.6vw,56px)/1.3 'Songti SC','STSong','SimSun',serif;letter-spacing:.03em}.hero p{font-size:17px;color:#e0ede6}.hero b{display:block;color:#f6d79d;font-size:21px;line-height:1.6;margin-bottom:12px}
+nav{position:sticky;top:0;background:white;border-bottom:1px solid var(--line);z-index:2}a{color:var(--green);text-underline-offset:4px}nav a{text-decoration:none;font-size:15px;font-weight:600;padding:13px 0}a:hover,button:hover{color:var(--copper)}button{font:inherit;color:var(--green);background:transparent;border:1px solid #bdcfc4;border-radius:5px;cursor:pointer;padding:4px 14px}
+section{padding:38px 0;border-bottom:1px solid var(--line)}h2{font-size:26px;line-height:1.45;margin-bottom:14px}h2 span{color:var(--copper);font:italic 24px Georgia;margin-right:15px}h3{font-size:18px;line-height:1.55;margin-bottom:6px}section>p{max-width:54em}p+p{margin-top:10px}.principles{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:16px}.principles div{background:white;border:1px solid var(--line);padding:22px;border-radius:6px}.principles p,.step p{color:#38554d}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#cad9cf;border:1px solid #cad9cf;border-radius:6px;overflow:hidden;margin:20px 0}.step{padding:20px;background:var(--pale)}.step small{font-size:13px;color:#435f54;display:block;margin-bottom:5px;letter-spacing:.08em}
+aside{border-left:3px solid #b8733e;background:#f5eddf;padding:13px 19px;color:#674023;margin-top:20px}dl{margin:10px 0 0}dl div{display:grid;grid-template-columns:22% 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line)}dl div:last-child{padding-bottom:0;border:none}dt{font-weight:650}dd{margin:0}.tools{font-size:14px;gap:12px;margin:16px 0}.tools span{margin-right:auto;color:#537167}label{background:#fff;border:1px solid var(--line);border-radius:5px;display:flex;gap:12px;align-items:baseline;margin-top:8px;padding:11px 15px;cursor:pointer}input{accent-color:var(--green);height:16px;width:16px;flex:none;margin:0;position:relative;top:2px}label:has(:checked){background:var(--pale)}#source{font-size:14px;color:#465f56}#source h3{color:var(--ink)}footer{font-size:13px;padding:22px 0 40px;color:#486456}
+@media(max-width:800px){.wrap,main,footer{width:90%}.hero{grid-template-columns:1fr;gap:20px;padding:28px 0 32px}.hero b{font-size:19px;margin-bottom:6px}.hero p,body{font-size:15px}.steps,.principles{grid-template-columns:1fr}.principles{gap:10px}.step,.principles div{padding:16px}.bar{font-size:11px;letter-spacing:0;height:44px}nav a{font-size:13px;padding:11px 0}section{padding:26px 0}h2{font-size:22px}h2 span{font-size:20px;margin-right:10px}h3{font-size:17px}dl div{display:block}dd{margin-top:4px}.tools{font-size:12px;gap:8px}button{padding:4px 9px}label{padding:10px 12px}.step small{display:inline;margin-right:10px}.step h3{display:inline}.step p{margin-top:4px}footer{font-size:12px}}
+@page{size:A4;margin:12mm}
+@media print{body{background:white;font-size:10pt;line-height:1.6;print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap,main,footer{width:100%}.hero{display:grid;grid-template-columns:1fr 1fr;padding:17pt 0;gap:3%}.hero p{font-size:10pt}.hero b{font-size:12pt}.bar{height:24pt}h1{font-size:27pt}h2{font-size:15pt;margin-bottom:7pt}h2 span{font-size:13pt}h3{font-size:11pt}nav,.tools,footer{display:none}section{padding:8pt 0}.principles{grid-template-columns:1fr 1fr;gap:6pt;margin-top:9pt}.steps{grid-template-columns:repeat(3,1fr);margin:8pt 0}.principles div,.step{padding:9pt}.step small{display:block;font-size:9pt}.step h3{display:block}.step p,.principles p{font-size:10pt}aside{margin-top:9pt;padding:7pt 10pt}#brief{break-before:page}#brief,#check,#test,#source{font-size:9.5pt;line-height:1.48}#brief dl div{padding:4pt 0}#check label{margin-top:3pt;padding:3pt 6pt}#source{font-size:9pt}dl div{display:grid;grid-template-columns:21% 1fr;padding:6pt 0}dd{margin:0}label{padding:4pt 7pt;margin-top:4pt;break-inside:avoid}#source{font-size:9pt}#source p+p{margin-top:5pt}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<div class="bar"><strong>罗马伞运营知识库　/　方法篇</strong><span>运营与设计团队参考</span></div>
+<div class="hero"><h1>消费者注意力与<br>罗马伞作图指南</h1>
+<p><b>看完这张图，买家能做出什么新判断？</b>排图时，把最可能影响购买决定的问题放在前面。每增加一张图，都要看看前面的画面已经讲清了什么，还有哪些顾虑没解决。</p></div>
+</div></header>
+<nav aria-label="章节导航"><div class="wrap"><a href="#principles">指导思想</a><a href="#order">选图排序</a><a href="#brief">作图建议</a><a href="#check">交稿检查</a><a href="#test">效果验证</a></div></nav>
+<main>
+<section id="principles"><h2><span>01</span>怎样理解消费者的注意力</h2>
+<p>买家会一边浏览，一边判断商品是否适合自己。浏览可能随时结束。一整套图的价值，取决于他在离开前看到了哪些有用信息。</p>
+<div class="principles">
+<div><h3>先回答会改变选择的问题</h3><p>哪条信息如果看漏了，买家就可能放弃购买或买错？即使画面不够抢眼，这类信息也值得优先展示。</p></div>
+<div><h3>结合前面的图判断下一张</h3><p>同一张图排在不同位置，能补充的信息会变。选下一张时，先说清买家已经知道什么，再选能消除最大疑问的画面。</p></div>
+<div><h3>留意买家为什么停下来</h3><p>放大和停留可能来自兴趣，也可能是标注难读。遇到互动多、成交少的情况，先检查买家能否快速看懂关键信息。</p></div>
+<div><h3>用删图判断内容是否重复</h3><p>暂时拿掉一张图，请同事说出少了哪条购买依据。说不出来，可以合并。即使构图相近，只要能回答不同问题，也值得保留。</p></div>
+</div></section>
+<section id="order"><h2><span>02</span>从买家的问题排出图序</h2>
+<p>先从搜索词、售前咨询、评价和退货原因里整理买家的原话。优先处理反复出现、容易造成误购、又能用画面讲清的问题。主图确认商品身份后，副图可以按以下思路试排。</p>
+<div class="steps">
+<div class="step"><small>优先判断</small><h3>适合我吗？</h3><p>交代摆放空间、遮荫范围和随附内容。买家应能据此判断自己能否使用，还需额外准备什么。</p></div>
+<div class="step"><small>帮助比较</small><h3>用起来有什么差别？</h3><p>从日常使用出发，把功能与实际效果放在同一画面里。优先展示最能影响选择的差异。</p></div>
+<div class="step"><small>补充依据</small><h3>还有什么需要确认？</h3><p>用细节图、视频或详情页补充结构、材质、安装和维护信息，让有顾虑的买家能继续查证。</p></div>
+</div>
+<aside><b>顺序可以调整。</b> 如果某个细节反复引发误购，就把它提前。若一项关键信息需要读完长段说明才能明白，优先改画面，再考虑换位置。</aside>
+</section>
+<section id="brief"><h2><span>03</span>怎样把购买问题写进作图单</h2>
+<p>每张图先写下买家的疑问，再写希望他看完后能说出的答案。把能证明答案的画面、需要核对的资料和验收方式一起交给设计师。</p>
+<dl>
+<div><dt>空间与遮荫</dt><dd>用家具和通道提供比例参照，俯视看布局，侧视看外伸与净空。区分伞面大小、整伞占地和地面阴影。光源与投影方向要一致，避免暗示全天遮荫范围固定。</dd></div>
+<div><dt>随附与另购</dt><dd>让买家一眼分清随附配件和需要另购的物品。十字架与配重底座分开说明。副图展示另售配重时，在同一画面标明另售，避免让人误解实际到手内容。</dd></div>
+<div><dt>功能与操作</dt><dd>对比画面尽量保持机位和环境一致，只改变需要演示的动作。连续操作交给视频，静态图保留关键动作和结果。</dd></div>
+<div><dt>材质与结构</dt><dd>先在整伞上标出部位，再给局部近景。图片能展示构造和纹理，涉及性能、强度或寿命的表述还要核对适用的证明资料。</dd></div>
+<div><dt>手机端阅读</dt><dd>每张图只设一个主要问题。标题直接给答案，标线靠近对应部位。先按手机实际宽度看一遍，再决定哪些小字应放进详情页。</dd></div>
+</dl>
+</section>
+<section id="check"><h2><span>04</span>交稿前，找一位没看过设计稿的同事试读</h2>
+<p>先不给讲解，让对方按顺序浏览。中途停下来，请他复述已经看懂的内容和仍然拿不准的地方。记下误读发生在哪张图。</p>
+<div class="tools"><b id="count" aria-live="polite">已检查 0 / 5</b><span>仅本次浏览有效</span><button type="button" id="clear">清空勾选</button></div>
+<label><input type="checkbox"><span>只看前几张，就能判断空间是否合适、购买后能收到什么。</span></label>
+<label><input type="checkbox"><span>每张图都有明确用途，删掉它会失去一条有价值的信息。</span></label>
+<label><input type="checkbox"><span>不读说明也能看懂画面重点，手机上无需放大就能辨认关键标注。</span></label>
+<label><input type="checkbox"><span>比例、阴影和使用状态合理，画面没有暗示未经证实的功能或效果。</span></label>
+<label><input type="checkbox"><span>配件、功能和参数均有依据，图片与标题、详情页、说明书和实际发货内容一致。</span></label>
+</section>
+<section id="test"><h2><span>05</span>怎样判断改图有没有用</h2>
+<p><b>先写下要验证的判断。</b> 调整顺序时保留原素材，测试画面时固定图位。每轮只改一项，记录前台实际展示顺序、观察周期和判断标准。</p>
+<p><b>同时看成交与误购。</b> 主图可观察点击率，副图优先比较同口径的转化率，并跟踪相关咨询和退货原因。若买家的误解增加，即使成交上升，也要回查画面是否容易误导。</p>
+<p><b>判断结果能否复用。</b> 优先做同期对照。只能比较改前改后时，记录价格、促销、库存、流量和季节变化。样本不足或影响因素混杂时，保留为待验证判断。</p>
+</section>
+<section id="source"><h3>论文依据与适用范围</h3>
+<p>Amazon 研究团队分析了约 1.5 亿次匿名移动端购物会话，利用浏览顺序、互动和购买记录研究媒体排序。论文发现，控制图位后，画面与前面素材越相似，平均新增信息价值越低。仅按点击率排序，离线估计的转化改善也较小。</p>
+<p>研究覆盖多个品类，未给出罗马伞的固定图序或最佳张数。以上作图与验收方法是对研究的业务应用，实际效果需要单独验证。</p>
+<p>Prasenjit Dey、Frank McIntyre、Arnab Sinha，<a href="https://doi.org/10.1145/3799682.3840133">Sequential Multimodal Evidence Optimization for Product Media Ranking in E-Commerce</a>，CIKM 2026。参见第 4.4–4.5 节、第 5.2 节表 1 和第 5.4 节图 3–4。</p>
+</section>
+</main>
+<footer><span>罗马伞作图指南　/　方法篇</span><a href="#top">返回顶部 ↑</a></footer>
+<script>
+const inputs=Array.from(document.querySelectorAll('input'));
+function recount(){document.getElementById('count').textContent='已检查 '+inputs.filter(el=>el.checked).length+' / '+inputs.length}
+inputs.forEach(el=>el.addEventListener('change',recount));
+document.getElementById('clear').addEventListener('click',()=>{inputs.forEach(el=>el.checked=false);recount()});
+recount()
+</script>
+</body>
+</html>
